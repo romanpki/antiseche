@@ -341,3 +341,75 @@ LECONS.push({
   }
  ]
 });
+
+// Séquence « Meine Familie » : conjugaison au pluriel, ein/kein, pluriel des noms, activités
+LECONS.push({
+ "id": "all-6e-conjugaison-pluriel",
+ "niveau": "6e",
+ "matiere": "allemand",
+ "titre": "Conjuguer sein, haben, kommen (singulier et pluriel)",
+ "source": "Fiche de cours, séquence Meine Familie",
+ "questions": [
+  {"type":"trous","question":"sein (être) : ich ___, du ___, er/sie/es ___.","reponses":["bin","bist","ist"],"explication":"ich bin, du bist, er ist."},
+  {"type":"trous","question":"sein (être) : wir ___, ihr ___, sie ___.","reponses":["sind","seid","sind"],"explication":"wir sind, ihr seid, sie sind. Attention : ihr seid (avec un d)."},
+  {"type":"trous","question":"haben (avoir) : ich ___, du ___, er/sie/es ___.","reponses":["habe","hast","hat"],"explication":"ich habe, du hast, er hat."},
+  {"type":"trous","question":"haben (avoir) : wir ___, ihr ___, sie ___.","reponses":["haben","habt","haben"],"explication":"wir haben, ihr habt, sie haben."},
+  {"type":"trous","question":"kommen (venir) : ich ___, du ___, er ___, wir ___, ihr ___.","reponses":["komme","kommst","kommt","kommen","kommt"],"explication":"Verbe régulier : -e, -st, -t, -en, -t, -en."},
+  {"type":"trous","question":"Wir ___ Brüder. (sein)","reponses":["sind"],"explication":"wir sind."},
+  {"type":"trous","question":"Wir ___ drei Cousins. (haben)","reponses":["haben"],"explication":"wir haben."},
+  {"type":"trous","question":"Mein Bruder ___ sechs Jahre alt. (sein)","reponses":["ist"],"explication":"Mein Bruder = er, donc ist."},
+  {"type":"trous","question":"Sie ___ eine Tochter. Sie ___ sieben Jahre alt und ___ in München. (haben, sein, wohnen)","reponses":["haben|hat","ist","wohnt"],"explication":"« Sie haben eine Tochter » (ils) ou « Sie hat » (elle). La fille : sie ist, sie wohnt."},
+  {"type":"trous","question":"Wer ___ ihr? Wie ___ ihr? (sein, heißen)","reponses":["seid","heißt|heisst"],"explication":"ihr seid, ihr heißt (-t avec ihr)."},
+  {"type":"qcm","question":"Quelle forme est correcte ?","choix":["Ihr habt einen Hund.","Ihr haben einen Hund.","Ihr hast einen Hund.","Ihr hat einen Hund."],"bonne":0,"explication":"Avec ihr, la terminaison est -t : ihr habt."},
+  {"type":"vf","question":"Dans une phrase simple en allemand, le verbe conjugué est toujours en 2e position.","vrai":true,"attendu":"Vrai : Mit meiner Familie gehe ich spazieren. Le verbe (gehe) est en 2e position, même si la phrase ne commence pas par le sujet."},
+  {"type":"qcm","question":"Quelle phrase respecte la place du verbe ?","choix":["Am Wochenende spielen wir Fußball.","Am Wochenende wir spielen Fußball.","Wir Fußball spielen am Wochenende.","Spielen am Wochenende wir Fußball."],"bonne":0,"explication":"Le verbe conjugué est en 2e position : Am Wochenende (1) spielen (2) wir…"}
+ ]
+});
+
+LECONS.push({
+ "id": "all-6e-ein-kein-pluriel",
+ "niveau": "6e",
+ "matiere": "allemand",
+ "titre": "ein / kein et le pluriel des noms",
+ "source": "Fiche de cours, séquence Meine Familie",
+ "questions": [
+  {"type":"qcm","question":"Pour dire « je n'ai pas de… », on utilise :","choix":["kein","nicht ein","nein","nichts"],"bonne":0,"explication":"kein = pas de. Ich habe keinen Bruder = je n'ai pas de frère."},
+  {"type":"trous","question":"Ich habe ein___ Bruder. (der Bruder, après haben)","reponses":["en|einen"],"explication":"Après haben, on est à l'accusatif. Masculin : einen Bruder."},
+  {"type":"trous","question":"Ich habe ein___ Schwester. (die Schwester)","reponses":["e|eine"],"explication":"Féminin : eine Schwester (même forme au nominatif et à l'accusatif)."},
+  {"type":"trous","question":"Sie hat kein___ Kinder. (pluriel)","reponses":["e|keine"],"explication":"Au pluriel : keine Kinder. Il n'y a pas de pluriel de ein."},
+  {"type":"trous","question":"Hat er ein___ Hund? (der Hund)","reponses":["en|einen"],"explication":"Masculin à l'accusatif : einen Hund."},
+  {"type":"qcm","question":"Ich habe ___ Bruder. (je n'ai pas de frère)","choix":["keinen","kein","keine","nicht"],"bonne":0,"explication":"Masculin à l'accusatif : keinen Bruder."},
+  {"type":"qcm","question":"Das ist ___ Kind. (das Kind, nominatif)","choix":["ein","eine","einen","eines"],"bonne":0,"explication":"Neutre : ein Kind (nominatif et accusatif)."},
+  {"type":"vf","question":"Seul le masculin change à l'accusatif : ein devient einen, kein devient keinen.","vrai":true,"attendu":"Vrai : le féminin, le neutre et le pluriel gardent la même forme au nominatif et à l'accusatif."},
+  {"type":"trous","question":"der Sohn → die ___","reponses":["Söhne|Soehne"],"explication":"Pluriel en -e avec inflexion (o → ö)."},
+  {"type":"trous","question":"die Schwester → die ___","reponses":["Schwestern"],"explication":"Pluriel en -n."},
+  {"type":"trous","question":"das Kind → die ___","reponses":["Kinder"],"explication":"Pluriel en -er."},
+  {"type":"trous","question":"der Bruder → die ___","reponses":["Brüder|Brueder"],"explication":"Pluriel par inflexion seule (u → ü)."},
+  {"type":"trous","question":"der Cousin → die ___","reponses":["Cousins"],"explication":"Pluriel en -s (mots venus d'autres langues)."},
+  {"type":"vf","question":"Au pluriel, l'article est toujours « die », quel que soit le genre du nom.","vrai":true,"attendu":"Vrai : der Sohn → die Söhne, das Kind → die Kinder."},
+  {"type":"ouverte","question":"Quelles sont les marques du pluriel en allemand ? Donne un exemple pour chacune.","attendu":"L'article devient die. Le nom prend une terminaison -e (der Sohn, die Söhne), -n ou -en (die Schwester, die Schwestern), -er (das Kind, die Kinder), -s (der Cousin, die Cousins), ou ne change que par une inflexion (der Bruder, die Brüder). Souvent la voyelle prend un Umlaut (o → ö, u → ü).","notions":["article die","-e","-n / -en","-er","-s","inflexion (Umlaut)"]}
+ ]
+});
+
+LECONS.push({
+ "id": "all-6e-familie-activites",
+ "niveau": "6e",
+ "matiere": "allemand",
+ "titre": "Patchworkfamilie et activités en famille",
+ "source": "Fiche de cours, séquence Meine Familie",
+ "questions": [
+  {"type":"qcm","question":"Que signifie « geschieden » ?","choix":["Divorcé(s)","Marié(s)","Célibataire","Fiancé(s)"],"bonne":0,"explication":"Bernds Eltern sind geschieden = les parents de Bernd sont divorcés."},
+  {"type":"qcm","question":"Que signifie « verheiratet » ?","choix":["Marié(e)","Divorcé(e)","Veuf / veuve","Séparé(e)"],"bonne":0,"explication":"Seine Mutter ist wieder verheiratet = sa mère est de nouveau mariée."},
+  {"type":"qcm","question":"Que signifie « der Stiefvater » ?","choix":["Le beau-père (le nouveau mari de la mère)","Le grand-père","L'oncle","Le parrain"],"bonne":0,"explication":"Stief- indique une famille recomposée : der Stiefvater, die Stiefmutter."},
+  {"type":"qcm","question":"Qu'est-ce qu'une « Patchworkfamilie » ?","choix":["Une famille recomposée","Une famille nombreuse","Une famille qui fait de la couture","Une famille sans enfant"],"bonne":0,"explication":"Patchwork = assemblage de morceaux : une famille recomposée avec beaux-parents, demi-frères, demi-sœurs…"},
+  {"type":"qcm","question":"Que signifie « das Wochenende » ?","choix":["Le week-end","La semaine","Le mercredi","Les vacances"],"bonne":0,"explication":"die Woche = la semaine, das Ende = la fin. Das Wochenende = le week-end."},
+  {"type":"qcm","question":"Que signifie « kochen » ?","choix":["Cuisiner","Chanter","Courir","Dormir"],"bonne":0,"explication":"kochen = cuisiner."},
+  {"type":"qcm","question":"« Wandern » ou « spazieren gehen » veut dire :","choix":["Faire de la randonnée / se promener","Faire du vélo","Aller au cinéma","Faire les courses"],"bonne":0,"explication":"wandern = randonner, spazieren gehen = se promener."},
+  {"type":"qcm","question":"Comment dit-on « faire une balade à vélo » ?","choix":["eine Radtour machen","ins Kino gehen","Bücher lesen","Kaffee trinken"],"bonne":0,"explication":"das Rad = le vélo, die Tour = le tour : eine Radtour machen."},
+  {"type":"trous","question":"Am Wochenende gehen wir ins ___ . (au cinéma)","reponses":["Kino"],"explication":"ins Kino gehen = aller au cinéma."},
+  {"type":"trous","question":"Mit meiner Familie gehe ich ins ___ . (au musée)","reponses":["Museum"],"explication":"ins Museum gehen = aller au musée."},
+  {"type":"qcm","question":"Que signifie « mit » ?","choix":["Avec","Sans","Pour","Chez"],"bonne":0,"explication":"mit meiner Familie = avec ma famille."},
+  {"type":"qcm","question":"Que signifie « die Umfrage » ?","choix":["Un sondage","Une question","Une réponse","Une fête"],"bonne":0,"explication":"die Umfrage = le sondage, l'enquête."},
+  {"type":"ouverte","question":"Écris deux phrases en allemand pour dire ce que tu fais avec ta famille le week-end.","attendu":"Exemple : Am Wochenende gehen wir ins Kino. Mit meiner Familie mache ich eine Radtour. Le verbe conjugué doit être en 2e position.","notions":["verbe en 2e position","une activité (Kino, Radtour, kochen, wandern…)","mit meiner Familie / am Wochenende"]}
+ ]
+});
