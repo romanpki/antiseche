@@ -8,7 +8,15 @@ Site de révisions pour le primaire (CE2, CM1, CM2) et le collège : cours, QCM 
 - `data/<niveau>/<matiere>.js` : le contenu des cours, un fichier par niveau et par matière. Chaque fichier ajoute une entrée à l'objet `COURS` (thèmes, périodes).
 - Modèles Claude utilisés : constantes `MODEL_GENERATION` et `MODEL_CORRECTION` en tête du script de `index.html`.
 
-## Ajouter une matière
+## Accueil et liens directs
+
+L'accueil propose Primaire ou Collège. Liens directs à mettre en favori : `…/antiseche/#primaire` et `…/antiseche/#college`.
+
+## Collège : ajouter une leçon
+
+Les leçons du collège ont des questions fixes, générées à partir des photos du cours : `data/college/<niveau>/<matiere>.js`, une entrée `LECONS.push({...})` par leçon. Types de questions : `qcm` (choix, bonne, explication), `vf` (vrai, attendu), `trous` (question avec `___`, reponses, explication ; plusieurs graphies acceptées avec `|`), `ouverte` (attendu, notions). Les questions écrites sont corrigées par Claude si une clé ou un code famille est saisi, sinon l'élève compare à la réponse idéale et s'auto-évalue. Les erreurs sont gardées par leçon dans le navigateur.
+
+## Primaire : ajouter une matière
 
 1. Créer `data/<niveau>/<matiere>.js` sur le modèle d'un fichier existant.
 2. L'ajouter dans la liste des `<script src="data/...">` de `index.html`.
