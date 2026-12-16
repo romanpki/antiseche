@@ -10,7 +10,8 @@
 //   ALLOWED_ORIGIN     (texte)   ex. https://romanpki.github.io
 
 const ALLOWED_MODELS = ['claude-sonnet-5-5', 'claude-haiku-5-5'];
-const MAX_TOKENS = 2000;
+const MAX_TOKENS = 8000;
+const ALLOWED_EFFORTS = ['low', 'medium', 'high'];
 const MAX_BODY_BYTES = 50_000;
 
 function cors(env) {
@@ -67,6 +68,7 @@ export default {
         max_tokens: Math.min(Number(body.max_tokens) || 1000, MAX_TOKENS),
         messages: body.messages,
         ...(typeof body.system === 'string' ? { system: body.system } : {}),
+        ...(ALLOWED_EFFORTS.includes(body.output_config?.effort) ? { output_config: { effort: body.output_config.effort } } : {}),
       }),
     });
 

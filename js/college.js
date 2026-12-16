@@ -172,18 +172,18 @@ async function answerOuverte(){
   if(apiKey&&ans){
     btn.disabled=true; btn.textContent='⏳ Correction…';
     try{
-      const json=await callClaude({model:MODEL_CORRECTION,max_tokens:400,messages:[{role:'user',content:
+      const json=await callClaude({model:MODEL_CORRECTION,max_tokens:2000,output_config:{effort:EFFORT_CORRECTION},messages:[{role:'user',content:
 `Tu corriges la réponse d'un élève de ${lecon.niveau} (collège, France), avec bienveillance.
 Question : ${q.question}
 Réponse attendue : ${q.attendu}
 Notions clés : ${(q.notions||[]).join(', ')}
 Réponse de l'élève : "${ans}"
 JSON uniquement : {"correct":true/false,"partial":true/false,"comment":"1-2 phrases encourageantes et précises"}`}]});
-      const r=JSON.parse(json.content[0].text.replace(/```json|```/g,'').trim());
+      const r=JSON.parse(claudeText(json));
       btn.style.display='none';
       recordLecon(r.correct?'good':r.partial?'partial':'bad',`<p>${esc(r.comment)}</p>${idealHtml(q,ans)}`);
       return;
-    }catch(e){ /* correction indisponible : on passe à l'auto-évaluation */ }
+    }catch(e){ console.warn('Correction indisponible, auto-évaluation :',e.message); }
   }
   btn.style.display='none';
   const se=document.getElementById('self-eval');

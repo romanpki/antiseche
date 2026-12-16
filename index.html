@@ -407,7 +407,7 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
     <div class="hub-cards">
       <button class="hub-card hub-primaire" onclick="goPrimaire()">
         <span class="hub-icon">🎒</span><span class="hub-name">Primaire</span>
-        <span class="hub-desc">CM1 · CM2 · cours, QCM et questions</span>
+        <span class="hub-desc">CE2 · CM1 · CM2 · cours, QCM et questions</span>
       </button>
       <button class="hub-card hub-college" onclick="goCollege()">
         <span class="hub-icon">🏫</span><span class="hub-name">Collège</span>
@@ -514,6 +514,12 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
 <script src="data/cm1/sciences.js"></script>
 <script src="data/cm2/emc.js"></script>
 <script src="data/cm1/emc.js"></script>
+<script src="data/ce2/maths.js"></script>
+<script src="data/ce2/francais.js"></script>
+<script src="data/ce2/histoire.js"></script>
+<script src="data/ce2/geo.js"></script>
+<script src="data/ce2/sciences.js"></script>
+<script src="data/ce2/emc.js"></script>
 <script>const LECONS = [];</script>
 <script src="data/college/6e/svt.js"></script>
 <script src="data/college/6e/allemand.js"></script>
@@ -525,27 +531,27 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
 const HOME_GROUPS = [
   {
     title:"📐 Mathématiques",
-    subjects:['maths','maths-cm1']
+    subjects:['maths','maths-cm1','maths-ce2']
   },
   {
     title:"🏛️ Histoire",
-    subjects:['histoire','histoire-cm1']
+    subjects:['histoire','histoire-cm1','histoire-ce2']
   },
   {
     title:"✍️ Français",
-    subjects:['francais','francais-cm1']
+    subjects:['francais','francais-cm1','francais-ce2']
   },
   {
     title:"🌍 Géographie",
-    subjects:['geo','geo-cm1']
+    subjects:['geo','geo-cm1','geo-ce2']
   },
   {
     title:"🔬 Sciences",
-    subjects:['sciences','sciences-cm1']
+    subjects:['sciences','sciences-cm1','sciences-ce2']
   },
   {
     title:"🤝 EMC",
-    subjects:['emc','emc-cm1']
+    subjects:['emc','emc-cm1','emc-ce2']
   }
 ];
 
@@ -557,6 +563,9 @@ let questions=[], currentQ=0, sessionResults=[];
 // Modèles Claude (à mettre à jour si Anthropic retire un modèle)
 const MODEL_GENERATION='claude-sonnet-5-5';
 const MODEL_CORRECTION='claude-haiku-5-5';
+// Effort de réflexion : low = rapide et économique, medium/high = plus soigné mais plus lent et plus cher.
+const EFFORT_GENERATION='low';
+const EFFORT_CORRECTION='low';
 // Mode famille : adresse de la fonction intermédiaire (worker/) qui garde la clé.
 // Laisser vide tant qu'elle n'est pas déployée.
 const PROXY_URL='https://antiseche.romanp-github.workers.dev/';
@@ -629,7 +638,14 @@ async function callClaude(body){
   });
   const json=await resp.json();
   if(json.error) throw new Error(json.error.message||json.error);
+  if(json.stop_reason==='refusal') throw new Error("Claude a refusé de répondre à cette demande.");
+  if(json.stop_reason==='max_tokens') throw new Error("Réponse coupée (trop longue). Réessaie.");
   return json;
+}
+
+// Les modèles récents renvoient d'abord un bloc de réflexion (thinking) : on ne garde que le texte.
+function claudeText(json){
+  return (json.content||[]).filter(b=>b.type==='text').map(b=>b.text).join('').replace(/```json|```/g,'').trim();
 }
 
 function saveApiKey(){
@@ -782,8 +798,8 @@ JSON uniquement sans markdown :
 {"questions":[{"theme":"...","difficulty":1,"question":"...","expected":"réponse complète","keywords":["mot1","mot2","mot3"]}]}`;
 
   try{
-    const json=await callClaude({model:MODEL_GENERATION,max_tokens:2000,messages:[{role:'user',content:prompt}]});
-    const parsed=JSON.parse(json.content[0].text.replace(/```json|```/g,'').trim());
+    const json=await callClaude({model:MODEL_GENERATION,max_tokens:8000,output_config:{effort:EFFORT_GENERATION},messages:[{role:'user',content:prompt}]});
+    const parsed=JSON.parse(claudeText(json));
     questions=parsed.questions;
     // Archive question texts to avoid repetition
     const newQs=questions.map(q=>q.question);
@@ -886,14 +902,14 @@ Réponse élève : "${ans}"
 JSON uniquement : {"correct":true/false,"partial":true/false,"comment":"1-2 phrases encourageantes","expected":"${q.expected.replace(/"/g,'\\"').replace(/\n/g,' ')}"}`;
 
   try{
-    const json=await callClaude({model:MODEL_CORRECTION,max_tokens:400,messages:[{role:'user',content:corrPrompt}]});
-    const result=JSON.parse(json.content[0].text.replace(/```json|```/g,'').trim());
+    const json=await callClaude({model:MODEL_CORRECTION,max_tokens:2000,output_config:{effort:EFFORT_CORRECTION},messages:[{role:'user',content:corrPrompt}]});
+    const result=JSON.parse(claudeText(json));
     sessionResults.push({q:q.question,mode:'open',correct:result.correct,partial:result.partial,theme:q.theme,difficulty:q.difficulty||1,answer:q.expected});
     const fbClass=result.correct?'good':result.partial?'partial':'bad';
     const fbLabel=result.correct?'✓ Excellent !':result.partial?'◑ Partiellement correct':'✗ À revoir';
     const fb=document.getElementById('feedback');
     fb.className='feedback-block show '+fbClass;
-    fb.innerHTML=`<div class="feedback-label"><span class="fb-shape"></span>${fbLabel}</div><p>${result.comment}</p>${!result.correct?`<p style="margin-top:6px"><strong>Réponse complète :</strong> ${result.expected}</p>`:''}`;
+    fb.innerHTML=`<div class="feedback-label"><span class="fb-shape"></span>${fbLabel}</div><p>${result.comment}</p>${!result.correct?`<p style="margin-top:6px"><strong>Réponse complète :</strong> ${q.expected}</p>`:''}`;
     btn.style.display='none';
     const nxt=document.getElementById('btn-next');
     nxt.className='btn-next show'; nxt.style.background=`var(--${COURS[currentSubject].color}-color)`;
