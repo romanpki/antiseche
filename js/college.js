@@ -18,10 +18,9 @@ const NIVEAUX_COLLEGE = ['6e','5e','4e','3e'];
 
 let lecon=null, lqList=[], lqIndex=0, lqResults=[];
 
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[’']/g,"'").replace(/\s+/g,' ').trim();
 const errKey=id=>`ant_err_${id}`;
-function getErrors(id){return JSON.parse(localStorage.getItem(errKey(id))||'[]');}
+function getErrors(id){return Store.get(errKey(id),[]);}
 function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 
 // ── Écran Collège : niveaux → matières → leçons ──────────────────
@@ -109,6 +108,9 @@ function renderLeconQ(){
         ${lqIndex===lqList.length-1?'Voir mes résultats 🎉':'Question suivante →'}</button>
     </div>`;
   const first=document.querySelector('.trou-input'); if(first) first.focus();
+  const meta=MATIERES_COLLEGE[lecon.matiere]||{label:lecon.matiere};
+  App.emit('question',{card:document.querySelector('#question-area .question-card'),level:lecon.niveau,matiere:meta.label,
+    question:q.question,choix:q.type==='qcm'?q._order.map(ci=>q.choix[ci]):q.type==='vf'?['Vrai','Faux']:null});
 }
 
 function recordLecon(status,feedbackHtml){
@@ -119,6 +121,9 @@ function recordLecon(status,feedbackHtml){
   fb.className='feedback-block show '+status;
   fb.innerHTML=`<div class="feedback-label"><span class="fb-shape"></span>${status==='good'?'✓ Bravo !':status==='partial'?'◑ En partie':'✗ Pas tout à fait…'}</div>${feedbackHtml||''}`;
   document.getElementById('btn-next').className='btn-next show';
+  const meta=MATIERES_COLLEGE[lecon.matiere]||{label:lecon.matiere};
+  App.emit('feedback',{card:fb.closest('.question-card'),feedback:fb,level:lecon.niveau,matiere:meta.label,question:q.question,
+    reponse:answer,explication:q.explication||'',reussi:status==='good'});
 }
 
 function answerQcm(ci){
@@ -213,12 +218,12 @@ function showLeconResults(){
   // Erreurs de la leçon : on retire celles réussies, on ajoute les ratées / partielles
   const prev=new Set(getErrors(lecon.id));
   lqResults.forEach(r=>{if(r.correct) prev.delete(r.qi); else prev.add(r.qi);});
-  localStorage.setItem(errKey(lecon.id),JSON.stringify([...prev]));
+  Store.set(errKey(lecon.id),[...prev]);
 
-  const hist=JSON.parse(localStorage.getItem('cm2_history')||'[]');
+  const hist=Store.get('cm2_history',[]);
   hist.unshift({id:Date.now(),subject:'lecon:'+lecon.id,mode:'lecon',period:lecon.titre,date:new Date().toLocaleDateString('fr-FR'),score,total,pct,
     icon:meta.icon,label:meta.label,level:lecon.niveau,color:meta.color});
-  localStorage.setItem('cm2_history',JSON.stringify(hist.slice(0,50)));
+  Store.set('cm2_history',hist.slice(0,50));
 
   const sc=`var(--${meta.color}-color)`;
   const emoji=pct>=80?'🌟':pct>=60?'👍':pct>=40?'💪':'📚';
