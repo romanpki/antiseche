@@ -352,8 +352,8 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
 <!-- API DRAWER (hidden by default) -->
 <div class="api-drawer" id="apiDrawer">
   <div class="api-drawer-inner">
-    🔑 Clé API Anthropic :
-    <input type="password" class="api-key-input" id="apiKeyInput" placeholder="sk-ant-..." oninput="saveApiKey()">
+    🔑 Clé API Anthropic ou code famille :
+    <input type="password" class="api-key-input" id="apiKeyInput" placeholder="sk-ant-... ou code" oninput="saveApiKey()">
     <span id="keyStatus"></span>
     <span class="key-hint">· Nécessaire uniquement pour QCM et Questions ouvertes</span>
   </div>
@@ -484,6 +484,9 @@ let questions=[], currentQ=0, sessionResults=[];
 // Modèles Claude (à mettre à jour si Anthropic retire un modèle)
 const MODEL_GENERATION='claude-sonnet-5-5';
 const MODEL_CORRECTION='claude-haiku-5-5';
+// Mode famille : adresse de la fonction intermédiaire (worker/) qui garde la clé.
+// Laisser vide tant qu'elle n'est pas déployée.
+const PROXY_URL='';
 let apiKey=localStorage.getItem('cm2_api_key')||'';
 let apiDrawerOpen=false;
 
@@ -494,7 +497,7 @@ function init(){
   buildHomeCards();
   if(apiKey){
     document.getElementById('apiKeyInput').value='••••••••';
-    document.getElementById('keyStatus').innerHTML='<span class="key-ok">✓ Clé enregistrée</span>';
+    document.getElementById('keyStatus').innerHTML='<span class="key-ok">✓ '+(isFamilyCode(apiKey)?'Code famille':'Clé')+' enregistré'+(isFamilyCode(apiKey)?'':'e')+'</span>';
     document.getElementById('gearBtn').classList.add('active');
   }
 }
@@ -535,6 +538,25 @@ function buildHomeCards(){
       container.appendChild(card);
     });
   });
+}
+
+// Une clé Anthropic commence par "sk-ant-" ; toute autre saisie est un code famille.
+function isFamilyCode(v){return !!v && !v.startsWith('sk-ant-');}
+
+// Appel à Claude : direct avec la clé du visiteur, ou via la fonction intermédiaire avec le code famille.
+async function callClaude(body){
+  const family=isFamilyCode(apiKey);
+  if(family&&!PROXY_URL) throw new Error("Le mode famille n'est pas encore activé sur ce site.");
+  const resp=await fetch(family?PROXY_URL:'https://api.anthropic.com/v1/messages',{
+    method:'POST',
+    headers:family
+      ?{'Content-Type':'application/json','x-family-code':apiKey}
+      :{'Content-Type':'application/json','x-api-key':apiKey,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
+    body:JSON.stringify(body)
+  });
+  const json=await resp.json();
+  if(json.error) throw new Error(json.error.message||json.error);
+  return json;
 }
 
 function saveApiKey(){
@@ -592,7 +614,7 @@ function updateDifficultyPips(qIndex){
 function startQuiz(subId,mode){
   if(!apiKey){
     toggleApiDrawer();
-    alert('⚠️ Entrez votre clé API Anthropic (⚙️ en haut à droite) pour générer des questions !');
+    alert('⚠️ Entrez votre clé API Anthropic ou le code famille (⚙️ en haut à droite) pour générer des questions !');
     return;
   }
   showPeriodSelect(subId,mode);
@@ -681,13 +703,7 @@ JSON uniquement sans markdown :
 {"questions":[{"theme":"...","difficulty":1,"question":"...","expected":"réponse complète","keywords":["mot1","mot2","mot3"]}]}`;
 
   try{
-    const resp=await fetch('https://api.anthropic.com/v1/messages',{
-      method:'POST',
-      headers:{'Content-Type':'application/json','x-api-key':apiKey,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
-      body:JSON.stringify({model:MODEL_GENERATION,max_tokens:2000,messages:[{role:'user',content:prompt}]})
-    });
-    const json=await resp.json();
-    if(json.error) throw new Error(json.error.message);
+    const json=await callClaude({model:MODEL_GENERATION,max_tokens:2000,messages:[{role:'user',content:prompt}]});
     const parsed=JSON.parse(json.content[0].text.replace(/```json|```/g,'').trim());
     questions=parsed.questions;
     // Archive question texts to avoid repetition
@@ -791,12 +807,7 @@ Réponse élève : "${ans}"
 JSON uniquement : {"correct":true/false,"partial":true/false,"comment":"1-2 phrases encourageantes","expected":"${q.expected.replace(/"/g,'\\"').replace(/\n/g,' ')}"}`;
 
   try{
-    const resp=await fetch('https://api.anthropic.com/v1/messages',{
-      method:'POST',
-      headers:{'Content-Type':'application/json','x-api-key':apiKey,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
-      body:JSON.stringify({model:MODEL_CORRECTION,max_tokens:400,messages:[{role:'user',content:corrPrompt}]})
-    });
-    const json=await resp.json();
+    const json=await callClaude({model:MODEL_CORRECTION,max_tokens:400,messages:[{role:'user',content:corrPrompt}]});
     const result=JSON.parse(json.content[0].text.replace(/```json|```/g,'').trim());
     sessionResults.push({q:q.question,mode:'open',correct:result.correct,partial:result.partial,theme:q.theme,difficulty:q.difficulty||1,answer:q.expected});
     const fbClass=result.correct?'good':result.partial?'partial':'bad';
