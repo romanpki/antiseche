@@ -1,0 +1,24 @@
+/* ── VOIX : lecture à voix haute et aide à la dictée ── */
+.voix-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:38px;height:38px;min-width:38px;padding:0;
+  border:2px solid #DDE1F2;border-radius:50%;background:#fff;
+  font-size:1.05rem;line-height:1;cursor:pointer;
+  transition:background .2s,border-color .2s,transform .1s;
+  touch-action:manipulation;-webkit-user-select:none;user-select:none
+}
+.voix-btn:active{transform:scale(.94)}
+.voix-btn:focus-visible{outline:3px solid var(--maths-color);outline-offset:2px}
+.voix-btn.on{background:var(--maths-light);border-color:var(--maths-color);animation:voix-pulse 1.2s ease-in-out infinite}
+@keyframes voix-pulse{0%,100%{box-shadow:0 0 0 0 rgba(0,114,178,.35)}50%{box-shadow:0 0 0 6px rgba(0,114,178,0)}}
+@media (prefers-reduced-motion:reduce){.voix-btn.on{animation:none}}
+
+/* Question : en haut à droite, le texte passe à côté */
+.voix-q{float:right;margin:-6px 0 6px 10px}
+/* Correction : en haut à droite du bloc */
+.voix-fb{float:right;margin:-4px -4px 4px 10px;background:rgba(255,255,255,.7)}
+/* Bulle de l'assistant : à la suite du texte */
+.voix-assist{width:36px;height:36px;min-width:36px;margin:4px 0 0 6px;vertical-align:middle;font-size:.95rem}
+
+/* Aide à la dictée (appareils tactiles) */
+.voix-dictee{font-size:.78rem;color:var(--text-light);margin:5px 2px 8px;line-height:1.35}
