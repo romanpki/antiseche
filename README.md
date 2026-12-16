@@ -4,9 +4,13 @@ Site de révisions pour le primaire (CE2, CM1, CM2) et le collège : cours, QCM 
 
 ## Structure
 
-- `index.html` : l'application (écrans, quiz, historique).
+- `index.html` : les écrans (HTML) et la liste des scripts.
+- `css/base.css` : les styles communs. Un module qui a besoin de styles ajoute son propre fichier `css/<module>.css`.
+- `js/core.js` : configuration (modèles, adresse du Worker), appel à Claude (`callClaude`, `claudeText`), stockage (`Store`), navigation, et les événements `App.on('question' | 'feedback' | 'ready', fn)` auxquels les modules s'accrochent.
+- `js/primaire.js`, `js/college.js`, `js/historique.js` : les trois parties de l'application ; `js/app.js` démarre le tout (chargé en dernier).
+- Les scripts et styles sont appelés avec `?v=AAAAMMJJ` : changer ce numéro à chaque mise en ligne pour que Safari ne garde pas une ancienne version en cache.
 - `data/<niveau>/<matiere>.js` : le contenu des cours, un fichier par niveau et par matière. Chaque fichier ajoute une entrée à l'objet `COURS` (thèmes, périodes).
-- Modèles Claude utilisés : constantes `MODEL_GENERATION` et `MODEL_CORRECTION` en tête du script de `index.html`.
+- Modèles Claude utilisés : constantes `MODEL_GENERATION` et `MODEL_CORRECTION` en tête de `js/core.js`.
 
 ## Accueil et liens directs
 
@@ -32,6 +36,6 @@ Les leçons du collège ont des questions fixes, générées à partir des photo
 1. Créer une clé API dédiée dans un workspace séparé de la Console Anthropic, avec un plafond de dépense.
 2. Créer un Worker dans le tableau de bord Cloudflare et y coller `worker/worker.js`.
 3. Dans le Worker (Settings > Variables and Secrets) : `ANTHROPIC_API_KEY` et `FAMILY_CODE` en secrets, `ALLOWED_ORIGIN` = `https://romanpki.github.io`.
-4. Renseigner l'adresse du Worker dans `PROXY_URL`, en tête du script de `index.html`.
+4. Renseigner l'adresse du Worker dans `PROXY_URL`, en tête de `js/core.js`.
 
 Le Worker n'accepte que les modèles listés dans `ALLOWED_MODELS` et plafonne `max_tokens`.
