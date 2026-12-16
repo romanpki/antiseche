@@ -8,6 +8,7 @@ Site de révisions pour le primaire (CE2, CM1, CM2) et le collège : cours, QCM 
 - `css/base.css` : les styles communs. Un module qui a besoin de styles ajoute son propre fichier `css/<module>.css`.
 - `js/core.js` : configuration (modèles, adresse du Worker), appel à Claude (`callClaude`, `claudeText`), stockage (`Store`), navigation, et les événements `App.on('question' | 'feedback' | 'ready', fn)` auxquels les modules s'accrochent.
 - `js/primaire.js`, `js/college.js`, `js/historique.js` : les trois parties de l'application ; `js/app.js` démarre le tout (chargé en dernier).
+- `js/photo.js` (+ `css/photo.css`) : « 📷 Nouvelle leçon » sur l'écran Collège, pour créer une leçon à partir de photos du cahier (voir plus bas).
 - Les scripts et styles sont appelés avec `?v=AAAAMMJJ` : changer ce numéro à chaque mise en ligne pour que Safari ne garde pas une ancienne version en cache.
 - `data/<niveau>/<matiere>.js` : le contenu des cours, un fichier par niveau et par matière. Chaque fichier ajoute une entrée à l'objet `COURS` (thèmes, périodes).
 - Modèles Claude utilisés : constantes `MODEL_GENERATION` et `MODEL_CORRECTION` en tête de `js/core.js`.
@@ -39,3 +40,22 @@ Les leçons du collège ont des questions fixes, générées à partir des photo
 4. Renseigner l'adresse du Worker dans `PROXY_URL`, en tête de `js/core.js`.
 
 Le Worker n'accepte que les modèles listés dans `ALLOWED_MODELS` et plafonne `max_tokens`.
+
+### Leçons créées depuis une photo
+
+Sur l'écran Collège, « 📷 Nouvelle leçon » (visible avec une clé ou un code) : l'enfant choisit la matière, le niveau et 1 à 4 photos de son cahier. Les photos sont réduites dans le navigateur (1 600 px, JPEG), envoyées une seule fois à Claude, puis oubliées. La leçon obtenue est marquée « à vérifier » et peut être supprimée (🗑).
+
+- Code famille : les leçons sont communes à toute la famille, gardées dans le Worker (stockage KV, voir ci-dessous) avec une copie sur l'appareil. Elles ne vont jamais dans ce dépôt public.
+- Clé personnelle : les leçons restent dans le navigateur de l'appareil.
+
+### Activer le stockage des leçons (mode famille)
+
+Sans cette étape, le mode famille marche comme avant et les leçons créées sont gardées sur l'appareil seulement. Étapes dans le tableau de bord Cloudflare (libellés vérifiés le 16/12/2026 sur https://developers.cloudflare.com/kv/get-started/) :
+
+1. Ouvrir la page **Workers KV**, choisir **Create instance**, donner un nom (par exemple `antiseche-lecons`), puis **Create**.
+2. Ouvrir **Workers & Pages**, choisir le Worker `antiseche`, onglet **Bindings**, **Add binding**, puis **KV namespace** > **Add binding**.
+3. **Variable name** : `LESSONS` (exactement), choisir l'espace créé à l'étape 1, puis **Add binding**.
+4. Ouvrir le code du Worker (**Edit code**), y recopier tout `worker/worker.js`, puis **Deploy**.
+5. Vérifier : ouvrir `https://antiseche.romanp-github.workers.dev/version` doit afficher `{"version":"2026-12-16"}`.
+
+Avec le stockage, le Worker applique aussi des plafonds journaliers (heure UTC) : 200 appels par jour, dont 10 avec photos, et 20 essais de code faux par adresse IP. Ces compteurs sont approximatifs (KV n'écrit pas instantanément partout). Le plafond de dépense de la clé dans la Console Anthropic reste la vraie limite. L'offre gratuite de KV (1 000 écritures par jour, une écriture par seconde sur une même clé, voir https://developers.cloudflare.com/kv/platform/limits/) suffit pour cet usage.

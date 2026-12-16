@@ -50,6 +50,7 @@ function buildCollege(){
     return `<div class="group-title">${niv}</div><div class="subject-cards">${cards}</div>`;
   }).join('');
   box.innerHTML=html||'<p class="college-empty">Aucune leçon pour l\'instant.</p>';
+  App.emit('college',{box});
 }
 
 function showCollege(){lastHome='college';buildCollege();showScreen('college');}
