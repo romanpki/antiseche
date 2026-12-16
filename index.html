@@ -910,9 +910,12 @@ function clearHistory(){
 
 init();
 </script>
-  <!-- ── BUY ME A COFFEE ── -->
-<div id="bmc-floating" style="position:fixed;bottom:18px;right:18px;z-index:9999;">
-  <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="romanpki" data-color="#FFDD00" data-emoji="☕" data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#000000" data-coffee-color="#ffffff"></script>
-</div>
+<!-- ── BUY ME A COFFEE ──
+     Chargé dans une iframe isolée (sandbox sans allow-same-origin) :
+     le script tiers ne peut pas lire la clé API stockée dans le navigateur. -->
+<iframe id="bmc-floating" title="Buy me a coffee"
+  sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"
+  style="position:fixed;bottom:12px;right:12px;z-index:9999;width:235px;height:70px;border:0;background:transparent"
+  srcdoc='<!DOCTYPE html><html><head><style>html,body{margin:0;background:transparent;overflow:hidden}</style></head><body><script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="romanpki" data-color="#FFDD00" data-emoji="☕" data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#000000" data-coffee-color="#ffffff"></script><script>document.addEventListener("click",function(e){var a=e.target.closest("a");if(a){a.target="_blank";a.rel="noopener";}},true);</script></body></html>'></iframe>
 </body>
 </html>
