@@ -222,7 +222,8 @@ function showLeconResults(){
 
   const hist=Store.get('cm2_history',[]);
   hist.unshift({id:Date.now(),subject:'lecon:'+lecon.id,mode:'lecon',period:lecon.titre,date:new Date().toLocaleDateString('fr-FR'),score,total,pct,
-    icon:meta.icon,label:meta.label,level:lecon.niveau,color:meta.color});
+    icon:meta.icon,label:meta.label,level:lecon.niveau,color:meta.color,
+    rates:lqResults.filter(r=>!r.correct).map(r=>r.q).slice(0,5)});
   Store.set('cm2_history',hist.slice(0,50));
 
   const sc=`var(--${meta.color}-color)`;

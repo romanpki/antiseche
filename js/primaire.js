@@ -339,7 +339,8 @@ function showResults(){
   const pct=Math.round((score/total)*100);
 
   const hist=Store.get('cm2_history',[]);
-  hist.unshift({id:Date.now(),subject:currentSubject,mode:currentMode,period:currentPeriod?.label||'',date:new Date().toLocaleDateString('fr-FR'),score,total,pct});
+  hist.unshift({id:Date.now(),subject:currentSubject,mode:currentMode,period:currentPeriod?.label||'',date:new Date().toLocaleDateString('fr-FR'),score,total,pct,
+    rates:sessionResults.filter(r=>!r.correct).map(r=>r.q).slice(0,5)});
   Store.set('cm2_history',hist.slice(0,50));
 
   document.getElementById('results-title').textContent=sub.icon+' '+sub.label;
