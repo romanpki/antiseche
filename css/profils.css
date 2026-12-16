@@ -1,0 +1,48 @@
+/* Profils : en-tête, « Qui révise ? », création, filtre de niveau */
+.pf-chip{display:flex;align-items:center;gap:5px;max-width:150px;background:#fff;border:2px solid #E0E0EF;border-radius:50px;padding:4px 10px 4px 6px;font-family:'Nunito',sans-serif;font-weight:800;font-size:0.8rem;color:var(--text);cursor:pointer}
+.pf-chip-av{font-size:1.1rem;line-height:1}
+.pf-chip-nom{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:420px){.pf-chip-nom{display:none}}
+body.pf-choix .pf-chip,body.pf-choix .btn-history{display:none}
+body.pf-choix .app-header>:not(.header-right){pointer-events:none}
+
+.pf-wrap{padding:18px 14px;max-width:760px;margin:0 auto}
+.pf-grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.pf-carte{display:flex;flex-direction:column;align-items:center;gap:4px;padding:20px 10px;background:#fff;border:3px solid transparent;border-radius:var(--radius);box-shadow:var(--shadow);font-family:'Nunito',sans-serif;cursor:pointer;color:var(--text)}
+.pf-carte.pf-actif{border-color:var(--maths-color)}
+.pf-av{font-size:3rem;line-height:1.1}
+.pf-nom{font-family:'Fredoka One',cursive;font-size:1.1rem;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pf-niv{font-size:0.78rem;font-weight:800;color:var(--text-light);background:var(--bg);border-radius:50px;padding:2px 10px}
+.pf-ajout{border:3px dashed #D0D0E2;box-shadow:none;background:transparent;color:var(--text-light)}
+.pf-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+.pf-btn{padding:10px 16px;border:2.5px solid #DDDDE8;border-radius:50px;background:#fff;font-family:'Nunito',sans-serif;font-weight:800;font-size:0.88rem;cursor:pointer;color:var(--text)}
+.pf-btn-suivi{border-color:var(--cm1-color);color:var(--cm1-dark)}
+.pf-gestion{margin-top:16px;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:8px 12px}
+.pf-gestion[hidden]{display:none}
+.pf-ligne{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #EEE}
+.pf-ligne:last-child{border-bottom:none}
+.pf-av-mini{font-size:1.5rem}
+.pf-ligne-nom{flex:1;min-width:0;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pf-btn-mini{padding:7px 10px;border:2px solid #DDDDE8;border-radius:10px;background:#fff;font-family:'Nunito',sans-serif;font-weight:700;font-size:0.8rem;cursor:pointer;color:var(--text)}
+.pf-danger{border-color:var(--error);color:var(--error)}
+
+.pf-form-box{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:16px}
+.pf-accueil .pf-form-box{box-shadow:none;padding:0}
+.pf-label{display:block;font-weight:800;font-size:0.88rem;margin:10px 0 6px}
+.pf-input{display:block;width:100%;margin-top:6px;padding:11px 12px;border:2.5px solid #DDDDE8;border-radius:12px;font-family:'Nunito',sans-serif;font-size:16px;font-weight:700}
+.pf-avatars{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.pf-avatar{font-size:1.7rem;padding:6px 0;border:3px solid transparent;border-radius:14px;background:var(--bg);cursor:pointer}
+.pf-niveaux{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.pf-niveau{padding:10px 0;border:2.5px solid #DDDDE8;border-radius:12px;background:#fff;font-family:'Fredoka One',cursive;font-size:1rem;cursor:pointer;color:var(--text)}
+.pf-avatar.pf-sel,.pf-niveau.pf-sel{border-color:var(--maths-color);background:var(--maths-light)}
+.pf-msg{min-height:1.2em;color:var(--error);font-weight:800;font-size:0.85rem;margin:8px 0}
+.pf-lien{background:none;border:none;padding:4px;color:var(--maths-color);font-family:'Nunito',sans-serif;font-weight:800;font-size:inherit;text-decoration:underline;cursor:pointer}
+.pf-plustard{display:block;margin:2px auto 0;font-size:0.88rem}
+
+.pf-accueil{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;margin-bottom:18px;border-top:5px solid var(--maths-color)}
+.pf-accueil-titre{font-family:'Fredoka One',cursive;font-size:1.15rem}
+.pf-accueil-txt{color:var(--text-light);font-size:0.86rem;font-weight:600;margin-top:3px}
+
+.pf-barre{background:#fff;border-radius:12px;padding:8px 12px;margin:0 0 6px;font-weight:800;font-size:0.86rem;color:var(--text-light);box-shadow:var(--shadow)}
+.pf-barre[hidden]{display:none}
+.pf-cache{display:none!important}
