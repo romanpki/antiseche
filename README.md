@@ -1,1 +1,29 @@
-# cm2-revisions
+# L'Antisèche
+
+Site de révisions pour le primaire (CE2, CM1, CM2) et le collège : cours, QCM et questions ouvertes générés par Claude à partir du cours.
+
+## Structure
+
+- `index.html` : l'application (écrans, quiz, historique).
+- `data/<niveau>/<matiere>.js` : le contenu des cours, un fichier par niveau et par matière. Chaque fichier ajoute une entrée à l'objet `COURS` (thèmes, périodes).
+- Modèles Claude utilisés : constantes `MODEL_GENERATION` et `MODEL_CORRECTION` en tête du script de `index.html`.
+
+## Ajouter une matière
+
+1. Créer `data/<niveau>/<matiere>.js` sur le modèle d'un fichier existant.
+2. L'ajouter dans la liste des `<script src="data/...">` de `index.html`.
+3. L'ajouter dans `HOME_GROUPS` pour qu'elle apparaisse sur l'accueil.
+
+## Deux façons d'utiliser le site
+
+- **Clé personnelle** : chaque visiteur saisit sa propre clé API Anthropic (⚙️). Elle reste dans son navigateur et les appels partent directement chez Anthropic.
+- **Code famille** : on saisit un code à la place de la clé. Les appels passent par la fonction `worker/worker.js` (Cloudflare Worker), qui vérifie le code et utilise une clé gardée côté serveur. Une saisie qui ne commence pas par `sk-ant-` est traitée comme un code famille.
+
+### Activer le mode famille
+
+1. Créer une clé API dédiée dans un workspace séparé de la Console Anthropic, avec un plafond de dépense.
+2. Créer un Worker dans le tableau de bord Cloudflare et y coller `worker/worker.js`.
+3. Dans le Worker (Settings > Variables and Secrets) : `ANTHROPIC_API_KEY` et `FAMILY_CODE` en secrets, `ALLOWED_ORIGIN` = `https://romanpki.github.io`.
+4. Renseigner l'adresse du Worker dans `PROXY_URL`, en tête du script de `index.html`.
+
+Le Worker n'accepte que les modèles listés dans `ALLOWED_MODELS` et plafonne `max_tokens`.
