@@ -46,6 +46,44 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
 /* ── SCREENS ── */
 .screen{display:none}.screen.active{display:block}
 
+/* ── HUB ── */
+.hub-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:520px){.hub-cards{grid-template-columns:1fr}}
+.hub-card{display:flex;flex-direction:column;align-items:center;gap:6px;padding:26px 14px;border-radius:var(--radius);border:3px solid transparent;background:#fff;box-shadow:var(--shadow);cursor:pointer;font-family:'Nunito',sans-serif;transition:transform .15s,box-shadow .15s}
+.hub-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.hub-primaire{border-color:var(--maths-color)}.hub-college{border-color:var(--cm1-color)}
+.hub-icon{font-size:2.6rem}.hub-name{font-family:'Fredoka One',cursive;font-size:1.5rem;color:var(--text)}
+.hub-desc{font-size:0.8rem;font-weight:700;color:var(--text-light);text-align:center}
+.btn-hub-back{background:none;border:none;color:var(--text-light);font-family:'Nunito',sans-serif;font-weight:800;font-size:0.8rem;cursor:pointer;padding:0;margin-bottom:6px}
+/* ── COLLÈGE ── */
+.college-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);border-left:6px solid #DDD;overflow:hidden}
+.college-card-head{font-family:'Fredoka One',cursive;font-size:1.1rem;padding:12px 16px}
+.lecon-item{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 16px;border-top:1px solid #EEE}
+.lecon-title{font-weight:800;font-size:0.92rem}
+.lecon-count{display:block;font-size:0.72rem;font-weight:700;color:var(--text-light)}
+.lecon-btns{display:flex;gap:6px}
+.btn-lecon,.btn-lecon-err{border:none;border-radius:50px;padding:8px 14px;font-family:'Nunito',sans-serif;font-weight:800;font-size:0.8rem;cursor:pointer;color:#fff}
+.btn-lecon-err{background:var(--error-bg);color:var(--error-text);border:2px solid var(--error)}
+.college-empty{text-align:center;color:var(--text-light);font-weight:700}
+.vf-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.vf-btn{text-align:center;justify-content:center}
+.trous-text{font-size:0.98rem;font-weight:700;line-height:2.4;margin-bottom:4px}
+.trou-input{width:9em;padding:4px 8px;margin:0 4px;border:2.5px solid #DDDDE8;border-radius:8px;font-family:'Nunito',sans-serif;font-size:0.92rem;font-weight:800;outline:none}
+.trou-input:focus{border-color:var(--maths-color)}
+.trou-ok{border-color:var(--success);background:var(--success-bg)}.trou-ko{border-color:var(--error);background:var(--error-bg);text-decoration:line-through}
+.trou-sol{font-weight:800;color:var(--success-text);background:var(--success-bg);border-radius:6px;padding:2px 6px}
+.ideal{background:#F5F5FA;border-radius:10px;padding:12px 14px;margin-top:10px;font-size:0.88rem;line-height:1.6}
+.notions{margin-top:6px;font-size:0.78rem;font-weight:700;color:var(--text-light)}
+.notion{display:inline-block;background:#fff;border:1.5px solid #DDDDE8;border-radius:50px;padding:2px 9px;margin:3px 3px 0 0}
+.notion-ok{border-color:var(--success);color:var(--success-text);background:var(--success-bg)}
+.self-eval-q{font-weight:800;font-size:0.86rem;margin:12px 0 6px}
+.self-eval-btns{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.se-btn{padding:10px 6px;border-radius:10px;font-family:'Nunito',sans-serif;font-weight:800;font-size:0.82rem;cursor:pointer;border:2.5px solid}
+.se-good{background:var(--success-bg);border-color:var(--success);color:var(--success-text)}
+.se-partial{background:var(--partial-bg);border-color:var(--partial);color:var(--partial-text)}
+.se-bad{background:var(--error-bg);border-color:var(--error);color:var(--error-text)}
+.se-btn:disabled{opacity:.5;cursor:default}
+
 /* ── HOME ── */
 #home{padding:20px 14px;max-width:760px;margin:0 auto}
 .welcome{text-align:center;margin-bottom:20px}
@@ -338,10 +376,10 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
 
 <!-- HEADER -->
 <header class="app-header">
-  <span class="logo">📚</span>
-  <div>
-    <div style="font-family:'Fredoka One',cursive;font-size:0.95rem;color:var(--text)">Mes Révisions</div>
-    <div class="header-sub">CM1 · CM2 · Toutes matières</div>
+  <span class="logo" style="cursor:pointer" onclick="goHub()">📚</span>
+  <div style="cursor:pointer" onclick="goHub()">
+    <div style="font-family:'Fredoka One',cursive;font-size:0.95rem;color:var(--text)">L'Antisèche</div>
+    <div class="header-sub">Primaire · Collège</div>
   </div>
   <div class="header-right">
     <button class="btn-history" onclick="showScreen('history')">▦ Progrès</button>
@@ -360,10 +398,42 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
 </div>
 
 <!-- HOME -->
-<div id="home" class="screen active">
-  <div id="home-inner" style="padding:18px 14px;max-width:760px;margin:0 auto">
+<div id="hub" class="screen active">
+  <div style="padding:18px 14px;max-width:760px;margin:0 auto">
     <div class="welcome">
       <h1>Bonjour !<br>Prêt à réviser ? 🚀</h1>
+      <p>Choisis ton école</p>
+    </div>
+    <div class="hub-cards">
+      <button class="hub-card hub-primaire" onclick="goPrimaire()">
+        <span class="hub-icon">🎒</span><span class="hub-name">Primaire</span>
+        <span class="hub-desc">CM1 · CM2 · cours, QCM et questions</span>
+      </button>
+      <button class="hub-card hub-college" onclick="goCollege()">
+        <span class="hub-icon">🏫</span><span class="hub-name">Collège</span>
+        <span class="hub-desc">6e · leçons du cahier en questions</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- COLLÈGE -->
+<div id="college" class="screen">
+  <div style="padding:18px 14px;max-width:760px;margin:0 auto">
+    <button class="btn-hub-back" onclick="goHub()">← Primaire · Collège</button>
+    <div class="welcome">
+      <h1>Collège 🏫</h1>
+      <p>Choisis une leçon · Réponds · Refais tes erreurs</p>
+    </div>
+    <div id="college-cards"></div>
+  </div>
+</div>
+
+<div id="home" class="screen">
+  <div id="home-inner" style="padding:18px 14px;max-width:760px;margin:0 auto">
+    <button class="btn-hub-back" onclick="goHub()">← Primaire · Collège</button>
+    <div class="welcome">
+      <h1>Primaire 🎒</h1>
       <p>Choisis une matière · Lis le cours · Lance un quiz</p>
     </div>
     <div class="subject-cards" id="subject-cards"></div>
@@ -404,7 +474,7 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
 <!-- RESULTS -->
 <div id="results" class="screen">
   <div class="results-header">
-    <button class="btn-back" onclick="showScreen('home')">←</button>
+    <button class="btn-back" onclick="backHome()">←</button>
     <div style="font-family:'Fredoka One',cursive;font-size:1.1rem" id="results-title"></div>
   </div>
   <div class="results-body" id="results-body"></div>
@@ -425,7 +495,7 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
 <!-- HISTORY -->
 <div id="history" class="screen">
   <div class="history-header">
-    <button class="btn-back" onclick="showScreen('home')">←</button>
+    <button class="btn-back" onclick="backHome()">←</button>
     <div style="font-family:'Fredoka One',cursive;font-size:1.1rem">▦ Mes Progrès</div>
   </div>
   <div class="history-body" id="history-body"></div>
@@ -444,6 +514,9 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
 <script src="data/cm1/sciences.js"></script>
 <script src="data/cm2/emc.js"></script>
 <script src="data/cm1/emc.js"></script>
+<script>const LECONS = [];</script>
+<script src="data/college/6e/svt.js"></script>
+<script src="data/college/6e/allemand.js"></script>
 <script>
 
 // ════════════════════════════════════════════════════════════════
@@ -575,6 +648,12 @@ function toggleApiDrawer(){
   drawer.className='api-drawer'+(apiDrawerOpen?' open':'');
   document.getElementById('gearBtn').classList.toggle('active',apiDrawerOpen||!!apiKey);
 }
+
+let lastHome='hub';
+function goHub(){lastHome='hub';history.replaceState(null,'',location.pathname);showScreen('hub');}
+function goPrimaire(){lastHome='home';history.replaceState(null,'','#primaire');showScreen('home');}
+function goCollege(){history.replaceState(null,'','#college');showCollege();}
+function backHome(){if(lastHome==='college') showCollege(); else showScreen(lastHome);}
 
 function showScreen(name){
   document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
@@ -825,6 +904,10 @@ JSON uniquement : {"correct":true/false,"partial":true/false,"comment":"1-2 phra
 
 function nextQuestion(){currentQ++;renderQuestion();window.scrollTo(0,0);}
 function confirmQuit(){
+  if(currentMode==='lecon'){
+    if(lqIndex===0||confirm('Quitter la leçon ? Tes réponses ne seront pas enregistrées.')){document.querySelector('#quiz .difficulty-row').style.display='';showCollege();}
+    return;
+  }
   if(questions.length===0||currentQ===0){showScreen('home');return;}
   if(confirm('Quitter le quiz ? Tes réponses ne seront pas enregistrées.')) showScreen('period-select');
 }
@@ -870,7 +953,7 @@ function showResults(){
     <div class="section-title">Détail des réponses</div>
     <div class="results-review">${review}</div>
     <button class="btn-primary" style="background:${sc}" onclick="showPeriodSelect('${currentSubject}','${currentMode}')">🔄 Rejouer</button>
-    <button class="btn-secondary" onclick="showScreen('home')">🏠 Accueil</button>`;
+    <button class="btn-secondary" onclick="backHome()">🏠 Accueil</button>`;
   showScreen('results');
 }
 
@@ -888,7 +971,7 @@ function renderHistory(){
   const sc=p=>p>=80?'score-good':p>=50?'score-mid':'score-bad';
 
   const list=hist.map(h=>{
-    const sub=COURS[h.subject]||{icon:'📚',shortLabel:h.subject,level:'',color:'maths'};
+    const sub=h.label?{icon:h.icon,shortLabel:h.label,level:h.level,color:h.color}:(COURS[h.subject]||{icon:'📚',shortLabel:h.subject,level:'',color:'maths'});
     return `
       <div class="history-item">
         <div class="history-badge ${h.subject}" style="background:var(--${sub.color}-light);border:2px solid var(--${sub.color}-color)">
@@ -896,7 +979,7 @@ function renderHistory(){
           <span class="mini-badge" style="background:var(--${sub.color}-color)">${sub.level}</span>
         </div>
         <div class="history-info">
-          <h4>${sub.shortLabel} ${sub.level} · ${h.mode==='qcm'?'QCM':'Questions ouvertes'}${h.period?' · '+h.period:''}</h4>
+          <h4>${sub.shortLabel} ${sub.level} · ${h.mode==='qcm'?'QCM':h.mode==='lecon'?'Leçon':'Questions ouvertes'}${h.period?' · '+h.period:''}</h4>
           <p>${h.date}</p>
         </div>
         <div class="history-score ${sc(h.pct)}">${h.score}/${h.total}</div>
@@ -920,6 +1003,12 @@ function clearHistory(){
 }
 
 init();
+</script>
+<script src="js/college.js"></script>
+<script>
+// Ouverture directe : …/#primaire ou …/#college (favori de chaque enfant)
+if(location.hash==='#college') showCollege();
+else if(location.hash==='#primaire'){lastHome='home';showScreen('home');}
 </script>
 <!-- ── BUY ME A COFFEE ──
      Chargé dans une iframe isolée (sandbox sans allow-same-origin) :
