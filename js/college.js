@@ -16,7 +16,7 @@ const MATIERES_COLLEGE = {
 };
 const NIVEAUX_COLLEGE = ['6e','5e','4e','3e'];
 
-let lecon=null, lqList=[], lqIndex=0, lqResults=[];
+let lecon=null, lqList=[], lqIndex=0, lqResults=[], lqDefi=false;
 
 const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[’']/g,"'").replace(/\s+/g,' ').trim();
 const errKey=id=>`ant_err_${id}`;
@@ -40,6 +40,7 @@ function buildCollege(){
           <div class="lecon-btns">
             <button class="btn-lecon" style="background:var(--${meta.color}-color)" onclick="startLecon('${l.id}')">▶ Réviser</button>
             ${nErr?`<button class="btn-lecon-err" onclick="startLecon('${l.id}',true)">↻ Mes erreurs (${nErr})</button>`:''}
+            <button class="btn-lecon-defi" title="Les QCM deviennent des questions à écrire" onclick="startLecon('${l.id}',false,true)">🎯 Défi</button>
           </div>
         </div>`;}).join('');
       return `<div class="college-card" style="border-left-color:var(--${meta.color}-color)">
@@ -56,13 +57,14 @@ function buildCollege(){
 function showCollege(){lastHome='college';buildCollege();showScreen('college');}
 
 // ── Lancement d'une leçon ────────────────────────────────────────
-function startLecon(id,onlyErrors){
+function startLecon(id,onlyErrors,defi){
   lecon=LECONS.find(l=>l.id===id);
+  lqDefi=!!defi;
   const meta=MATIERES_COLLEGE[lecon.matiere]||{icon:'📘',color:'maths'};
   let idx=lecon.questions.map((_,i)=>i);
   if(onlyErrors){const e=getErrors(id);idx=idx.filter(i=>e.includes(i));}
   lqList=shuffle(idx); lqIndex=0; lqResults=[];
-  document.getElementById('quiz-title').textContent=`${meta.icon} ${lecon.titre}${onlyErrors?' · erreurs':''}`;
+  document.getElementById('quiz-title').textContent=`${meta.icon} ${lecon.titre}${onlyErrors?' · erreurs':''}${lqDefi?' · défi':''}`;
   document.getElementById('quiz-title').style.color=`var(--${meta.color}-color)`;
   document.getElementById('progress-bar').style.background=`var(--${meta.color}-color)`;
   document.querySelector('#quiz .difficulty-row').style.display='none';
@@ -79,9 +81,16 @@ function renderLeconQ(){
   const qi=lqList[lqIndex], q=lecon.questions[qi];
   document.getElementById('progress-bar').style.width=(lqIndex/lqList.length*100)+'%';
   document.getElementById('quiz-progress-text').textContent=`Question ${lqIndex+1} / ${lqList.length}`;
-  const tag={qcm:'QCM',vf:'Vrai ou faux',trous:'Texte à trous',ouverte:'Question écrite'}[q.type]||'';
+  const ecrit=q.type==='qcm'&&lqDefi&&q.choix[q.bonne].length<=70;
+  q._ecrit=ecrit; q._indice=false;
+  const tag=ecrit?'Défi · réponse à écrire':({qcm:'QCM',vf:'Vrai ou faux',trous:'Texte à trous',ouverte:'Question écrite'}[q.type]||'');
   let body='';
-  if(q.type==='qcm'){
+  if(ecrit){
+    body=`<div id="ecrit-zone"><input class="trou-input ecrit-input" id="ecrit-ans" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ta réponse" onkeydown="if(event.key==='Enter')answerEcrit()">
+      <button class="btn-submit" id="btn-submit" style="background:${leconColor()};color:#fff" onclick="answerEcrit()">Valider ✓</button>
+      <button class="btn-indice" onclick="showChoixIndice()">💡 Voir les choix (compte à moitié)</button></div>
+      <div class="self-eval" id="self-eval"></div>`;
+  }else if(q.type==='qcm'){
     q._order=shuffle(q.choix.map((_,i)=>i));
     body=`<div class="choices">${q._order.map((ci,k)=>`
       <button class="choice-btn" id="lc-${ci}" onclick="answerQcm(${ci})"><span class="choice-letter">${'ABCD'[k]}</span><span>${esc(q.choix[ci])}</span></button>`).join('')}</div>`;
@@ -108,10 +117,10 @@ function renderLeconQ(){
       <button class="btn-next" id="btn-next" style="background:${leconColor()}" onclick="lqIndex++;renderLeconQ();window.scrollTo(0,0)">
         ${lqIndex===lqList.length-1?'Voir mes résultats 🎉':'Question suivante →'}</button>
     </div>`;
-  const first=document.querySelector('.trou-input'); if(first) first.focus();
+  const first=document.querySelector('.trou-input'); if(first&&!('ontouchstart' in window)) first.focus();
   const meta=MATIERES_COLLEGE[lecon.matiere]||{label:lecon.matiere};
   App.emit('question',{card:document.querySelector('#question-area .question-card'),level:lecon.niveau,matiere:meta.label,
-    question:q.question,choix:q.type==='qcm'?q._order.map(ci=>q.choix[ci]):q.type==='vf'?['Vrai','Faux']:null});
+    question:q.question,choix:q.type==='qcm'&&!ecrit?q._order.map(ci=>q.choix[ci]):q.type==='vf'?['Vrai','Faux']:null});
 }
 
 function recordLecon(status,feedbackHtml){
@@ -133,7 +142,53 @@ function answerQcm(ci){
   const ok=ci===q.bonne;
   document.getElementById('lc-'+ci).classList.add(ok?'correct':'wrong');
   if(!ok) document.getElementById('lc-'+q.bonne).classList.add('correct');
-  recordLecon(ok?'good':'bad',esc(q.explication||''));
+  recordLecon(ok?(q._indice?'partial':'good'):'bad',esc(q.explication||''));
+}
+
+// ── Mode défi : un QCM devient une réponse à écrire ──────────────
+const ARTICLES=/^(?:(?:le|la|les|un|une|des|du|de|der|die|das|den|dem|ein|eine|einen)\s+|l'\s*)/;
+function coeur(s){let t=norm(s).replace(/[.,;:!?«»"()]/g,' ').replace(/\s+/g,' ').trim();let p;do{p=t;t=t.replace(ARTICLES,'');}while(t!==p);return t;}
+function proche(a,b){ // distance d'édition tolérant 1 faute pour 5 lettres
+  if(Math.abs(a.length-b.length)>2) return false;
+  const d=Array.from({length:a.length+1},(_,i)=>[i]);
+  for(let j=1;j<=b.length;j++) d[0][j]=j;
+  for(let i=1;i<=a.length;i++) for(let j=1;j<=b.length;j++)
+    d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
+  return d[a.length][b.length]<=Math.max(1,Math.floor(b.length/5));
+}
+function ecritJuste(ans,attendu){
+  const a=coeur(ans), b=coeur(attendu);
+  if(!a) return false;
+  if(a===b||proche(a,b)) return true;
+  const mots=b.split(' ').filter(w=>w.length>3);
+  return mots.length>1&&mots.every(w=>a.split(' ').some(x=>x===w||proche(x,w)));
+}
+function answerEcrit(){
+  const q=lecon.questions[lqList[lqIndex]];
+  const el=document.getElementById('ecrit-ans'); const ans=el.value.trim();
+  if(!ans){el.focus();return;}
+  el.disabled=true;
+  document.querySelectorAll('#ecrit-zone button').forEach(b=>b.style.display='none');
+  const bonne=q.choix[q.bonne];
+  if(ecritJuste(ans,bonne)){
+    el.classList.add('trou-ok');
+    recordLecon('good',`<p><strong>Réponse :</strong> ${esc(bonne)}</p>${esc(q.explication||'')}`);
+    return;
+  }
+  document.getElementById('self-eval').innerHTML=`<div class="ideal"><p><strong>Réponse attendue :</strong> ${esc(bonne)}</p></div>
+    <div class="self-eval-q">Ta réponse veut dire la même chose ?</div>
+    <div class="self-eval-btns">
+      <button class="se-btn se-good" onclick="selfEval('good')">Oui, j'avais juste</button>
+      <button class="se-btn se-partial" onclick="selfEval('partial')">En partie</button>
+      <button class="se-btn se-bad" onclick="selfEval('bad')">Non</button>
+    </div>`;
+}
+function showChoixIndice(){
+  const q=lecon.questions[lqList[lqIndex]];
+  q._indice=true;
+  q._order=shuffle(q.choix.map((_,i)=>i));
+  document.getElementById('ecrit-zone').outerHTML=`<div class="choices">${q._order.map((ci,k)=>`
+    <button class="choice-btn" id="lc-${ci}" onclick="answerQcm(${ci})"><span class="choice-letter">${'ABCD'[k]}</span><span>${esc(q.choix[ci])}</span></button>`).join('')}</div>`;
 }
 
 function answerVf(v){
@@ -204,7 +259,8 @@ JSON uniquement : {"correct":true/false,"partial":true/false,"comment":"1-2 phra
 
 function selfEval(st){
   document.querySelectorAll('.se-btn').forEach(b=>b.disabled=true);
-  recordLecon(st,'');
+  const q=lecon.questions[lqList[lqIndex]];
+  recordLecon(st,q._ecrit?esc(q.explication||''):'');
 }
 
 // ── Résultats ────────────────────────────────────────────────────
@@ -246,7 +302,8 @@ function showLeconResults(){
     <div class="section-title">Détail des réponses</div>
     <div class="results-review">${review}</div>
     ${nErr?`<button class="btn-primary" style="background:${sc}" onclick="startLecon('${lecon.id}',true)">↻ Refaire mes erreurs (${nErr})</button>`:''}
-    <button class="btn-${nErr?'secondary':'primary'}" ${nErr?'':`style="background:${sc}"`} onclick="startLecon('${lecon.id}')">🔄 Recommencer la leçon</button>
+    <button class="btn-${nErr?'secondary':'primary'}" ${nErr?'':`style="background:${sc}"`} onclick="startLecon('${lecon.id}')">🔄 Recommencer (questions mélangées)</button>
+    <button class="btn-secondary" style="margin-top:8px" onclick="startLecon('${lecon.id}',false,true)">🎯 Mode défi : sans les choix des QCM</button>
     <button class="btn-secondary" style="margin-top:8px" onclick="showCollege()">🏫 Retour au collège</button>`;
   document.querySelector('#quiz .difficulty-row').style.display='';
   showScreen('results');
