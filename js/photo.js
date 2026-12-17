@@ -5,10 +5,10 @@
 // et de college.js (LECONS, MATIERES_COLLEGE, NIVEAUX_COLLEGE, buildCollege, showCollege, errKey).
 
 const Photo=(()=>{
-  const MAX_PHOTOS=4, COTE_MAX=1600, QUALITE=0.8;
+  const MAX_PHOTOS=10, COTE_MAX=1600, QUALITE=0.8;
   const CACHE_FAMILLE='ant_lecons_famille_cache', LOCALES='ant_lecons_locales';
   const ID_OK=/^u-[A-Za-z0-9_-]{1,40}$/;
-  const st={maxTotal:4_500_000, images:[], matiere:'svt', niveau:'6e', brouillon:null, notice:'', occupe:false};
+  const st={maxTotal:5_500_000, images:[], matiere:'svt', niveau:'6e', brouillon:null, notice:'', occupe:false};
 
   // ── Validation d'une leçon (réponse de Claude ou leçon stockée) ──
   const txt=v=>typeof v==='string'?v.trim():'';
@@ -170,15 +170,16 @@ const Photo=(()=>{
   function formulaire(message){
     const opts=Object.entries(MATIERES_COLLEGE).map(([k,m])=>`<option value="${k}"${k===st.matiere?' selected':''}>${m.icon} ${esc(m.label)}</option>`).join('');
     const nivs=NIVEAUX_COLLEGE.map(n=>`<option${n===st.niveau?' selected':''}>${n}</option>`).join('');
-    const vign=st.images.map(i=>`<img class="photo-thumb" alt="" src="data:image/jpeg;base64,${i}">`).join('');
+    const vign=st.images.map((i,k)=>`<span class="photo-vign"><img class="photo-thumb" alt="Photo ${k+1}" src="data:image/jpeg;base64,${i}"><button type="button" class="photo-suppr" data-suppr="${k}" aria-label="Retirer la photo ${k+1}">✕</button></span>`).join('');
+    const plein=st.images.length>=MAX_PHOTOS;
     corps().innerHTML=`<div class="photo-card">
       <label class="photo-label">Matière
         <select id="photo-matiere" class="photo-select">${opts}</select></label>
       <label class="photo-label">Niveau
         <select id="photo-niveau" class="photo-select">${nivs}</select></label>
       <div class="photo-label">Photos de la leçon (1 à ${MAX_PHOTOS})</div>
-      <label class="photo-pick">📷 Choisir ou prendre des photos
-        <input id="photo-input" type="file" accept="image/*" multiple></label>
+      <label class="photo-pick${plein?' photo-pick-off':''}">📷 ${st.images.length?'Ajouter des photos':'Choisir ou prendre des photos'}
+        <input id="photo-input" type="file" accept="image/*" multiple${plein?' disabled':''}></label>
       <div class="photo-thumbs">${vign}</div>
       <div class="photo-msg" id="photo-msg">${message?esc(message):st.images.length?`${st.images.length} photo${st.images.length>1?'s':''} prête${st.images.length>1?'s':''}.`:''}</div>
       <button class="btn-primary photo-go" type="button" data-act="creer"${st.images.length?'':' disabled'}>✨ Créer la leçon</button>
@@ -186,7 +187,8 @@ const Photo=(()=>{
     </div>`;
     document.getElementById('photo-matiere').addEventListener('change',e=>st.matiere=e.target.value);
     document.getElementById('photo-niveau').addEventListener('change',e=>st.niveau=e.target.value);
-    document.getElementById('photo-input').addEventListener('change',e=>choisir(e.target.files));
+    document.getElementById('photo-input').addEventListener('change',e=>{const f=[...e.target.files];e.target.value='';choisir(f);});
+    corps().querySelectorAll('[data-suppr]').forEach(b=>b.addEventListener('click',()=>{st.images.splice(+b.dataset.suppr,1);formulaire();}));
   }
 
   function reduire(file){
@@ -213,17 +215,19 @@ const Photo=(()=>{
   async function choisir(files){
     files=[...(files||[])];
     if(!files.length) return;
-    if(files.length>MAX_PHOTOS){st.images=[];return formulaire(`${MAX_PHOTOS} photos au maximum. Choisis-en moins.`);}
+    const place=MAX_PHOTOS-st.images.length;
+    if(files.length>place) return formulaire(place>0
+      ?`${MAX_PHOTOS} photos au maximum : tu peux encore en ajouter ${place}.`
+      :`${MAX_PHOTOS} photos au maximum. Retire une photo pour en ajouter une autre.`);
     document.getElementById('photo-msg').textContent='⏳ Préparation des photos…';
     let images;
     try{images=[];for(const f of files) images.push(await reduire(f));}
-    catch(e){st.images=[];return formulaire('Une des photos ne peut pas être ouverte. Essaie avec une autre photo.');}
-    const total=images.reduce((s,i)=>s+i.length,0);
+    catch(e){return formulaire('Une des photos ne peut pas être ouverte. Essaie avec une autre photo.');}
+    const total=[...st.images,...images].reduce((s,i)=>s+i.length,0);
     if(total>st.maxTotal){
-      st.images=[];
-      return formulaire(`Les photos sont trop lourdes (${(total/1e6).toFixed(1).replace('.',',')} Mo, maximum ${(st.maxTotal/1e6).toFixed(1).replace('.',',')} Mo). Choisis moins de photos.`);
+      return formulaire(`Les photos sont trop lourdes (${(total/1e6).toFixed(1).replace('.',',')} Mo, maximum ${(st.maxTotal/1e6).toFixed(1).replace('.',',')} Mo). Ajoute moins de photos.`);
     }
-    st.images=images;
+    st.images=[...st.images,...images];
     formulaire();
   }
 
