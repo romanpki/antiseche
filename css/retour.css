@@ -1,0 +1,5 @@
+.btn-retour{display:block;background:none;border:none;color:#777;font-family:'Nunito',sans-serif;font-weight:800;font-size:0.85rem;cursor:pointer;padding:0 0 10px;margin:0}
+.retour-bar{display:flex;justify-content:space-between;align-items:center;background:#FFF6D9;border-radius:10px;padding:8px 12px;margin-bottom:12px;font-weight:800;font-size:0.85rem;color:#7A5B00}
+.retour-nav{display:flex;gap:6px}
+.btn-retour-nav{border:2px solid #E5D49A;background:#fff;border-radius:50px;padding:4px 12px;font-family:'Nunito',sans-serif;font-weight:800;cursor:pointer;color:#7A5B00}
+.btn-retour-courante{display:block;width:100%;margin-top:14px;padding:12px;font-size:0.95rem}
