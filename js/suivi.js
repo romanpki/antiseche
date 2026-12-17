@@ -106,8 +106,32 @@ const Suivi=(function(){
         <button class="btn-back" type="button" onclick="Profils.ecranQui()">←</button>
         <div style="font-family:'Fredoka One',cursive;font-size:1.1rem">👪 Suivi des révisions</div>
       </div>
-      <div class="sv-body">${l.length?l.map(carte).join(''):'<p class="sv-vide">Aucun profil.</p>'}</div>`;
+      <div class="sv-body">${l.length?l.map(carte).join(''):'<p class="sv-vide">Aucun profil.</p>'}<div id="sv-conso"></div></div>`;
     showScreen('suivi');
+    conso();
+  }
+
+  // Consommation API par code (mode famille uniquement, Worker 2026-12-17 ou plus).
+  async function conso(){
+    const box=document.getElementById('sv-conso');
+    if(!box||!isFamilyCode(apiKey)||!PROXY_URL) return;
+    box.innerHTML='<div class="sv-carte"><div class="sv-sous">Consommation API</div><p class="sv-vide">Chargement…</p></div>';
+    try{
+      const r=await fetch(PROXY_URL.replace(/\/$/,'')+'/usage',{headers:{'x-family-code':apiKey}});
+      if(!r.ok) throw new Error(r.status);
+      const j=await r.json();
+      const eur=v=>(v||0).toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2})+' $';
+      const mois=Object.keys(j.mois).sort().reverse();
+      const nomMois=m=>new Date(m+'-15').toLocaleDateString('fr-FR',{month:'long',year:'numeric'});
+      box.innerHTML=`<div class="sv-carte"><div class="sv-sous">Consommation API (estimation)</div>
+        <table class="sv-conso"><tr><th>Code</th>${mois.map(m=>`<th>${esc(nomMois(m))}</th>`).join('')}</tr>
+        ${Object.keys(j.mois[mois[0]]).map(n=>`<tr><td>${esc(n)}</td>${mois.map(m=>{const u=j.mois[m][n]||{};
+          return `<td><strong>${eur(u.cout)}</strong><br><span>${u.appels||0} appels${u.images?` · ${u.images} photos`:''}</span></td>`;}).join('')}</tr>`).join('')}
+        </table>
+        <p class="sv-note">Estimation à partir des tokens comptés par le Worker. La facture réelle est dans la Console Anthropic.</p></div>`;
+    }catch(e){
+      box.innerHTML=`<div class="sv-carte"><div class="sv-sous">Consommation API</div><p class="sv-vide">Indisponible : le Worker doit être mis à jour (version du 17/12).</p></div>`;
+    }
   }
 
   return {stats,afficher};

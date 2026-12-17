@@ -138,7 +138,7 @@ const Photo=(()=>{
     const nb=bar.querySelector('.photo-new'); if(nb) nb.addEventListener('click',ouvrir);
     box.querySelectorAll('.lecon-item').forEach(item=>{
       const b=item.querySelector('.btn-lecon');
-      const m=b&&(b.getAttribute('onclick')||'').match(/startLecon\('(u-[A-Za-z0-9_-]+)'\)/);
+      const m=b&&(b.getAttribute('onclick')||'').match(/(?:startLecon|choisirLecon)\('(u-[A-Za-z0-9_-]+)'/);
       const l=m&&LECONS.find(x=>x.id===m[1]); if(!l) return;
       item.classList.add('lecon-photo');
       if(l.aVerifier) item.querySelector('.lecon-title').insertAdjacentHTML('beforeend',' <span class="badge-verifier">à vérifier</span>');

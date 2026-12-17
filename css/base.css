@@ -370,3 +370,15 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
 .prog-head{font-weight:800;font-size:1rem;margin-bottom:8px}
 .prog-desc{display:block;font-weight:600;font-size:0.78rem;color:#777;margin-top:2px}
 .prog-btns{display:flex;gap:6px;flex-wrap:wrap}
+details.college-card>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+details.college-card>summary::-webkit-details-marker{display:none}
+details.college-card>summary::after{content:'▾';margin-left:auto;font-size:1rem;transition:transform .2s}
+details.college-card:not([open])>summary::after{transform:rotate(-90deg)}
+.college-resume{font-family:'Nunito',sans-serif;font-size:0.75rem;font-weight:700;opacity:.75}
+.prog-item{background:#FAFAFD}
+.mix-overlay{position:fixed;inset:0;background:rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;z-index:200;padding:16px}
+.mix-box{background:#fff;border-radius:16px;padding:20px;max-width:420px;width:100%;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.mix-titre{font-family:'Fredoka One',cursive;font-size:1.1rem;margin-bottom:6px}
+.mix-box select{width:100%;padding:10px;border-radius:10px;border:2px solid #DDD;font-family:'Nunito',sans-serif;font-weight:700;margin:8px 0 12px}
+.mix-box .btn-secondary{margin-top:8px}
+.mix-annuler{display:block;margin:10px auto 0;background:none;border:none;color:#777;font-weight:700;cursor:pointer;text-decoration:underline}

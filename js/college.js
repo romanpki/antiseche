@@ -23,54 +23,126 @@ const errKey=id=>`ant_err_${id}`;
 function getErrors(id){return Store.get(errKey(id),[]);}
 function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 
-// ── Écran Collège : niveaux → matières → leçons ──────────────────
+// ── Écran Collège : niveau → une carte repliable par matière ─────
+// Chaque carte réunit le programme (cours + quiz générés) et les leçons du cahier.
+const COURS_VERS_MATIERE={histoire:'histgeo',geo:'histgeo',emc:'histgeo',sciences:'svt',svt:'svt',
+  physique:'physique',techno:'techno',francais:'francais',maths:'maths',anglais:'anglais',allemand:'allemand'};
+const ORDRE_MATIERES=['francais','maths','histgeo','svt','physique','techno','anglais','allemand'];
+const cartesOuvertes=new Set();
+function matiereDuCours(id){return COURS_VERS_MATIERE[id.split('-')[0]]||id.split('-')[0];}
+function programmeDe(niv,mat){
+  if(typeof COURS==='undefined'||(window.COLLEGE_FILTRE&&window.COLLEGE_FILTRE!==niv)) return [];
+  return Object.entries(COURS).filter(([id,c])=>c.level===niv&&(!mat||matiereDuCours(id)===mat));
+}
+function labelMatiere(m,niv){
+  if(m==='svt'&&niv==='6e') return 'Sciences et technologie';
+  if(m==='histgeo') return 'Histoire-Géo · EMC';
+  return (MATIERES_COLLEGE[m]||{label:m}).label;
+}
+
 function buildCollege(){
   const box=document.getElementById('college-cards');
   const html=NIVEAUX_COLLEGE.map(niv=>{
     const lecons=LECONS.filter(l=>l.niveau===niv);
-    const programme=(typeof COURS!=='undefined'&&(!window.COLLEGE_FILTRE||window.COLLEGE_FILTRE===niv))
-      ?Object.entries(COURS).filter(([,c])=>c.level===niv):[];
+    const programme=programmeDe(niv);
     if(!lecons.length&&!programme.length) return '';
-    const progHtml=programme.length?`<div class="prog-title">Tout le programme · cours et quiz générés</div><div class="prog-cards">${programme.map(([id,c])=>`
-      <div class="prog-card" style="border-left-color:var(--${c.color}-color)">
-        <div class="prog-head" style="color:var(--${c.color}-dark)">${c.icon} ${esc(c.shortLabel)}<span class="prog-desc">${esc(c.desc||'')}</span></div>
-        <div class="prog-btns">
-          <button class="btn-lecon" style="background:var(--${c.color}-color)" onclick="startQuiz('${id}','qcm')">🎯 QCM</button>
-          <button class="btn-lecon" style="background:var(--${c.color}-color)" onclick="startQuiz('${id}','open')">✏️ Questions</button>
-          <button class="btn-lecon-defi" onclick="showCours('${id}')">📖 Cours</button>
-        </div>
-      </div>`).join('')}</div>`:'';
-    const parMatiere={};
-    lecons.forEach(l=>(parMatiere[l.matiere]=parMatiere[l.matiere]||[]).push(l));
-    const cards=Object.entries(parMatiere).map(([m,ls])=>{
+    const mats=new Set([...lecons.map(l=>l.matiere),...programme.map(([id])=>matiereDuCours(id))]);
+    const ordre=[...ORDRE_MATIERES.filter(m=>mats.has(m)),...[...mats].filter(m=>!ORDRE_MATIERES.includes(m))];
+    const cards=ordre.map(m=>{
       const meta=MATIERES_COLLEGE[m]||{label:m,icon:'📘',color:'maths'};
+      const prog=programme.filter(([id])=>matiereDuCours(id)===m);
+      const ls=lecons.filter(l=>l.matiere===m);
+      const cle=niv+':'+m;
+      const progHtml=prog.map(([id,c])=>`
+        <div class="lecon-item prog-item">
+          <div class="lecon-title">${c.icon} ${esc(c.shortLabel)} · tout le programme<span class="lecon-count">${esc(c.desc||'')}</span></div>
+          <div class="lecon-btns">
+            <button class="btn-lecon" style="background:var(--${c.color}-color)" onclick="startQuiz('${id}','qcm')">🎯 QCM</button>
+            <button class="btn-lecon" style="background:var(--${c.color}-color)" onclick="startQuiz('${id}','open')">✏️ Questions</button>
+            <button class="btn-lecon-defi" onclick="showCours('${id}')">📖 Cours</button>
+          </div>
+        </div>`).join('');
       const items=ls.map(l=>{
         const nErr=getErrors(l.id).length;
         return `<div class="lecon-item">
-          <div class="lecon-title">${esc(l.titre)}<span class="lecon-count">${l.questions.length} questions</span></div>
+          <div class="lecon-title">${esc(l.titre)}<span class="lecon-count">${l.questions.length} questions · leçon du cahier</span></div>
           <div class="lecon-btns">
-            <button class="btn-lecon" style="background:var(--${meta.color}-color)" onclick="startLecon('${l.id}')">▶ Réviser</button>
+            <button class="btn-lecon" style="background:var(--${meta.color}-color)" onclick="choisirLecon('${l.id}')">▶ Réviser</button>
             ${nErr?`<button class="btn-lecon-err" onclick="startLecon('${l.id}',true)">↻ Mes erreurs (${nErr})</button>`:''}
             <button class="btn-lecon-defi" title="Les QCM deviennent des questions à écrire" onclick="startLecon('${l.id}',false,true)">🎯 Défi</button>
           </div>
         </div>`;}).join('');
-      return `<div class="college-card" style="border-left-color:var(--${meta.color}-color)">
-        <div class="college-card-head" style="background:var(--${meta.color}-light);color:var(--${meta.color}-dark)">${meta.icon} ${meta.label}</div>
-        ${items}
-      </div>`;
+      const resume=[prog.length?'programme':'',ls.length?`${ls.length} leçon${ls.length>1?'s':''} du cahier`:''].filter(Boolean).join(' · ');
+      return `<details class="college-card" data-cle="${cle}" style="border-left-color:var(--${meta.color}-color)"${cartesOuvertes.has(cle)?' open':''}>
+        <summary class="college-card-head" style="background:var(--${meta.color}-light);color:var(--${meta.color}-dark)">${meta.icon} ${esc(labelMatiere(m,niv))}<span class="college-resume">${resume}</span></summary>
+        ${progHtml}${items}
+      </details>`;
     }).join('');
-    return `<div class="group-title">${niv}</div>${progHtml}${cards?`${programme.length?'<div class="prog-title">Leçons du cahier</div>':''}<div class="subject-cards">${cards}</div>`:''}`;
+    return `<div class="group-title">${niv}</div><div class="subject-cards">${cards}</div>`;
   }).join('');
   box.innerHTML=html||'<p class="college-empty">Aucune leçon pour l\'instant.</p>';
+  box.querySelectorAll('details.college-card').forEach(d=>d.addEventListener('toggle',()=>{
+    if(d.open) cartesOuvertes.add(d.dataset.cle); else cartesOuvertes.delete(d.dataset.cle);}));
   App.emit('college',{box});
+}
+
+// ── Lancement d'une leçon du cahier : avec ou sans questions du programme ──
+function choisirLecon(id){
+  const l=LECONS.find(x=>x.id===id);
+  const prog=apiKey?programmeDe(l.niveau,l.matiere):[];
+  if(!prog.length){startLecon(id);return;}
+  const chap=prog.map(([cid,c])=>c.periods.map(p=>`<option value="${cid}|${p.id}">${esc(c.shortLabel)} · ${esc(p.label)}</option>`).join('')).join('');
+  const ov=document.createElement('div');
+  ov.className='mix-overlay';
+  ov.innerHTML=`<div class="mix-box">
+    <div class="mix-titre">${esc(l.titre)}</div>
+    <p>Ajouter 5 questions du programme, générées par Claude ?</p>
+    <select id="mix-chap">${chap}</select>
+    <button class="btn-primary" id="mix-oui">➕ Leçon + 5 questions du programme</button>
+    <button class="btn-secondary" id="mix-non">Leçon seule</button>
+    <button class="mix-annuler" id="mix-x">Annuler</button>
+  </div>`;
+  document.body.appendChild(ov);
+  const fermer=()=>ov.remove();
+  ov.querySelector('#mix-x').onclick=fermer;
+  ov.querySelector('#mix-non').onclick=()=>{fermer();startLecon(id);};
+  ov.querySelector('#mix-oui').onclick=()=>{const [cid,pid]=ov.querySelector('#mix-chap').value.split('|');fermer();startLecon(id,false,false,{cid,pid});};
+}
+
+async function questionsProgramme(cid,pid,niveau){
+  const c=COURS[cid]; const per=c.periods.find(p=>p.id===pid)||c.periods[0];
+  const texte=c.themes.filter(t=>per.themeIds.includes(t.id))
+    .map(t=>`### ${t.title}\n${t.content.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim()}`).join('\n\n');
+  const json=await callClaude({model:MODEL_GENERATION,max_tokens:6000,output_config:{effort:EFFORT_GENERATION},messages:[{role:'user',content:
+`Tu es professeur de collège en classe de ${niveau} (France). Cours de ${c.label}, ${per.label} :
+${texte}
+
+Génère 5 QCM sur ce cours, de difficulté progressive (du plus facile au plus difficile), 4 choix chacun, une seule bonne réponse.
+JSON uniquement, sans markdown :
+{"questions":[{"question":"...","choix":["...","...","...","..."],"bonne":0,"explication":"1 à 2 phrases"}]}`}]});
+  const qs=JSON.parse(claudeText(json)).questions||[];
+  return qs.filter(q=>Array.isArray(q.choix)&&q.choix.length>=2&&q.choix[q.bonne]!==undefined)
+    .map(q=>({type:'qcm',question:q.question,choix:q.choix,bonne:q.bonne,explication:q.explication||'',_prog:c.shortLabel}));
 }
 
 function showCollege(){lastHome='college';buildCollege();showScreen('college');}
 
 // ── Lancement d'une leçon ────────────────────────────────────────
-function startLecon(id,onlyErrors,defi){
+async function startLecon(id,onlyErrors,defi,mix){
   lecon=LECONS.find(l=>l.id===id);
   lqDefi=!!defi;
+  if(mix){
+    showScreen('quiz');
+    document.getElementById('question-area').innerHTML='';
+    document.getElementById('loading-block').className='loading-block show';
+    try{
+      const extra=await questionsProgramme(mix.cid,mix.pid,lecon.niveau);
+      lecon={...lecon,_nOrig:lecon.questions.length,questions:[...lecon.questions,...extra]};
+    }catch(e){
+      console.warn('Questions du programme indisponibles :',e.message);
+      alert('Les questions du programme n\'ont pas pu être générées. On révise la leçon seule.');
+    }
+  }
   const meta=MATIERES_COLLEGE[lecon.matiere]||{icon:'📘',color:'maths'};
   let idx=lecon.questions.map((_,i)=>i);
   if(onlyErrors){const e=getErrors(id);idx=idx.filter(i=>e.includes(i));}
@@ -94,7 +166,7 @@ function renderLeconQ(){
   document.getElementById('quiz-progress-text').textContent=`Question ${lqIndex+1} / ${lqList.length}`;
   const ecrit=q.type==='qcm'&&lqDefi&&q.choix[q.bonne].length<=70;
   q._ecrit=ecrit; q._indice=false;
-  const tag=ecrit?'Défi · réponse à écrire':({qcm:'QCM',vf:'Vrai ou faux',trous:'Texte à trous',ouverte:'Question écrite'}[q.type]||'');
+  const tag=(q._prog?`Programme · ${q._prog} · `:'')+(ecrit?'Défi · réponse à écrire':({qcm:'QCM',vf:'Vrai ou faux',trous:'Texte à trous',ouverte:'Question écrite'}[q.type]||''));
   let body='';
   if(ecrit){
     body=`<div id="ecrit-zone"><input class="trou-input ecrit-input" id="ecrit-ans" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ta réponse" onkeydown="if(event.key==='Enter')answerEcrit()">
@@ -287,7 +359,8 @@ function showLeconResults(){
 
   // Erreurs de la leçon : on retire celles réussies, on ajoute les ratées / partielles
   const prev=new Set(getErrors(lecon.id));
-  lqResults.forEach(r=>{if(r.correct) prev.delete(r.qi); else prev.add(r.qi);});
+  const nOrig=lecon._nOrig||lecon.questions.length;
+  lqResults.filter(r=>r.qi<nOrig).forEach(r=>{if(r.correct) prev.delete(r.qi); else prev.add(r.qi);});
   Store.set(errKey(lecon.id),[...prev]);
 
   const hist=Store.get('cm2_history',[]);

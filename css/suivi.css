@@ -21,3 +21,7 @@
 .sv-plus{list-style:none;color:var(--text-light)}
 .sv-vide{color:var(--text-light);font-size:0.86rem;font-weight:600;margin-top:10px}
 .sv-bon{color:var(--success)!important}.sv-moyen{color:var(--partial)!important}.sv-faible{color:var(--error)!important}
+.sv-conso{width:100%;border-collapse:collapse;font-size:0.85rem;margin-top:6px}
+.sv-conso th,.sv-conso td{text-align:left;padding:6px 8px;border-bottom:1px solid #eee;vertical-align:top}
+.sv-conso td span{color:#777;font-size:0.78rem}
+.sv-note{font-size:0.75rem;color:#888;margin-top:8px}

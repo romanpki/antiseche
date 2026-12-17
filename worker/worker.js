@@ -6,7 +6,10 @@
 //
 // Variables à définir dans Cloudflare (Settings > Variables and Secrets) :
 //   ANTHROPIC_API_KEY  (secret)  clé dédiée, avec plafond de dépense
-//   FAMILY_CODE        (secret)  code saisi sur les iPad des enfants
+//   FAMILY_CODE        (secret)  code saisi sur les iPad des enfants (nom « famille »)
+//   EXTRA_CODES        (secret, facultatif) autres codes nommés, séparés par des virgules :
+//                                nom:code,nom2:code2 (ex. 3e:monCodeSecret). Chaque code a
+//                                ses propres plafonds du jour et son compteur de consommation.
 //   ALLOWED_ORIGIN     (texte)   ex. https://romanpki.github.io
 // Liaison facultative (Bindings) :
 //   LESSONS            (KV)      leçons créées depuis une photo + compteurs de quotas.
@@ -18,6 +21,8 @@
 //   GET  /lessons          liste des leçons de la famille (code famille)
 //   POST /lessons          enregistre une leçon (code famille)
 //   DELETE /lessons/<id>   supprime une leçon (code famille)
+//   GET  /usage            consommation du mois par code (code famille : tous les codes ;
+//                          autre code : le sien seulement)
 //   GET  /version          version du Worker (sans code)
 //
 // Limites de KV : les écritures sont « à cohérence éventuelle » (une valeur écrite
@@ -28,14 +33,19 @@
 // éviter une dérive du budget ; le plafond de dépense de la Console Anthropic reste
 // la vraie limite. Les journées sont comptées en heure UTC.
 
-const VERSION = '2026-12-16';
+const VERSION = '2026-12-17';
 const ALLOWED_MODELS = ['claude-sonnet-5-5', 'claude-haiku-5-5'];
 const MAX_TOKENS = 8000;
 const ALLOWED_EFFORTS = ['low', 'medium', 'high'];
 const MAX_BODY_BYTES = 6 * 1024 * 1024;      // relais (photos comprises)
 const MAX_LESSON_BYTES = 300 * 1024;          // une leçon enregistrée
-const QUOTA_TOTAL = 200;                      // appels relayés par jour
-const QUOTA_IMAGES = 10;                      // dont appels avec images
+const QUOTA_TOTAL = 200;                      // appels relayés par jour et par code
+const QUOTA_IMAGES = 10;                      // dont appels avec images, par code
+const QUOTA_GLOBAL = 400;                     // tous codes confondus, par jour
+// Prix en dollars par million de tokens (entrée, sortie), pour l'estimation du coût.
+const PRIX = { 'claude-sonnet-5-5': [2, 10], 'claude-haiku-5-5': [0.10, 0.50] };
+const USAGE_TTL = 400 * 24 * 3600;            // compteurs mensuels gardés ~13 mois
+const NOM_CODE = /^[A-Za-z0-9_-]{1,20}$/;
 const MAX_ESSAIS = 20;                        // codes faux par IP et par jour
 const COUNTER_TTL = 2 * 24 * 3600;            // expiration des compteurs (secondes)
 const LESSON_ID = /^u-[A-Za-z0-9_-]{1,40}$/;
@@ -86,27 +96,87 @@ function hasImages(messages) {
   return messages.some(m => Array.isArray(m?.content) && m.content.some(b => b?.type === 'image'));
 }
 
-// Vérifie le code famille, avec un plafond d'essais faux par IP (si KV présent).
+// Liste des codes acceptés : FAMILY_CODE (nom « famille ») + EXTRA_CODES « nom:code,… ».
+function codes(env) {
+  const out = [];
+  if (env.FAMILY_CODE) out.push({ nom: 'famille', code: env.FAMILY_CODE });
+  String(env.EXTRA_CODES || '').split(',').forEach(e => {
+    const i = e.indexOf(':');
+    if (i < 1) return;
+    const nom = e.slice(0, i).trim(), code = e.slice(i + 1).trim();
+    if (NOM_CODE.test(nom) && nom !== 'famille' && code) out.push({ nom, code });
+  });
+  return out;
+}
+
+// Nom du code reçu, ou null. Tous les codes sont comparés (temps constant par code).
+function nomDuCode(request, env) {
+  const recu = request.headers.get('x-family-code');
+  let nom = null;
+  for (const c of codes(env)) if (sameCode(recu, c.code) && !nom) nom = c.nom;
+  return nom;
+}
+
+// Vérifie le code, avec un plafond d'essais faux par IP (si KV présent).
+// Renvoie { nom } si le code est bon, { refus } sinon.
 async function checkCode(request, env) {
   const kv = env.LESSONS;
   const ip = request.headers.get('CF-Connecting-IP') || 'inconnue';
   const key = `essais:${ip}:${today()}`;
   if (kv) {
     const n = await readCount(kv, key);
-    if (n >= MAX_ESSAIS) return reply(env, 429, { error: "Trop d'essais de code aujourd'hui. Réessaie demain." });
-    if (!env.FAMILY_CODE || !sameCode(request.headers.get('x-family-code'), env.FAMILY_CODE)) {
+    if (n >= MAX_ESSAIS) return { refus: reply(env, 429, { error: "Trop d'essais de code aujourd'hui. Réessaie demain." }) };
+    const nom = nomDuCode(request, env);
+    if (!nom) {
       await writeCount(kv, key, n + 1);
-      return reply(env, 401, { error: 'Code famille incorrect' });
+      return { refus: reply(env, 401, { error: 'Code famille incorrect' }) };
     }
-    return null;
+    return { nom };
   }
-  if (!env.FAMILY_CODE || !sameCode(request.headers.get('x-family-code'), env.FAMILY_CODE)) {
-    return reply(env, 401, { error: 'Code famille incorrect' });
-  }
-  return null;
+  const nom = nomDuCode(request, env);
+  return nom ? { nom } : { refus: reply(env, 401, { error: 'Code famille incorrect' }) };
 }
 
-async function relay(request, env) {
+const mois = () => new Date().toISOString().slice(0, 7);
+
+// Ajoute un appel au compteur mensuel du code (approximatif, comme les quotas).
+async function noterUsage(kv, nom, model, img, texte) {
+  try {
+    let u = {};
+    try { u = JSON.parse(texte).usage || {}; } catch { /* réponse sans usage */ }
+    const inTok = (u.input_tokens || 0) + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0);
+    const outTok = u.output_tokens || 0;
+    const [pin, pout] = PRIX[model] || [0, 0];
+    const key = `usage:${mois()}:${nom}`;
+    const cur = JSON.parse(await kv.get(key) || '{}');
+    const n = {
+      appels: (cur.appels || 0) + 1,
+      images: (cur.images || 0) + (img ? 1 : 0),
+      entree: (cur.entree || 0) + inTok,
+      sortie: (cur.sortie || 0) + outTok,
+      cout: Math.round(((cur.cout || 0) + (inTok * pin + outTok * pout) / 1e6) * 1e5) / 1e5,
+    };
+    await kv.put(key, JSON.stringify(n), { expirationTtl: USAGE_TTL });
+  } catch { /* compteur approximatif */ }
+}
+
+async function getUsage(env, nom) {
+  const kv = env.LESSONS;
+  const noms = nom === 'famille' ? codes(env).map(c => c.nom) : [nom];
+  const now = new Date();
+  const prev = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - 1, 1)).toISOString().slice(0, 7);
+  const out = {};
+  for (const m of [mois(), prev]) {
+    out[m] = {};
+    for (const n of noms) {
+      try { out[m][n] = JSON.parse(await kv.get(`usage:${m}:${n}`) || 'null') || { appels: 0, images: 0, entree: 0, sortie: 0, cout: 0 }; }
+      catch { out[m][n] = null; }
+    }
+  }
+  return reply(env, 200, { code: nom, mois: out });
+}
+
+async function relay(request, env, nom, ctx) {
   const { body, error } = await readBody(request, env, MAX_BODY_BYTES);
   if (error) return error;
 
@@ -114,16 +184,21 @@ async function relay(request, env) {
   if (!Array.isArray(body.messages)) return reply(env, 400, { error: 'messages manquant' });
 
   const kv = env.LESSONS;
+  const img = hasImages(body.messages);
   if (kv) {
     const d = today();
-    const total = await readCount(kv, `quota:${d}:total`);
-    if (total >= QUOTA_TOTAL) return reply(env, 429, { error: "Limite d'utilisation du jour atteinte. Reviens demain !" });
-    if (hasImages(body.messages)) {
-      const img = await readCount(kv, `quota:${d}:images`);
-      if (img >= QUOTA_IMAGES) return reply(env, 429, { error: "Limite de leçons créées depuis une photo atteinte pour aujourd'hui. Reviens demain !" });
-      await writeCount(kv, `quota:${d}:images`, img + 1);
+    // « famille » garde les clés d'origine ; les autres codes ont les leurs.
+    const pre = nom === 'famille' ? `quota:${d}` : `quota:${d}:${nom}`;
+    const global = await readCount(kv, `quota:${d}:global`);
+    const total = await readCount(kv, `${pre}:total`);
+    if (total >= QUOTA_TOTAL || global >= QUOTA_GLOBAL) return reply(env, 429, { error: "Limite d'utilisation du jour atteinte. Reviens demain !" });
+    if (img) {
+      const nImg = await readCount(kv, `${pre}:images`);
+      if (nImg >= QUOTA_IMAGES) return reply(env, 429, { error: "Limite de leçons créées depuis une photo atteinte pour aujourd'hui. Reviens demain !" });
+      await writeCount(kv, `${pre}:images`, nImg + 1);
     }
-    await writeCount(kv, `quota:${d}:total`, total + 1);
+    await writeCount(kv, `${pre}:total`, total + 1);
+    await writeCount(kv, `quota:${d}:global`, global + 1);
   }
 
   const upstream = await fetch('https://api.anthropic.com/v1/messages', {
@@ -142,7 +217,12 @@ async function relay(request, env) {
     }),
   });
 
-  return new Response(await upstream.text(), {
+  const texte = await upstream.text();
+  if (kv && upstream.ok) {
+    const p = noterUsage(kv, nom, body.model, img, texte);
+    if (ctx && ctx.waitUntil) ctx.waitUntil(p); else await p;
+  }
+  return new Response(texte, {
     status: upstream.status,
     headers: { 'Content-Type': 'application/json', ...cors(env) },
   });
@@ -181,7 +261,7 @@ async function deleteLesson(id, env) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(env) });
 
     const path = new URL(request.url).pathname.replace(/\/+$/, '') || '/';
@@ -194,9 +274,17 @@ export default {
 
     if (path === '/') {
       if (m !== 'POST') return reply(env, 405, { error: 'Méthode non autorisée' });
-      const refus = await checkCode(request, env);
+      const { nom, refus } = await checkCode(request, env);
       if (refus) return refus;
-      return relay(request, env);
+      return relay(request, env, nom, ctx);
+    }
+
+    if (path === '/usage') {
+      if (m !== 'GET') return reply(env, 405, { error: 'Méthode non autorisée' });
+      const { nom, refus } = await checkCode(request, env);
+      if (refus) return refus;
+      if (!env.LESSONS) return reply(env, 501, { error: 'Stockage non configuré' });
+      return getUsage(env, nom);
     }
 
     const lessonMatch = path.match(/^\/lessons(?:\/([^/]+))?$/);
@@ -204,7 +292,7 @@ export default {
       const id = lessonMatch[1] ? decodeURIComponent(lessonMatch[1]) : null;
       const allowed = id ? m === 'DELETE' : (m === 'GET' || m === 'POST');
       if (!allowed) return reply(env, 405, { error: 'Méthode non autorisée' });
-      const refus = await checkCode(request, env);
+      const { refus } = await checkCode(request, env);
       if (refus) return refus;
       if (!env.LESSONS) return reply(env, 501, { error: 'Stockage non configuré' });
       if (id) return deleteLesson(id, env);
