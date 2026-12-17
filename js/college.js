@@ -57,9 +57,9 @@ function buildCollege(){
         <div class="lecon-item prog-item">
           <div class="lecon-title">${c.icon} ${esc(c.shortLabel)} · tout le programme<span class="lecon-count">${esc(c.desc||'')}</span></div>
           <div class="lecon-btns">
+            <button class="btn-lecon-defi" onclick="showCours('${id}')">📖 Cours</button>
             <button class="btn-lecon" style="background:var(--${c.color}-color)" onclick="startQuiz('${id}','qcm')">🎯 QCM</button>
             <button class="btn-lecon" style="background:var(--${c.color}-color)" onclick="startQuiz('${id}','open')">✏️ Questions</button>
-            <button class="btn-lecon-defi" onclick="showCours('${id}')">📖 Cours</button>
           </div>
         </div>`).join('');
       const items=ls.map(l=>{

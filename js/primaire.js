@@ -62,9 +62,9 @@ function buildHomeCards(){
         <div class="subject-card-body">
           <div class="themes-list">${chips}</div>
           <div class="card-actions">
+            <button class="btn-action btn-cours" onclick="showCours('${subId}')">📖 Cours</button>
             <button class="btn-action btn-qcm" onclick="startQuiz('${subId}','qcm')">🎯 QCM<span class="badge">N1</span></button>
             <button class="btn-action btn-ouvert" onclick="startQuiz('${subId}','open')">✏️ Questions<span class="badge">N2</span></button>
-            <button class="btn-action btn-cours" onclick="showCours('${subId}')">📖 Cours</button>
           </div>
         </div>`;
       container.appendChild(card);
@@ -83,11 +83,19 @@ function showCours(subId){
   el.textContent=data.icon+' '+data.label;
   el.style.color=`var(--${data.color}-color)`;
 
-  document.getElementById('cours-body').innerHTML=data.themes.map(t=>`
-    <div class="theme-section">
-      <div class="theme-title ${data.themeClass}">${t.title}</div>
-      <div class="cours-content">${t.content}</div>
-    </div>`).join('');
+  const sc=`var(--${data.color}-color)`;
+  document.getElementById('cours-body').innerHTML=
+    `<p class="cours-aide">Touche un chapitre pour l'ouvrir. En bas de chaque chapitre, tu peux lancer un QCM ou des questions sur ce chapitre.</p>`+
+    data.themes.map(t=>`
+    <details class="theme-section">
+      <summary class="theme-title ${data.themeClass}">${t.title}</summary>
+      <div class="cours-content">${t.content}
+        <div class="cours-quiz">
+          <button type="button" class="btn-period-qcm" style="background:${sc}" onclick="generateQuiz('${subId}','qcm','theme:${t.id}')">🎯 QCM sur ce chapitre</button>
+          <button type="button" class="btn-period-open" style="border-color:${sc};color:${sc}" onclick="generateQuiz('${subId}','open','theme:${t.id}')">✏️ Questions sur ce chapitre</button>
+        </div>
+      </div>
+    </details>`).join('');
   showScreen('cours');
 }
 
@@ -148,7 +156,10 @@ function showPeriodSelect(subId,mode){
 async function generateQuiz(subId,mode,periodId){
   currentSubject=subId; currentMode=mode;
   const data=COURS[subId];
-  currentPeriod=data.periods.find(p=>p.id===periodId)||data.periods[0];
+  const themeChoisi=String(periodId||'').startsWith('theme:')&&data.themes.find(t=>t.id===periodId.slice(6));
+  currentPeriod=themeChoisi
+    ?{id:periodId,label:themeChoisi.title.replace(/<[^>]+>/g,''),dates:'',themeIds:[themeChoisi.id]}
+    :data.periods.find(p=>p.id===periodId)||data.periods[0];
   questions=[]; currentQ=0; sessionResults=[];
 
   const filteredThemes=data.themes.filter(t=>currentPeriod.themeIds.includes(t.id));
