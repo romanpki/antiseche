@@ -177,14 +177,14 @@ async function generateQuiz(subId,mode,periodId){
 L'élève est en ${data.level}, plutôt à l'aise : les questions 4 et 5 doivent vraiment le faire réfléchir.`;
 
   const prompt=mode==='qcm'
-    ?`Tu es un professeur des écoles expert en ${data.level} (France).
+    ?`${/e$/.test(data.level)?'Tu es un professeur de collège expert en classe de':'Tu es un professeur des écoles expert en'} ${data.level} (France).
 Cours de ${data.label} — ${currentPeriod.label} :
 ${courseText}
 ${avoidInstr}Génère 5 QCM (4 choix A–D, 1 seule bonne réponse).
 ${diffInstr}
 JSON uniquement sans markdown :
 {"questions":[{"theme":"...","difficulty":1,"question":"...","choices":["A. ...","B. ...","C. ...","D. ..."],"correct":0,"explanation":"..."}]}`
-    :`Tu es un professeur des écoles expert en ${data.level} (France).
+    :`${/e$/.test(data.level)?'Tu es un professeur de collège expert en classe de':'Tu es un professeur des écoles expert en'} ${data.level} (France).
 Cours de ${data.label} — ${currentPeriod.label} :
 ${courseText}
 ${avoidInstr}Génère 5 questions ouvertes style contrôle de classe.
@@ -209,7 +209,7 @@ JSON uniquement sans markdown :
         <div style="font-size:2rem;margin-bottom:8px">😕</div>
         <p style="font-weight:800;color:var(--error);margin-bottom:7px">Erreur : ${e.message}</p>
         <p style="color:var(--text-light);font-size:0.84rem">Vérifiez votre clé API (⚙️) et votre connexion.</p>
-        <button onclick="showScreen('home')" style="margin-top:14px;padding:10px 20px;background:var(--maths-color);color:#fff;border:none;border-radius:10px;font-family:'Nunito',sans-serif;font-weight:800;cursor:pointer;font-size:0.88rem">← Retour</button>
+        <button onclick="backHome()" style="margin-top:14px;padding:10px 20px;background:var(--maths-color);color:#fff;border:none;border-radius:10px;font-family:'Nunito',sans-serif;font-weight:800;cursor:pointer;font-size:0.88rem">← Retour</button>
       </div>`;
   }
 }
@@ -323,7 +323,7 @@ function confirmQuit(){
     if(lqIndex===0||confirm('Quitter la leçon ? Tes réponses ne seront pas enregistrées.')){document.querySelector('#quiz .difficulty-row').style.display='';showCollege();}
     return;
   }
-  if(questions.length===0||currentQ===0){showScreen('home');return;}
+  if(questions.length===0||currentQ===0){backHome();return;}
   if(confirm('Quitter le quiz ? Tes réponses ne seront pas enregistrées.')) showScreen('period-select');
 }
 

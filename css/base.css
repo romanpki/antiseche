@@ -364,3 +364,9 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
 .btn-lecon-defi{border:2px solid #DDDDE8;border-radius:50px;padding:8px 14px;font-family:'Nunito',sans-serif;font-weight:800;font-size:0.8rem;cursor:pointer;background:#fff;color:#444}
 .ecrit-input{width:100%;max-width:22em;display:block;margin:8px 0 12px;font-size:1rem;padding:10px 12px}
 .btn-indice{display:block;margin-top:10px;background:none;border:none;color:#777;font-family:'Nunito',sans-serif;font-weight:700;font-size:0.85rem;cursor:pointer;text-decoration:underline}
+.prog-title{font-weight:800;font-size:0.8rem;text-transform:uppercase;letter-spacing:.04em;color:#777;margin:10px 0 8px}
+.prog-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-bottom:14px}
+.prog-card{background:#fff;border-radius:14px;border-left:6px solid;padding:12px 14px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.prog-head{font-weight:800;font-size:1rem;margin-bottom:8px}
+.prog-desc{display:block;font-weight:600;font-size:0.78rem;color:#777;margin-top:2px}
+.prog-btns{display:flex;gap:6px;flex-wrap:wrap}
