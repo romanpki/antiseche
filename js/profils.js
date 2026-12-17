@@ -7,7 +7,7 @@
 
 const Profils=(function(){
   const AVATARS=['🦊','🐼','🐯','🦁','🐸','🐵','🐨','🐙','🦄','🐢','🐬','🦉'];
-  const NIVEAUX=['CE2','CM1','CM2','6e'];
+  const NIVEAUX=['CE2','CM1','CM2','6e','5e','4e','3e'];
   const PRIMAIRE=['CE2','CM1','CM2'];
   const COLLEGE=['6e','5e','4e','3e'];
   const K_LISTE='ant_profils', K_MIGR='ant_migration_v1', K_PLUSTARD='ant_profils_plustard';
