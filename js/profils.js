@@ -121,8 +121,8 @@ const Profils=(function(){
       if(!niv||tousNiveaux){buildCollegeOrig.apply(this,arguments);}
       else{
         const toutes=LECONS.slice();
-        try{LECONS.length=0;toutes.forEach(l=>{if(l.niveau===niv)LECONS.push(l);});buildCollegeOrig.apply(this,arguments);}
-        finally{LECONS.length=0;toutes.forEach(l=>LECONS.push(l));}
+        try{window.COLLEGE_FILTRE=niv;LECONS.length=0;toutes.forEach(l=>{if(l.niveau===niv)LECONS.push(l);});buildCollegeOrig.apply(this,arguments);}
+        finally{window.COLLEGE_FILTRE=null;LECONS.length=0;toutes.forEach(l=>LECONS.push(l));}
       }
       if(niv){
         const box=document.getElementById('college-cards');

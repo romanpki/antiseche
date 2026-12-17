@@ -28,7 +28,18 @@ function buildCollege(){
   const box=document.getElementById('college-cards');
   const html=NIVEAUX_COLLEGE.map(niv=>{
     const lecons=LECONS.filter(l=>l.niveau===niv);
-    if(!lecons.length) return '';
+    const programme=(typeof COURS!=='undefined'&&(!window.COLLEGE_FILTRE||window.COLLEGE_FILTRE===niv))
+      ?Object.entries(COURS).filter(([,c])=>c.level===niv):[];
+    if(!lecons.length&&!programme.length) return '';
+    const progHtml=programme.length?`<div class="prog-title">Tout le programme · cours et quiz générés</div><div class="prog-cards">${programme.map(([id,c])=>`
+      <div class="prog-card" style="border-left-color:var(--${c.color}-color)">
+        <div class="prog-head" style="color:var(--${c.color}-dark)">${c.icon} ${esc(c.shortLabel)}<span class="prog-desc">${esc(c.desc||'')}</span></div>
+        <div class="prog-btns">
+          <button class="btn-lecon" style="background:var(--${c.color}-color)" onclick="startQuiz('${id}','qcm')">🎯 QCM</button>
+          <button class="btn-lecon" style="background:var(--${c.color}-color)" onclick="startQuiz('${id}','open')">✏️ Questions</button>
+          <button class="btn-lecon-defi" onclick="showCours('${id}')">📖 Cours</button>
+        </div>
+      </div>`).join('')}</div>`:'';
     const parMatiere={};
     lecons.forEach(l=>(parMatiere[l.matiere]=parMatiere[l.matiere]||[]).push(l));
     const cards=Object.entries(parMatiere).map(([m,ls])=>{
@@ -48,7 +59,7 @@ function buildCollege(){
         ${items}
       </div>`;
     }).join('');
-    return `<div class="group-title">${niv}</div><div class="subject-cards">${cards}</div>`;
+    return `<div class="group-title">${niv}</div>${progHtml}${cards?`${programme.length?'<div class="prog-title">Leçons du cahier</div>':''}<div class="subject-cards">${cards}</div>`:''}`;
   }).join('');
   box.innerHTML=html||'<p class="college-empty">Aucune leçon pour l\'instant.</p>';
   App.emit('college',{box});
@@ -219,7 +230,9 @@ function answerTrous(){
 function idealHtml(q,ans){
   const found=(q.notions||[]).map(n=>{
     const words=norm(n).split(/[^a-z0-9äöüß]+/).filter(w=>w.length>3);
-    const hit=words.length&&words.some(w=>norm(ans).includes(w));
+    const rac=(x,w)=>{let k=0;while(k<x.length&&x[k]===w[k])k++;return k>=4&&k>=Math.min(6,Math.min(x.length,w.length)-1);};
+    const mots=norm(ans).split(/[^a-z0-9äöüß]+/).filter(w=>w.length>3);
+    const hit=words.length&&words.some(w=>norm(ans).includes(w)||mots.some(x=>rac(x,w)));
     return `<span class="notion ${hit?'notion-ok':''}">${hit?'✓ ':''}${esc(n)}</span>`;
   }).join('');
   return `<p><strong>Réponse idéale :</strong> ${esc(q.attendu)}</p>${found?`<div class="notions">Notions clés : ${found}</div>`:''}`;
