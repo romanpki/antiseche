@@ -170,7 +170,7 @@ LECONS.push({
    "type": "vf",
    "question": "La tradition attribue la rédaction de l'Ancien Testament à Moïse, mais les textes ont été écrits bien plus tard, sur plusieurs siècles.",
    "vrai": true,
-   "attendu": "Vrai : les textes ont été mis par écrit entre le VIIIe et le IIIe siècle avant notre ère environ, en partie pendant l'exil des Hébreux à Babylone."
+   "attendu": "Vrai : les textes ont été mis par écrit entre le VIIe et le IIIe siècle avant notre ère, en partie pendant l'exil des Hébreux à Babylone."
   },
   {
    "type": "ouverte",
