@@ -250,7 +250,7 @@ COURS["allemand-4e"] = {
       </ul>
       <h4>Le superlatif</h4>
       <p>Après un verbe : <strong>am + adjectif + -sten</strong>. <em>Paul läuft am schnellsten.</em> (C'est Paul qui court le plus vite.)</p>
-      <p>Si l'adjectif se termine par <strong>-d, -t, -s, -ß, -z</strong>, on ajoute <strong>-esten</strong> : <em>am ältesten, am kürzesten</em>.</p>
+      <p>Si l'adjectif se termine par <strong>-d, -t, -s, -ß, -z</strong>, on ajoute <strong>-esten</strong> : <em>am ältesten, am kürzesten</em>. Exception : <em>groß</em> donne <em>am größten</em>.</p>
       <p>Devant un nom : <strong>der / die / das + -ste</strong> : <em>Die Zugspitze ist der höchste Berg Deutschlands.</em> (La Zugspitze est la plus haute montagne d'Allemagne.)</p>
       <h4>Les irréguliers à connaître</h4>
       <table>

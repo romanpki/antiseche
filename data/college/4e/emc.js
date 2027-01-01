@@ -63,7 +63,7 @@ COURS["emc-4e"] = {
       <h4>Étude de cas : les dérives sectaires</h4>
       <p>La loi française ne définit pas ce qu'est une « secte » : la <strong>liberté de croyance</strong> est garantie, chacun peut adhérer au mouvement spirituel de son choix. Mais l'État lutte contre les <strong>dérives sectaires</strong> : des pratiques qui portent atteinte aux personnes (manipulation mentale, emprise, isolement de la famille, exploitation financière, refus de soins, mise en danger des enfants). Une loi de 2001 (loi About-Picard) punit l'<strong>abus de faiblesse</strong>. Une administration, la <strong>MIVILUDES</strong>, observe et alerte sur ces dérives. Ce n'est pas la croyance qui est punie, mais les actes qui nuisent.</p>
       <h4>Un équilibre difficile</h4>
-      <p>Il faut toujours trouver un équilibre entre <strong>liberté</strong> et <strong>sécurité</strong>. Trop de restrictions menacent la démocratie ; pas assez de règles mettent en danger les personnes. Dans une démocratie, seule la <strong>loi</strong> votée par le Parlement peut limiter une liberté, et le <strong>juge</strong> contrôle que ces limites sont justifiées.</p>
+      <p>Il faut toujours trouver un équilibre entre <strong>liberté</strong> et <strong>sécurité</strong>. Trop de restrictions menacent la démocratie ; pas assez de règles mettent en danger les personnes. Dans une démocratie, les limites aux libertés sont fixées par la <strong>loi</strong>, votée par le Parlement ; le maire ou le préfet peuvent prendre des mesures locales dans ce cadre, et le <strong>juge</strong> contrôle que ces limites sont justifiées.</p>
       <h4>À retenir pour le contrôle</h4>
       <ul>
         <li>Connaître les quatre composantes de l'ordre public.</li>
@@ -220,7 +220,7 @@ COURS["emc-4e"] = {
       <ul>
         <li><strong>Prévention</strong> : obligation de <strong>débroussaillement</strong> autour des maisons, interdiction de faire du feu en période à risque, surveillance (tours de guet), information du public, pistes et points d'eau.</li>
         <li><strong>Lutte</strong> : sapeurs-pompiers, avions bombardiers d'eau (Canadair) de la sécurité civile, militaires en renfort, entraide européenne.</li>
-        <li><strong>Sanction</strong> : provoquer un incendie, même involontairement, est puni par la loi ; un incendie volontaire est un crime.</li>
+        <li><strong>Sanction</strong> : provoquer un incendie, même involontairement, est puni par la loi ; allumer volontairement un feu de forêt est puni de plusieurs années de prison.</li>
         <li><strong>Après</strong> : reboisement, indemnisation, enquête pour trouver les causes.</li>
       </ul>
       <h4>Le rôle de chacun</h4>

@@ -54,7 +54,7 @@ COURS["techno-4e"] = {
         <li>Famille (même fonction) et lignée (même fonction ET même principe) se confondent souvent.</li>
       </ul>
       <h4>Ce qu'on attend en contrôle</h4>
-      <p>Compléter une bête à cornes, distinguer fonction d'usage et fonction d'estime, classer des objets dans une famille ou une lignée, placer des objets sur une frise chronologique justifier une évolution par un progrès technique ou un nouveau besoin, et reconnaître une innovation de rupture.</p>
+      <p>Compléter une bête à cornes, distinguer fonction d'usage et fonction d'estime, classer des objets dans une famille ou une lignée, placer des objets sur une frise chronologique, justifier une évolution par un progrès technique ou un nouveau besoin, et reconnaître une innovation de rupture.</p>
     `},
     {id: "cahier", title: "Interactions, exigences et expérience utilisateur", content: `
       <h4>Le cahier des charges</h4>
@@ -243,7 +243,7 @@ COURS["techno-4e"] = {
         <li><strong>Autres</strong> : masse volumique (légèreté), résistance à la corrosion (l'acier rouille, l'aluminium et l'acier inoxydable résistent), transparence, aspect.</li>
       </ul>
       <h4>Choisir un matériau</h4>
-      <p>On choisit un matériau selon les <strong>contraintes du cahier des charges</strong> : propriétés nécessaires, <strong>coût</strong>, facilité de mise en forme, <strong>impact environnemental</strong>, possibilité de recyclage. Exemple : un cadre de vélo de course en aluminium ou en fibre de carbone pour la légèreté ; une casserole en acier inoxydable (conducteur thermique) avec un manche en bakélite (isolant).</p>
+      <p>On choisit un matériau selon les <strong>contraintes du cahier des charges</strong> : propriétés nécessaires, <strong>coût</strong>, facilité de mise en forme, <strong>impact environnemental</strong>, possibilité de recyclage. Exemple : un cadre de vélo de course en aluminium ou en fibre de carbone pour la légèreté ; une casserole en aluminium (bon conducteur thermique) avec un manche en bakélite (isolant).</p>
       <h4>Les procédés de mise en forme</h4>
       <ul>
         <li>Par <strong>enlèvement de matière</strong> : découpe, perçage, usinage (fraiseuse à commande numérique), découpe laser.</li>
