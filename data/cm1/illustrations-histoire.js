@@ -4,7 +4,7 @@ ILLUSTRATIONS['histoire-cm1']=(function(){
 
   // 1. Frise des cinq périodes
   const per=[['Préhistoire','#D9C2A0',2,68],['Antiquité','#F3CE73',70,68],['Moyen Âge','#8FC08A',138,68],['Époque','#9CC3E6',206,64,'moderne'],['Époque','#D9A7C7',270,68,'contemporaine']];
-  const dates=[[70,'vers 3500','av. J.-C.','écriture'],[138,'476','','fin de Rome'],[206,'1492','','Amérique'],[270,'1789','','Révolution']];
+  const dates=[[70,'vers 3300','av. J.-C.','écriture'],[138,'476','','fin de Rome'],[206,'1492','','Amérique'],[270,'1789','','Révolution']];
   const frise=svg(168,
     per.map(([a,c,x,w,b])=>r(x,52,w,44,c,'stroke="#fff" stroke-width="2"')+(b?t(x+w/2,72,a,'style="font-size:10px"')+t(x+w/2,85,b,`style="font-size:${b.length>9?9:10}px"`):t(x+w/2,78,a,'style="font-size:10.5px"'))).join('')
     +dates.map(([x,a,b,c])=>`<path d="M${x} 46V102" stroke="#B3261E" stroke-width="2.5"/>`+(b?t(x,24,a,'style="font-size:11px;fill:#B3261E"')+t(x,38,b,'style="font-size:11px;fill:#B3261E"'):t(x,38,a,'style="font-size:13px;fill:#B3261E"'))+t(x,116,c,'style="font-size:10px"')).join('')

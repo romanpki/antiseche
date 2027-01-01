@@ -109,8 +109,8 @@ COURS["histoire-cm1"] = {
       <table><tr><th>Saison</th><th>Principaux travaux</th></tr>
         <tr><td>Hiver</td><td>Couper du bois, réparer les outils, tuer le cochon et saler sa viande, filer la laine</td></tr>
         <tr><td>Printemps</td><td>Labourer, semer les céréales de printemps, tailler la vigne, tondre les moutons</td></tr>
-        <tr><td>Été</td><td>Couper le foin, puis moissonner le blé</td></tr>
-        <tr><td>Automne</td><td>Battre le grain, faire les vendanges, labourer, semer le blé d'hiver</td></tr>
+        <tr><td>Été</td><td>Couper le foin, puis moissonner le blé et battre le grain</td></tr>
+        <tr><td>Automne</td><td>Faire les vendanges, labourer, semer le blé d'hiver</td></tr>
       </table>
       <p>Les paysannes travaillent aux champs, surtout pendant les foins et la moisson. Elles s'occupent aussi du potager, des volailles, du lait, du feu, des repas, du fil et des vêtements. Les enfants aident très jeunes : ils gardent les bêtes ou ramassent du bois.</p>
       <h4>Les obligations des paysans</h4>

@@ -297,7 +297,7 @@ COURS["sciences-cm1"] = {
       </ul>`},
     {id: "especes-classification", title: "Les espèces et la classification", content: `
       <h4>Qu'est-ce qu'une espèce ?</h4>
-      <div class="regle">Une <strong>espèce</strong> est un ensemble d'individus capables de se reproduire entre eux. On dit que ces individus sont <strong>interféconds</strong>. Un <strong>individu</strong> est un seul être vivant.</div>
+      <div class="regle">Une <strong>espèce</strong> est un ensemble d'individus capables de se reproduire entre eux et d'avoir des petits qui pourront, eux aussi, se reproduire. On dit que ces individus sont <strong>interféconds</strong>. Un <strong>individu</strong> est un seul être vivant.</div>
       <div class="exemple">Un caniche et un labrador sont très différents. Pourtant, ils peuvent avoir des petits ensemble. Ils sont de la même espèce : le chien.<br>Un chien et un chat ne peuvent pas avoir de petits ensemble. Ce sont deux espèces différentes.</div>
       <h4>Trier, ranger, classer</h4>
       <ul>
