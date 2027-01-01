@@ -73,10 +73,14 @@ function buildHomeCards(){
             <button class="btn-action btn-qcm" onclick="startQuiz('${subId}','qcm')">🎯 QCM<span class="badge">N1</span></button>
             <button class="btn-action btn-ouvert" onclick="startQuiz('${subId}','open')">✏️ Questions<span class="badge">N2</span></button>
           </div>
-        </div>`;
+        </div>${blocCahier(subId,data.color)}`;
       container.appendChild(card);
     });
   });
+  container.insertAdjacentHTML('beforeend',blocAutres(classe));
+  container.querySelectorAll('details.cahier-lecons').forEach(d=>d.addEventListener('toggle',()=>{
+    if(d.open) cartesOuvertes.add(d.dataset.cle); else cartesOuvertes.delete(d.dataset.cle);}));
+  App.emit('primaire',{box:container});
 }
 
 
@@ -96,10 +100,11 @@ function showCours(subId){
     data.themes.map(t=>`
     <details class="theme-section">
       <summary class="theme-title ${data.themeClass}">${t.title}</summary>
-      <div class="cours-content">${t.content}
+      <div class="cours-content">${coursIllustre(subId,t)}
         <div class="cours-quiz">
           <button type="button" class="btn-period-qcm" style="background:${sc}" onclick="generateQuiz('${subId}','qcm','theme:${t.id}')">🎯 QCM sur ce chapitre</button>
           <button type="button" class="btn-period-open" style="border-color:${sc};color:${sc}" onclick="generateQuiz('${subId}','open','theme:${t.id}')">✏️ Questions sur ce chapitre</button>
+          ${leconsDuCours(subId,t.id).map(l=>`<button type="button" class="btn-period-open" style="border-color:${sc};color:${sc}" onclick="choisirLecon('${l.id}')">📒 Leçon du cahier : ${esc(l.titre)}</button>`).join('')}
         </div>
       </div>
     </details>`).join('');
@@ -338,7 +343,7 @@ JSON uniquement : {"correct":true/false,"partial":true/false,"comment":"1-2 phra
 function nextQuestion(){currentQ++;renderQuestion();window.scrollTo(0,0);}
 function confirmQuit(){
   if(currentMode==='lecon'){
-    if(lqIndex===0||confirm('Quitter la leçon ? Tes réponses ne seront pas enregistrées.')){document.querySelector('#quiz .difficulty-row').style.display='';showCollege();}
+    if(lqIndex===0||confirm('Quitter la leçon ? Tes réponses ne seront pas enregistrées.')){document.querySelector('#quiz .difficulty-row').style.display='';retourLecon();}
     return;
   }
   if(questions.length===0||currentQ===0){backHome();return;}

@@ -1,13 +1,14 @@
-// L'Antisèche : créer une leçon du collège à partir de photos du cahier.
+// L'Antisèche : créer une leçon (CE2 à 3e) à partir de photos du cahier.
 // Les photos sont réduites dans le navigateur, envoyées une fois à Claude, puis oubliées.
 // Bibliothèque commune à la famille (mode code famille, via le Worker) ou locale (clé personnelle).
 // Dépend de core.js (apiKey, isFamilyCode, callClaude, claudeText, PROXY_URL, MODEL_GENERATION, App, esc, showScreen)
-// et de college.js (LECONS, MATIERES_COLLEGE, NIVEAUX_COLLEGE, buildCollege, showCollege, errKey).
+// de college.js (LECONS, matieresDe, ecoleDe, coursDe, buildCollege, errKey) et de primaire.js (buildHomeCards).
 
 const Photo=(()=>{
   const MAX_PHOTOS=10, COTE_MAX=1600, QUALITE=0.8;
   const CACHE_FAMILLE='ant_lecons_famille_cache', LOCALES='ant_lecons_locales';
   const ID_OK=/^u-[A-Za-z0-9_-]{1,40}$/;
+  const NIVEAUX=[...CLASSES_PRIMAIRE,...CLASSES_COLLEGE];
   const st={maxTotal:5_500_000, images:[], matiere:'svt', niveau:'6e', brouillon:null, notice:'', occupe:false};
 
   // ── Validation d'une leçon (réponse de Claude ou leçon stockée) ──
@@ -44,7 +45,7 @@ const Photo=(()=>{
   // Leçon stockée (Worker ou appareil) : on ne garde que ce que l'affichage sait montrer sans risque.
   function validerStockee(l){
     if(!l||typeof l!=='object'||!ID_OK.test(l.id||'')) return null;
-    if(!MATIERES_COLLEGE[l.matiere]||!NIVEAUX_COLLEGE.includes(l.niveau)) return null;
+    if(!NIVEAUX.includes(l.niveau)||!Object.hasOwn(matieresDe(l.niveau),l.matiere)) return null;
     const titre=txt(l.titre).slice(0,120), questions=validerQuestions(l.questions);
     if(!titre||!questions.length) return null;
     return {id:l.id,titre,matiere:l.matiere,niveau:l.niveau,questions,cree:txt(l.cree),aVerifier:l.aVerifier!==false,source:'photo',
@@ -89,8 +90,12 @@ const Photo=(()=>{
   function remplacer(liste){
     for(let i=LECONS.length-1;i>=0;i--) if(LECONS[i].source==='photo'&&ID_OK.test(LECONS[i].id)) LECONS.splice(i,1);
     liste.sort((a,b)=>a.id<b.id?-1:1).forEach(l=>LECONS.push(l));
-    if(document.getElementById('college').classList.contains('active')) buildCollege();
+    rafraichir();
   }
+
+  // Redessine l'accueil visible (Primaire ou Collège).
+  const actif=id=>document.getElementById(id).classList.contains('active');
+  function rafraichir(){if(actif('college')) buildCollege(); else if(actif('home')) buildHomeCards();}
 
   async function enregistrer(l){
     if(!famille()){
@@ -115,7 +120,7 @@ const Photo=(()=>{
       // 404/405/501 : rien à supprimer côté Worker. Autre échec : on garde la leçon pour ne pas la voir revenir.
       if(!r||!(r.ok||[404,405,501].includes(r.status))){
         st.notice='Suppression impossible pour l\'instant. Réessaie plus tard.';
-        buildCollege(); return;
+        rafraichir(); return;
       }
     }
     ecrire(CACHE_FAMILLE,lire(CACHE_FAMILLE).filter(x=>x.id!==id));
@@ -123,12 +128,11 @@ const Photo=(()=>{
     try{Store.remove(errKey(id));}catch(e){}
     const i=LECONS.indexOf(l); if(i>=0) LECONS.splice(i,1);
     st.notice='Leçon supprimée.';
-    buildCollege();
+    rafraichir();
   }
 
-  // ── Écran Collège : bouton, badges, suppression ──
-  App.on('college',()=>{
-    const box=document.getElementById('college-cards'); if(!box) return;
+  // ── Écrans Primaire et Collège : bouton, badges, suppression ──
+  function habiller(box){
     const bar=document.createElement('div');
     bar.className='photo-bar';
     bar.innerHTML=(apiKey?`<button class="photo-new" type="button">📷 Nouvelle leçon</button>`:'')+
@@ -148,13 +152,15 @@ const Photo=(()=>{
       del.addEventListener('click',()=>supprimer(l.id));
       item.querySelector('.lecon-btns').appendChild(del);
     });
-  });
+  }
+  App.on('college',d=>habiller(d.box));
+  App.on('primaire',d=>habiller(d.box));
 
   // ── Écran de création ──
   const ecran=document.createElement('div');
   ecran.id='photo'; ecran.className='screen';
   ecran.innerHTML=`<div class="photo-wrap">
-    <button class="btn-hub-back" type="button" data-act="retour">← Collège</button>
+    <button class="btn-hub-back" type="button" data-act="retour">← Retour</button>
     <div class="welcome"><h1>Nouvelle leçon 📷</h1><p>Prends en photo la leçon de ton cahier</p></div>
     <div id="photo-body"></div></div>`;
   document.body.insertBefore(ecran,document.querySelector('body > script'));
@@ -162,14 +168,18 @@ const Photo=(()=>{
 
   function ouvrir(){
     st.images=[]; st.brouillon=null;
+    const primaire=actif('home');
+    if(classeVue) st.niveau=classeVue; else if(estPrimaire(st.niveau)!==primaire) st.niveau=primaire?'CM1':'6e';
     showScreen('photo');
     formulaire();
   }
-  function retour(){st.images=[];st.brouillon=null;showCollege();}
+  function retour(){st.images=[];st.brouillon=null;backHome();}
 
   function formulaire(message){
-    const opts=Object.entries(MATIERES_COLLEGE).map(([k,m])=>`<option value="${k}"${k===st.matiere?' selected':''}>${m.icon} ${esc(m.label)}</option>`).join('');
-    const nivs=NIVEAUX_COLLEGE.map(n=>`<option${n===st.niveau?' selected':''}>${n}</option>`).join('');
+    const mats=matieresDe(st.niveau);
+    if(!mats[st.matiere]) st.matiere=Object.keys(mats)[0];
+    const opts=Object.entries(mats).map(([k,m])=>`<option value="${k}"${k===st.matiere?' selected':''}>${m.icon} ${esc(m.label)}</option>`).join('');
+    const nivs=NIVEAUX.map(n=>`<option${n===st.niveau?' selected':''}>${n}</option>`).join('');
     const vign=st.images.map((i,k)=>`<span class="photo-vign"><img class="photo-thumb" alt="Photo ${k+1}" src="data:image/jpeg;base64,${i}"><button type="button" class="photo-suppr" data-suppr="${k}" aria-label="Retirer la photo ${k+1}">✕</button></span>`).join('');
     const plein=st.images.length>=MAX_PHOTOS;
     corps().innerHTML=`<div class="photo-card">
@@ -186,7 +196,7 @@ const Photo=(()=>{
       <p class="photo-note">Les photos servent seulement à créer la leçon : elles ne sont pas gardées.</p>
     </div>`;
     document.getElementById('photo-matiere').addEventListener('change',e=>st.matiere=e.target.value);
-    document.getElementById('photo-niveau').addEventListener('change',e=>st.niveau=e.target.value);
+    document.getElementById('photo-niveau').addEventListener('change',e=>{st.niveau=e.target.value;formulaire();});
     document.getElementById('photo-input').addEventListener('change',e=>{const f=[...e.target.files];e.target.value='';choisir(f);});
     corps().querySelectorAll('[data-suppr]').forEach(b=>b.addEventListener('click',()=>{st.images.splice(+b.dataset.suppr,1);formulaire();}));
   }
@@ -232,8 +242,8 @@ const Photo=(()=>{
   }
 
   function consigne(){
-    const m=MATIERES_COLLEGE[st.matiere], n=st.images.length;
-    return `Voici ${n} photo${n>1?'s':''} d'une leçon de ${m.label} recopiée dans le cahier d'un élève de ${st.niveau} (collège, France).
+    const m=matieresDe(st.niveau)[st.matiere], n=st.images.length;
+    return `Voici ${n} photo${n>1?'s':''} d'une leçon de ${m.label} recopiée dans le cahier d'un élève de ${st.niveau} (${ecoleDe(st.niveau)}, France).
 Crée une leçon de révision en t'appuyant UNIQUEMENT sur ce qui est écrit sur les photos. N'ajoute aucune notion absente du cahier.
 Règles :
 - Un titre court, qui reprend le titre de la leçon.
@@ -294,7 +304,7 @@ Réponds avec le JSON seul, sans texte autour : {"titre":"…","questions":[…]
   }
 
   function apercu(){
-    const l=st.brouillon, m=MATIERES_COLLEGE[l.matiere];
+    const l=st.brouillon, m=matieresDe(l.niveau)[l.matiere];
     const tag={qcm:'QCM',vf:'Vrai ou faux',trous:'Texte à trous',ouverte:'Question écrite'};
     const qs=l.questions.slice(0,3).map(q=>`<li><span class="photo-tag">${tag[q.type]}</span> ${esc(q.question)}</li>`).join('');
     corps().innerHTML=`<div class="photo-card">
@@ -315,7 +325,9 @@ Réponds avec le JSON seul, sans texte autour : {"titre":"…","questions":[…]
       LECONS.push(validerStockee(l));
     }finally{st.occupe=false;}
     st.brouillon=null; st.images=[];
-    showCollege();
+    // Retour sur la classe de la leçon, avec sa carte ouverte.
+    cartesOuvertes.add(estPrimaire(l.niveau)?(COURS[coursDe(l)]?coursDe(l):'autres'):l.niveau+':'+l.matiere);
+    if(estPrimaire(l.niveau)||classeVue) goClasse(l.niveau); else showCollege();
   }
 
   ecran.addEventListener('click',e=>{

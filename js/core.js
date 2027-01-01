@@ -90,7 +90,7 @@ function goPrimaire(){lastHome='home';if(classeVue&&!estPrimaire(classeVue)) cla
 function goCollege(){if(estPrimaire(classeVue)) classeVue=null;majLien('college');showCollege();}
 function goClasse(c){classeVue=c;if(estPrimaire(c)) goPrimaire(); else goCollege();}
 function voirClasses(ecole){classeVue=null;if(ecole==='college') goCollege(); else goPrimaire();}
-function backHome(){if(lastHome==='college') showCollege(); else showScreen(lastHome);}
+function backHome(){if(lastHome==='college') showCollege(); else{if(lastHome==='home') buildHomeCards();showScreen(lastHome);}}
 // Barre de choix de la classe, en haut des écrans Primaire et Collège.
 function barreClasses(ecole){
   const cl=ecole==='college'?CLASSES_COLLEGE:CLASSES_PRIMAIRE;

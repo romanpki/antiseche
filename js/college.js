@@ -14,6 +14,17 @@ const MATIERES_COLLEGE = {
   physique: {label:"Physique-Chimie",   icon:"⚗️", color:"geo"},
   techno:   {label:"Technologie",       icon:"⚙️", color:"geo"},
 };
+const MATIERES_PRIMAIRE = {
+  francais: {label:"Français",          icon:"✍️", color:"francais"},
+  maths:    {label:"Mathématiques",     icon:"🔢", color:"maths"},
+  histoire: {label:"Histoire",          icon:"🏛️", color:"histoire"},
+  geo:      {label:"Géographie",        icon:"🌍", color:"geo"},
+  sciences: {label:"Sciences",          icon:"🔬", color:"sciences"},
+  emc:      {label:"EMC",               icon:"⚖️", color:"emc"},
+  anglais:  {label:"Anglais",           icon:"🇬🇧", color:"emc"},
+};
+const matieresDe=niv=>estPrimaire(niv)?MATIERES_PRIMAIRE:MATIERES_COLLEGE;
+const metaMatiere=m=>MATIERES_COLLEGE[m]||MATIERES_PRIMAIRE[m]||{label:m,icon:'📘',color:'maths'};
 const NIVEAUX_COLLEGE = ['6e','5e','4e','3e'];
 
 let lecon=null, lqList=[], lqIndex=0, lqResults=[], lqDefi=false;
@@ -40,6 +51,35 @@ function labelMatiere(m,niv){
   return (MATIERES_COLLEGE[m]||{label:m}).label;
 }
 
+// Une leçon du cahier : réviser, reprendre ses erreurs, mode défi.
+function itemLecon(l,color){
+  const nErr=getErrors(l.id).length;
+  return `<div class="lecon-item">
+    <div class="lecon-title">${esc(l.titre)}<span class="lecon-count">${l.questions.length} questions · leçon du cahier</span></div>
+    <div class="lecon-btns">
+      <button class="btn-lecon" style="background:var(--${color}-color)" onclick="choisirLecon('${l.id}')">▶ Réviser</button>
+      ${nErr?`<button class="btn-lecon-err" onclick="startLecon('${l.id}',true)">↻ Mes erreurs (${nErr})</button>`:''}
+      <button class="btn-lecon-defi" title="Les QCM deviennent des questions à écrire" onclick="startLecon('${l.id}',false,true)">🎯 Défi</button>
+    </div>
+  </div>`;
+}
+
+// ── Leçons du cahier au primaire : rattachées à un cours (matière + classe) et, si l.chapitre est donné, à un chapitre ──
+// Cours du primaire : « histoire-ce2 », « histoire-cm1 », et « histoire » tout court pour le CM2.
+const coursDe=l=>!estPrimaire(l.niveau)?null:l.niveau==='CM2'?l.matiere:`${l.matiere}-${l.niveau.toLowerCase()}`;
+function leconsDuCours(subId,themeId){return LECONS.filter(l=>coursDe(l)===subId&&(!themeId||l.chapitre===themeId));}
+function blocCahier(subId,color){
+  const ls=leconsDuCours(subId);
+  return ls.length?`<details class="cahier-lecons" data-cle="${subId}"${cartesOuvertes.has(subId)?' open':''}><summary>📒 ${ls.length} leçon${ls.length>1?'s':''} du cahier</summary>${ls.map(l=>itemLecon(l,color)).join('')}</details>`:'';
+}
+// Leçons d'une matière sans cours au programme du site (anglais).
+function blocAutres(classe){
+  const ls=LECONS.filter(l=>estPrimaire(l.niveau)&&(!classe||l.niveau===classe)&&!COURS[coursDe(l)]);
+  return ls.length?`<div class="subject-card cahier-autres"><details class="cahier-lecons" data-cle="autres"${cartesOuvertes.has('autres')?' open':''}><summary>📒 Autres leçons du cahier (${ls.length})</summary>${ls.map(l=>itemLecon(l,metaMatiere(l.matiere).color)).join('')}</details></div>`:'';
+}
+const ecoleDe=niv=>estPrimaire(niv)?'école primaire':'collège';
+function retourLecon(){if(estPrimaire(lecon.niveau)) goClasse(lecon.niveau); else showCollege();}
+
 function buildCollege(){
   const box=document.getElementById('college-cards');
   document.getElementById('college-classes').innerHTML=barreClasses('college');
@@ -65,16 +105,7 @@ function buildCollege(){
             <button class="btn-lecon" style="background:var(--${c.color}-color)" onclick="startQuiz('${id}','open')">✏️ Questions</button>
           </div>
         </div>`).join('');
-      const items=ls.map(l=>{
-        const nErr=getErrors(l.id).length;
-        return `<div class="lecon-item">
-          <div class="lecon-title">${esc(l.titre)}<span class="lecon-count">${l.questions.length} questions · leçon du cahier</span></div>
-          <div class="lecon-btns">
-            <button class="btn-lecon" style="background:var(--${meta.color}-color)" onclick="choisirLecon('${l.id}')">▶ Réviser</button>
-            ${nErr?`<button class="btn-lecon-err" onclick="startLecon('${l.id}',true)">↻ Mes erreurs (${nErr})</button>`:''}
-            <button class="btn-lecon-defi" title="Les QCM deviennent des questions à écrire" onclick="startLecon('${l.id}',false,true)">🎯 Défi</button>
-          </div>
-        </div>`;}).join('');
+      const items=ls.map(l=>itemLecon(l,meta.color)).join('');
       const resume=[prog.length?'programme':'',ls.length?`${ls.length} leçon${ls.length>1?'s':''} du cahier`:''].filter(Boolean).join(' · ');
       return `<details class="college-card" data-cle="${cle}" style="border-left-color:var(--${meta.color}-color)"${cartesOuvertes.has(cle)?' open':''}>
         <summary class="college-card-head" style="background:var(--${meta.color}-light);color:var(--${meta.color}-dark)">${meta.icon} ${esc(labelMatiere(m,niv))}<span class="college-resume">${resume}</span></summary>
@@ -92,9 +123,10 @@ function buildCollege(){
 // ── Lancement d'une leçon du cahier : avec ou sans questions du programme ──
 function choisirLecon(id){
   const l=LECONS.find(x=>x.id===id);
-  const prog=apiKey?programmeDe(l.niveau,l.matiere):[];
+  const cid0=coursDe(l);
+  const prog=!apiKey?[]:cid0?(COURS[cid0]?[[cid0,COURS[cid0]]]:[]):programmeDe(l.niveau,l.matiere);
   if(!prog.length){startLecon(id);return;}
-  const chap=prog.map(([cid,c])=>c.periods.map(p=>`<option value="${cid}|${p.id}">${esc(c.shortLabel)} · ${esc(p.label)}</option>`).join('')).join('');
+  const chap=prog.map(([cid,c])=>c.periods.map(p=>`<option value="${cid}|${p.id}"${l.chapitre&&p.themeIds.includes(l.chapitre)?' selected':''}>${esc(c.shortLabel)} · ${esc(p.label)}</option>`).join('')).join('');
   const ov=document.createElement('div');
   ov.className='mix-overlay';
   ov.innerHTML=`<div class="mix-box">
@@ -117,7 +149,7 @@ async function questionsProgramme(cid,pid,niveau){
   const texte=c.themes.filter(t=>per.themeIds.includes(t.id))
     .map(t=>`### ${t.title}\n${t.content.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim()}`).join('\n\n');
   const json=await callClaude({model:MODEL_GENERATION,max_tokens:6000,output_config:{effort:EFFORT_GENERATION},messages:[{role:'user',content:
-`Tu es professeur de collège en classe de ${niveau} (France). Cours de ${c.label}, ${per.label} :
+`Tu enseignes en classe de ${niveau} (${ecoleDe(niveau)}, France). Cours de ${c.label}, ${per.label} :
 ${texte}
 
 Génère 5 QCM sur ce cours, de difficulté progressive (du plus facile au plus difficile), 4 choix chacun, une seule bonne réponse.
@@ -146,7 +178,7 @@ async function startLecon(id,onlyErrors,defi,mix){
       alert('Les questions du programme n\'ont pas pu être générées. On révise la leçon seule.');
     }
   }
-  const meta=MATIERES_COLLEGE[lecon.matiere]||{icon:'📘',color:'maths'};
+  const meta=metaMatiere(lecon.matiere);
   let idx=lecon.questions.map((_,i)=>i);
   if(onlyErrors){const e=getErrors(id);idx=idx.filter(i=>e.includes(i));}
   lqList=shuffle(idx); lqIndex=0; lqResults=[];
@@ -160,7 +192,7 @@ async function startLecon(id,onlyErrors,defi,mix){
   renderLeconQ();
 }
 
-function leconColor(){return `var(--${(MATIERES_COLLEGE[lecon.matiere]||{color:'maths'}).color}-color)`;}
+function leconColor(){return `var(--${(metaMatiere(lecon.matiere)).color}-color)`;}
 
 function renderLeconQ(){
   if(lqIndex>=lqList.length){showLeconResults();return;}
@@ -197,6 +229,7 @@ function renderLeconQ(){
   document.getElementById('question-area').innerHTML=`
     <div class="question-card">
       <div class="question-theme-tag">${tag}</div>
+      ${q.dessin?`<div class="question-illu">${dessinSeul(q.dessin)}</div>`:''}
       <div class="question-text">${q.type==='trous'?'Complète :':esc(q.question)}</div>
       ${body}
       <div class="feedback-block" id="feedback"></div>
@@ -204,7 +237,7 @@ function renderLeconQ(){
         ${lqIndex===lqList.length-1?'Voir mes résultats 🎉':'Question suivante →'}</button>
     </div>`;
   const first=document.querySelector('.trou-input'); if(first&&!('ontouchstart' in window)) first.focus();
-  const meta=MATIERES_COLLEGE[lecon.matiere]||{label:lecon.matiere};
+  const meta=metaMatiere(lecon.matiere);
   App.emit('question',{card:document.querySelector('#question-area .question-card'),level:lecon.niveau,matiere:meta.label,
     question:q.question,choix:q.type==='qcm'&&!ecrit?q._order.map(ci=>q.choix[ci]):q.type==='vf'?['Vrai','Faux']:null});
 }
@@ -217,7 +250,7 @@ function recordLecon(status,feedbackHtml){
   fb.className='feedback-block show '+status;
   fb.innerHTML=`<div class="feedback-label"><span class="fb-shape"></span>${status==='good'?'✓ Bravo !':status==='partial'?'◑ En partie':'✗ Pas tout à fait…'}</div>${feedbackHtml||''}`;
   document.getElementById('btn-next').className='btn-next show';
-  const meta=MATIERES_COLLEGE[lecon.matiere]||{label:lecon.matiere};
+  const meta=metaMatiere(lecon.matiere);
   App.emit('feedback',{card:fb.closest('.question-card'),feedback:fb,level:lecon.niveau,matiere:meta.label,question:q.question,
     reponse:answer,explication:q.explication||'',reussi:status==='good'});
 }
@@ -322,7 +355,7 @@ async function answerOuverte(){
     btn.disabled=true; btn.textContent='⏳ Correction…';
     try{
       const json=await callClaude({model:MODEL_CORRECTION,max_tokens:2000,output_config:{effort:EFFORT_CORRECTION},messages:[{role:'user',content:
-`Tu corriges la réponse d'un élève de ${lecon.niveau} (collège, France), avec bienveillance.
+`Tu corriges la réponse d'un élève de ${lecon.niveau} (${ecoleDe(lecon.niveau)}, France), avec bienveillance.
 Question : ${q.question}
 Réponse attendue : ${q.attendu}
 Notions clés : ${(q.notions||[]).join(', ')}
@@ -353,7 +386,7 @@ function selfEval(st){
 
 // ── Résultats ────────────────────────────────────────────────────
 function showLeconResults(){
-  const meta=MATIERES_COLLEGE[lecon.matiere]||{icon:'📘',label:lecon.matiere,color:'maths'};
+  const meta=metaMatiere(lecon.matiere);
   const correct=lqResults.filter(r=>r.correct).length;
   const partial=lqResults.filter(r=>r.partial).length;
   const total=lqResults.length;
@@ -393,7 +426,7 @@ function showLeconResults(){
     ${nErr?`<button class="btn-primary" style="background:${sc}" onclick="startLecon('${lecon.id}',true)">↻ Refaire mes erreurs (${nErr})</button>`:''}
     <button class="btn-${nErr?'secondary':'primary'}" ${nErr?'':`style="background:${sc}"`} onclick="startLecon('${lecon.id}')">🔄 Recommencer (questions mélangées)</button>
     <button class="btn-secondary" style="margin-top:8px" onclick="startLecon('${lecon.id}',false,true)">🎯 Mode défi : sans les choix des QCM</button>
-    <button class="btn-secondary" style="margin-top:8px" onclick="showCollege()">🏫 Retour au collège</button>`;
+    <button class="btn-secondary" style="margin-top:8px" onclick="retourLecon()">${estPrimaire(lecon.niveau)?`🎒 Retour au ${lecon.niveau}`:'🏫 Retour au collège'}</button>`;
   document.querySelector('#quiz .difficulty-row').style.display='';
   showScreen('results');
 }
