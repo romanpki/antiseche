@@ -10,3 +10,13 @@
 .assist-send{padding:9px 12px;border:none;border-radius:10px;background:var(--maths-color,#5b6cff);color:#fff;font:inherit;font-weight:800}
 .assist-send:disabled{opacity:.5}
 .assist-note{font-size:.78rem;color:#888;margin-top:4px}
+/* Question sur le cours : le bouton suit la lecture en bas de l'écran */
+.cours-assist{position:-webkit-sticky;position:sticky;bottom:10px;z-index:20;margin-top:14px;text-align:right;pointer-events:none}
+.cours-assist .assist{margin:0;pointer-events:auto;display:inline-block;max-width:100%}
+.cours-assist .assist.ouvert{display:block;background:#fff;border-radius:16px;padding:10px;box-shadow:0 4px 24px rgba(20,24,60,.28);text-align:left}
+.cours-assist .assist-open{background:#fff;border-style:solid;box-shadow:0 3px 12px rgba(20,24,60,.22)}
+.cours-assist .ouvert .assist-open{box-shadow:none;border:none;padding:2px 4px}
+.cours-assist .assist-log{max-height:38vh;position:relative}
+.assist-idees[hidden]{display:none}
+.assist-idees{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.assist-idees button{border:1px solid #cfd5f3;background:#fff;color:var(--text,#223);border-radius:999px;padding:7px 11px;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer}

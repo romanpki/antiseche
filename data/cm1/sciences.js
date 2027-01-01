@@ -583,7 +583,7 @@ COURS["sciences-cm1"] = {
       <h4>Le cerveau peut se tromper</h4>
       <p>Une <strong>illusion</strong> est une perception différente de la réalité. Le cerveau va vite : il devine à partir de ce qu'il connaît déjà.</p>
       <ul>
-        <li><strong>Illusion de longueur</strong> : on dessine deux traits de même longueur. L'un a des pointes de flèche tournées vers l'intérieur, l'autre vers l'extérieur. L'un des traits paraît plus long. En mesurant à la règle, on voit qu'ils sont égaux.</li>
+        <li><strong>Illusion de longueur</strong> : on dessine deux traits de même longueur. L'un se termine par des pointes de flèche normales, l'autre par des pointes retournées, ouvertes vers l'extérieur. Le trait aux pointes retournées paraît plus long. En mesurant à la règle, on voit qu'ils sont égaux.</li>
         <li><strong>Illusion de température</strong> : je plonge une main dans l'eau froide et l'autre dans l'eau chaude, puis les deux dans l'eau tiède. La même eau semble chaude à une main et fraîche à l'autre.</li>
       </ul>
       <div class="regle">Pour savoir ce qui est vrai, il ne suffit pas de voir ou de sentir. Il faut <strong>mesurer</strong>, vérifier et comparer avec les autres.</div>

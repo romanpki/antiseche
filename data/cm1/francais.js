@@ -644,7 +644,7 @@ COURS["francais-cm1"] = {
       <div class="exemple">« Ce tissu est indéchirable. » in- (contraire) + déchir (déchirer) + -able (qu'on peut) : qu'on ne peut pas déchirer.</div>
       <h4>Pièges fréquents</h4>
       <ul>
-        <li>Un début de mot n'est pas toujours un préfixe : dans <em>regarder</em> ou <em>image</em>, il n'y a pas « à nouveau » ni « contraire ».</li>
+        <li>Un début de mot n'est pas toujours un préfixe : dans <em>renard</em> ou <em>image</em>, il n'y a pas « à nouveau » ni « contraire ».</li>
         <li>Se ressembler ne suffit pas : <em>mare</em> et <em>marin</em> ne sont pas de la même famille.</li>
       </ul>
       <div class="regle">🔑 Préfixe devant, radical au centre, suffixe derrière. La famille aide à comprendre et à bien écrire.</div>
@@ -734,7 +734,7 @@ COURS["francais-cm1"] = {
         <li>laid, comme laideur ; progrès, comme progresser ; dent, comme dentiste.</li>
         <li>hasard, comme hasarder ; gris, comme grise ; grand, comme grande.</li>
       </ul>
-      <p>La famille garde souvent la même écriture : <em>terre, terrain, enterrer</em> ont tous deux r.</p>
+      <p>La famille garde souvent la même écriture : <em>terre, terrain, enterrer</em> s'écrivent tous avec deux r.</p>
       <h4>Mots invariables à savoir par cœur</h4>
       <p>alors, après, assez, aujourd'hui, aussi, aussitôt, autour, avant, avec, beaucoup, bientôt, chez, comme, dans, dehors, déjà, depuis, dès, enfin, ensuite, hier, ici, jamais, longtemps, lorsque, maintenant, mais, mieux, moins, parce que, parfois, pendant, plusieurs, pourtant, presque, quand, sans, soudain, souvent, sous, surtout, toujours, très, trop, vers, voici.</p>
       <h4>Mots difficiles, où l'on n'entend pas tout</h4>
