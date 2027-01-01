@@ -40,8 +40,7 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
 /* ── HUB ── */
 .hub-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:520px){.hub-cards{grid-template-columns:1fr}}
-.hub-card{display:flex;flex-direction:column;align-items:center;gap:6px;padding:26px 14px;border-radius:var(--radius);border:3px solid transparent;background:#fff;box-shadow:var(--shadow);cursor:pointer;font-family:'Nunito',sans-serif;transition:transform .15s,box-shadow .15s}
-.hub-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.hub-card{display:flex;flex-direction:column;align-items:center;gap:6px;padding:26px 14px;border-radius:var(--radius);border:3px solid transparent;background:#fff;box-shadow:var(--shadow);font-family:'Nunito',sans-serif;transition:transform .15s,box-shadow .15s}
 .hub-primaire{border-color:var(--maths-color)}.hub-college{border-color:var(--cm1-color)}
 .hub-icon{font-size:2.6rem}.hub-name{font-family:'Fredoka One',cursive;font-size:1.5rem;color:var(--text)}
 .hub-desc{font-size:0.8rem;font-weight:700;color:var(--text-light);text-align:center}
@@ -393,3 +392,11 @@ details.theme-section:not([open]){margin-bottom:8px}
 .cours-quiz button{flex:1;min-width:170px}
 /* Tableaux larges : défilement horizontal sur téléphone */
 @media(max-width:600px){.cours-content table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+/* Entrée par classe */
+.hub-classes{display:grid;grid-template-columns:repeat(auto-fit,minmax(64px,1fr));gap:8px;width:100%;margin-top:8px}
+.classe-btn{min-height:56px;border:2px solid #E0E0EF;border-radius:14px;background:#F7F7FC;color:var(--text);font-family:'Fredoka One',cursive;font-size:1.25rem;cursor:pointer}
+.hub-primaire .classe-btn:hover,.hub-primaire .ma-classe{border-color:var(--maths-color);background:var(--maths-light)}
+.hub-college .classe-btn:hover,.hub-college .ma-classe{border-color:var(--cm1-color);background:var(--cm1-light)}
+.classe-tabs{display:flex;gap:6px;margin:0 0 14px}
+.classe-tab{flex:1;min-height:44px;padding:4px 6px;border:2px solid #E0E0EF;border-radius:12px;background:#fff;color:var(--text-light);font-family:'Nunito',sans-serif;font-weight:800;font-size:.95rem;cursor:pointer}
+.classe-tab.active{background:var(--maths-color);border-color:var(--maths-color);color:#fff}

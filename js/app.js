@@ -14,7 +14,8 @@ function init(){
 
 
 init();
-// Ouverture directe : …/#primaire ou …/#college (favori de chaque enfant)
-if(location.hash==='#college') showCollege();
-else if(location.hash==='#primaire'){lastHome='home';showScreen('home');}
+// Ouverture directe : …/#cm1, …/#3e (une classe), …/#primaire ou …/#college
+if(classeDuLien(location.hash)) goClasse(classeDuLien(location.hash));
+else if(location.hash==='#college') goCollege();
+else if(location.hash==='#primaire') goPrimaire();
 App.emit('ready');

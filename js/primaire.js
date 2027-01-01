@@ -37,11 +37,16 @@ let questions=[], currentQ=0, sessionResults=[];
 function buildHomeCards(){
   const container=document.getElementById('subject-cards');
   container.innerHTML='';
+  document.getElementById('primaire-classes').innerHTML=barreClasses('primaire');
+  const classe=estPrimaire(classeVue)?classeVue:null;
+  document.getElementById('primaire-titre').textContent=(classe||'Primaire')+' 🎒';
   HOME_GROUPS.forEach(group=>{
+    const ids=group.subjects.filter(id=>!classe||COURS[id].level===classe);
+    if(!ids.length) return;
     const gt=document.createElement('div');
     gt.className='group-title'; gt.textContent=group.title;
-    container.appendChild(gt);
-    group.subjects.forEach(subId=>{
+    if(!classe) container.appendChild(gt); // une seule carte par matière dans une classe
+    ids.forEach(subId=>{
       const data=COURS[subId];
       const card=document.createElement('div');
       card.className='subject-card '+data.cardClass;
@@ -57,12 +62,12 @@ function buildHomeCards(){
           </div>
           <div class="subject-info">
             <div class="subject-name">${data.shortLabel}</div>
-            <div class="subject-desc">${data.desc}</div>
+            <div class="subject-desc">${data.desc}${classe?` · ${data.themes.length} chapitres`:''}</div>
           </div>
         </div>
-        <div class="level-strip"><span class="ldot"></span>${data.level} · Difficulté progressive</div>
+        ${classe?'':`<div class="level-strip"><span class="ldot"></span>${data.level} · Difficulté progressive</div>`}
         <div class="subject-card-body">
-          <div class="themes-list">${chips}</div>
+          ${classe?'':`<div class="themes-list">${chips}</div>`}
           <div class="card-actions">
             <button class="btn-action btn-cours" onclick="showCours('${subId}')">📖 Cours</button>
             <button class="btn-action btn-qcm" onclick="startQuiz('${subId}','qcm')">🎯 QCM<span class="badge">N1</span></button>

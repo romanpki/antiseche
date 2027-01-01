@@ -31,7 +31,7 @@ const ORDRE_MATIERES=['francais','maths','histgeo','svt','physique','techno','an
 const cartesOuvertes=new Set();
 function matiereDuCours(id){return COURS_VERS_MATIERE[id.split('-')[0]]||id.split('-')[0];}
 function programmeDe(niv,mat){
-  if(typeof COURS==='undefined'||(window.COLLEGE_FILTRE&&window.COLLEGE_FILTRE!==niv)) return [];
+  if(typeof COURS==='undefined') return [];
   return Object.entries(COURS).filter(([id,c])=>c.level===niv&&(!mat||matiereDuCours(id)===mat));
 }
 function labelMatiere(m,niv){
@@ -42,7 +42,10 @@ function labelMatiere(m,niv){
 
 function buildCollege(){
   const box=document.getElementById('college-cards');
-  const html=NIVEAUX_COLLEGE.map(niv=>{
+  document.getElementById('college-classes').innerHTML=barreClasses('college');
+  const classe=classeVue&&!estPrimaire(classeVue)?classeVue:null;
+  document.getElementById('college-titre').textContent=(classe||'Collège')+' 🏫';
+  const html=NIVEAUX_COLLEGE.filter(niv=>!classe||niv===classe).map(niv=>{
     const lecons=LECONS.filter(l=>l.niveau===niv);
     const programme=programmeDe(niv);
     if(!lecons.length&&!programme.length) return '';
@@ -78,7 +81,7 @@ function buildCollege(){
         ${progHtml}${items}
       </details>`;
     }).join('');
-    return `<div class="group-title">${niv}</div><div class="subject-cards">${cards}</div>`;
+    return `${classe?'':`<div class="group-title">${niv}</div>`}<div class="subject-cards">${cards}</div>`;
   }).join('');
   box.innerHTML=html||'<p class="college-empty">Aucune leçon pour l\'instant.</p>';
   box.querySelectorAll('details.college-card').forEach(d=>d.addEventListener('toggle',()=>{
