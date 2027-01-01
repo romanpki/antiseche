@@ -14,7 +14,7 @@ COURS["svt-4e"] = {
       <h4>Deux façons de se reproduire</h4>
       <p>La <strong>reproduction</strong> permet aux espèces de se maintenir : elle produit de nouveaux individus.</p>
       <ul>
-        <li>La <strong>reproduction asexuée</strong> se fait à partir d'un seul parent, sans cellules reproductrices. Les descendants sont des <strong>clones</strong>, génétiquement identiques au parent. Exemples : le <strong>bouturage</strong> et les <strong>stolons</strong> du fraisier, les <strong>tubercules</strong> de pomme de terre, les bulbes, la division des bactéries.</li>
+        <li>La <strong>reproduction asexuée</strong> se fait à partir d'un seul parent, sans cellules reproductrices. Les descendants sont des <strong>clones</strong>, génétiquement identiques au parent. Exemples : le <strong>bouturage</strong> (un rameau planté fait des racines), les <strong>stolons</strong> du fraisier, les <strong>tubercules</strong> de pomme de terre, les bulbes, la division des bactéries.</li>
         <li>La <strong>reproduction sexuée</strong> fait intervenir deux parents qui produisent des <strong>cellules reproductrices</strong> appelées <strong>gamètes</strong> : le gamète mâle (spermatozoïde chez les animaux, contenu du grain de pollen chez les plantes) et le gamète femelle (ovule ou ovocyte).</li>
       </ul>
       <h4>La fécondation</h4>
@@ -188,12 +188,12 @@ COURS["svt-4e"] = {
       <h4>Mesurer un séisme</h4>
       <ul>
         <li>Le <strong>sismographe</strong> enregistre les vibrations ; le tracé obtenu est un <strong>sismogramme</strong>.</li>
-        <li>La <strong>magnitude</strong> (échelle de Richter) mesure l'<strong>énergie libérée</strong> au foyer. Elle est calculée à partir des sismogrammes. Quand la magnitude augmente de 1, l'énergie est environ 30 fois plus grande. Un séisme a une seule magnitude.</li>
+        <li>La <strong>magnitude</strong> (on parle encore parfois d'« échelle de Richter ») mesure l'<strong>énergie libérée</strong> au foyer. Elle est calculée à partir des sismogrammes. Quand la magnitude augmente de 1, l'énergie est environ 30 fois plus grande. Un séisme a une seule magnitude.</li>
         <li>L'<strong>intensité</strong> (échelle EMS ou MSK, de I à XII) mesure les <strong>effets observés</strong> (ressentis, dégâts). Elle diminue généralement quand on s'éloigne de l'épicentre.</li>
       </ul>
       <p>Une <strong>carte d'isoséistes</strong> relie les lieux de même intensité ; l'épicentre est au centre des courbes.</p>
       <h4>Où se produisent les séismes ?</h4>
-      <p>La plupart se produisent aux <strong>limites des plaques</strong> : dorsales, zones de subduction (Japon, Chili, Indonésie), zones de collision (Himalaya, Turquie). En France, le risque est plus fort dans les Alpes, les Pyrénées et aux Antilles.</p>
+      <p>La plupart se produisent aux <strong>limites des plaques</strong> : dorsales, zones de subduction (Japon, Chili, Indonésie), zones de collision (Himalaya), zones où deux plaques coulissent (Turquie, Californie). En France, le risque est plus fort dans les Alpes, les Pyrénées et aux Antilles.</p>
       <p>Un séisme sous la mer peut provoquer un <strong>tsunami</strong> (vague géante), comme en 2004 dans l'océan Indien ou en 2011 au Japon.</p>
       <h4>Risque sismique et prévention</h4>
       <p>Le <strong>risque</strong> combine l'<strong>aléa</strong> (probabilité qu'un séisme se produise) et les <strong>enjeux</strong> (populations, bâtiments exposés). Un séisme fort dans un désert est un aléa sans grand risque.</p>

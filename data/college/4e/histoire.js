@@ -111,7 +111,7 @@ COURS["histoire-4e"] = {
         <li><strong>26 août 1789</strong> : <strong>Déclaration des droits de l'homme et du citoyen</strong> (DDHC). Article 1 : « Les hommes naissent et demeurent libres et égaux en droits. » Elle affirme la souveraineté de la nation, la liberté, l'égalité devant la loi et l'impôt, la propriété.</li>
       </ul>
       <h4>La monarchie constitutionnelle (1791-1792)</h4>
-      <p>La <strong>Constitution de 1791</strong> établit une monarchie constitutionnelle : le roi garde le pouvoir exécutif, une Assemblée vote les lois (séparation des pouvoirs). Seuls les hommes payant un impôt votent (suffrage censitaire). Mais Louis XVI tente de fuir en juin 1791 (<strong>fuite à Varennes</strong>) : il perd la confiance du peuple. La France entre en guerre contre l'Autriche en avril 1792.</p>
+      <p>La <strong>Constitution de 1791</strong>, adoptée en septembre, établit une monarchie constitutionnelle : le roi garde le pouvoir exécutif, une Assemblée vote les lois (séparation des pouvoirs). Seuls les hommes payant un impôt votent (suffrage censitaire). Mais Louis XVI a déjà perdu la confiance d'une partie du peuple : en juin 1791, il a tenté de fuir (<strong>fuite à Varennes</strong>). La France entre en guerre contre l'Autriche en avril 1792.</p>
       <h4>La Première République</h4>
       <ul>
         <li><strong>10 août 1792</strong> : prise des Tuileries, le roi est suspendu.</li>

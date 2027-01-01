@@ -53,7 +53,7 @@ COURS["francais-4e"] = {
         <li><strong>XVIIe siècle</strong> : <strong>Corneille</strong>, <em>Le Cid</em> (1637) : l'amour contre l'honneur.</li>
         <li><strong>XIXe siècle</strong> : <strong>Victor Hugo</strong> (<em>Les Contemplations</em>, 1856), <strong>Baudelaire</strong> (<em>Les Fleurs du mal</em>, 1857), <strong>Verlaine</strong> (« Mon rêve familier »), <strong>Edmond Rostand</strong>, <em>Cyrano de Bergerac</em> (1897).</li>
         <li><strong>XXe siècle</strong> : <strong>Apollinaire</strong>, « Le Pont Mirabeau » (<em>Alcools</em>, 1913) ; <strong>Paul Éluard</strong> ; <strong>Louis Aragon</strong>, « Les yeux d'Elsa » (1942).</li>
-        <li>À l'étranger : <strong>Shakespeare</strong>, <em>Roméo et Juliette</em> (vers 1597) ; <strong>Pétrarque</strong>, inventeur du sonnet amoureux (XIVe siècle, Italie).</li>
+        <li>À l'étranger : <strong>Shakespeare</strong>, <em>Roméo et Juliette</em> (vers 1597) ; <strong>Pétrarque</strong>, qui a rendu célèbre le sonnet amoureux (XIVe siècle, Italie).</li>
       </ul>
       <h4>Visages de l'amour</h4>
       <p>Amour heureux et célébration de la beauté (blason : poème qui décrit une partie du corps), amour malheureux ou impossible, absence et souvenir, amour et fuite du temps, amour et engagement (Aragon pendant la Seconde Guerre mondiale).</p>
