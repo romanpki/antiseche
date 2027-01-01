@@ -8,14 +8,11 @@
 const Profils=(function(){
   const AVATARS=['🦊','🐼','🐯','🦁','🐸','🐵','🐨','🐙','🦄','🐢','🐬','🦉'];
   const NIVEAUX=['CE2','CM1','CM2','6e','5e','4e','3e'];
-  const PRIMAIRE=['CE2','CM1','CM2'];
-  const COLLEGE=['6e','5e','4e','3e'];
   const K_LISTE='ant_profils', K_MIGR='ant_migration_v1', K_PLUSTARD='ant_profils_plustard';
   const DONNEES=/^(cm2_history$|cm2_qarchive_|ant_err_)/;
   const NOM_MAX=20;
 
   let actif=null;        // profil en cours
-  let tousNiveaux=false; // « Voir tous les niveaux »
   let cible=location.hash||null; // lien direct demandé à l'ouverture
 
   // ── Données ──────────────────────────────────────────────────
@@ -52,19 +49,19 @@ const Profils=(function(){
   function activer(id){
     const p=liste().find(x=>x.id===id);
     if(!p) return false;
-    actif=p; Store.prefix=prefixe(id); tousNiveaux=false;
+    actif=p; Store.prefix=prefixe(id); classeVue=p.niveau||null;
     document.body.classList.remove('pf-choix');
-    majEntete(); filtrePrimaire();
+    majEntete();
     return true;
   }
-  function desactiver(){actif=null;Store.prefix='';tousNiveaux=false;majEntete();filtrePrimaire();}
+  function desactiver(){actif=null;Store.prefix='';classeVue=null;majEntete();}
 
   // Après le choix : lien direct demandé, sinon la partie de sa classe.
   function ouvrir(){
     const c=cible; cible=null;
     if(c==='#college') return goCollege();
     if(c==='#primaire') return goPrimaire();
-    if(COLLEGE.includes(actif.niveau)) goCollege(); else goPrimaire();
+    if(actif.niveau) goClasse(actif.niveau); else goHub();
   }
 
   function choisir(id){if(activer(id)) ouvrir();}
@@ -83,61 +80,7 @@ const Profils=(function(){
       :`<span class="pf-chip-av">👤</span><span class="pf-chip-nom">Profils</span>`;
     puce.title=actif?'Changer de profil':'Créer un profil';
     if(titreAccueil) titreAccueil.innerHTML=actif?`Bonjour ${esc(actif.nom)} !<br>Prêt à réviser ? 🚀`:titreAccueilOrig;
-  }
-
-  // ── Filtre de niveau : primaire ──────────────────────────────
-  const barreP=document.createElement('div');
-  barreP.className='pf-barre'; barreP.hidden=true;
-  document.getElementById('subject-cards').before(barreP);
-
-  function niveauPrimaire(){return actif&&PRIMAIRE.includes(actif.niveau)?actif.niveau:null;}
-  function filtrePrimaire(){
-    const niv=niveauPrimaire(), filtre=niv&&!tousNiveaux;
-    let titre=null, visibles=0;
-    const fin=()=>{if(titre) titre.classList.toggle('pf-cache',!visibles);};
-    document.querySelectorAll('#subject-cards > *').forEach(el=>{
-      if(el.classList.contains('group-title')){fin();titre=el;visibles=0;return;}
-      const m=el.innerHTML.match(/showCours\('([^']+)'\)/);
-      const d=m&&COURS[m[1]];
-      const cache=!!(filtre&&d&&d.level!==niv);
-      el.classList.toggle('pf-cache',cache);
-      if(!cache) visibles++;
-    });
-    fin();
-    barreP.hidden=!niv;
-    if(niv) barreP.innerHTML=tousNiveaux
-      ?`Tous les niveaux · <button type="button" class="pf-lien" onclick="Profils.voirTous(false)">Voir seulement le ${esc(niv)}</button>`
-      :`Classe de ${esc(niv)} · <button type="button" class="pf-lien" onclick="Profils.voirTous(true)">Voir tous les niveaux</button>`;
-  }
-
-  // ── Filtre de niveau : collège ───────────────────────────────
-  // Point d'accroche : buildCollege (js/college.js) est enveloppée sans être modifiée.
-  // On ne lui passe que les leçons du niveau du profil, puis on remet LECONS en état.
-  function niveauCollege(){return actif&&COLLEGE.includes(actif.niveau)?actif.niveau:null;}
-  if(typeof buildCollege==='function'){
-    const buildCollegeOrig=buildCollege;
-    buildCollege=function(){
-      const niv=niveauCollege();
-      if(!niv||tousNiveaux){buildCollegeOrig.apply(this,arguments);}
-      else{
-        const toutes=LECONS.slice();
-        try{window.COLLEGE_FILTRE=niv;LECONS.length=0;toutes.forEach(l=>{if(l.niveau===niv)LECONS.push(l);});buildCollegeOrig.apply(this,arguments);}
-        finally{window.COLLEGE_FILTRE=null;LECONS.length=0;toutes.forEach(l=>LECONS.push(l));}
-      }
-      if(niv){
-        const box=document.getElementById('college-cards');
-        const b=document.createElement('div'); b.className='pf-barre';
-        b.innerHTML=tousNiveaux
-          ?`Tous les niveaux · <button type="button" class="pf-lien" onclick="Profils.voirTous(false)">Voir seulement la ${esc(niv)}</button>`
-          :`Classe de ${esc(niv)} · <button type="button" class="pf-lien" onclick="Profils.voirTous(true)">Voir tous les niveaux</button>`;
-        if(box) box.prepend(b);
-      }
-    };
-  }
-
-  function voirTous(v){
-    tousNiveaux=!!v; filtrePrimaire();
-    if(document.getElementById('college').classList.contains('active')) buildCollege();
+    document.querySelectorAll('#hub .classe-btn').forEach(b=>b.classList.toggle('ma-classe',!!actif&&b.dataset.classe===actif.niveau));
   }
 
   // ── Écrans ───────────────────────────────────────────────────
@@ -296,12 +239,11 @@ const Profils=(function(){
     const l=liste();
     if(l.length>=2&&!actif) ecranQui();
     else if(l.length===1&&actif){
-      filtrePrimaire();
       if(!cible) ouvrir(); else cible=null;
     }
     else if(!l.length&&!localStorage.getItem(K_PLUSTARD)) carteAccueil();
   });
 
-  return {AVATARS,NIVEAUX,liste,lire,clesProfil,choisir,voirTous,ecranQui,formulaire,
+  return {AVATARS,NIVEAUX,liste,lire,clesProfil,choisir,ecranQui,formulaire,
     actif:()=>actif,prefixe};
 })();

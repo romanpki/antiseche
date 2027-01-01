@@ -15,7 +15,7 @@ Site de révisions pour le primaire (CE2, CM1, CM2) et le collège : cours, QCM 
 
 ## Accueil et liens directs
 
-L'accueil propose Primaire ou Collège. Liens directs à mettre en favori : `…/antiseche/#primaire` et `…/antiseche/#college`.
+L'accueil propose une entrée par classe, du CE2 à la 3e. Liens directs à mettre en favori : `…/antiseche/#cm1` (ou `#ce2`, `#cm2`, `#6e`, `#5e`, `#4e`, `#3e`), `…/antiseche/#primaire` et `…/antiseche/#college`.
 
 ## Collège : ajouter une leçon
 

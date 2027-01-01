@@ -14,13 +14,13 @@
 <meta name="description" content="Révisions du CE2 à la 6e : quiz, leçons et explications.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/base.css?v=2027010101">
-<link rel="stylesheet" href="css/assistant.css?v=2027010101">
-<link rel="stylesheet" href="css/voix.css?v=2027010101">
-<link rel="stylesheet" href="css/retour.css?v=2027010101">
-<link rel="stylesheet" href="css/profils.css?v=2027010101">
-<link rel="stylesheet" href="css/suivi.css?v=2027010101">
-<link rel="stylesheet" href="css/photo.css?v=2027010101">
+<link rel="stylesheet" href="css/base.css?v=2027010102">
+<link rel="stylesheet" href="css/assistant.css?v=2027010102">
+<link rel="stylesheet" href="css/voix.css?v=2027010102">
+<link rel="stylesheet" href="css/retour.css?v=2027010102">
+<link rel="stylesheet" href="css/profils.css?v=2027010102">
+<link rel="stylesheet" href="css/suivi.css?v=2027010102">
+<link rel="stylesheet" href="css/photo.css?v=2027010102">
 </head>
 <body>
 
@@ -52,17 +52,26 @@
   <div style="padding:18px 14px;max-width:760px;margin:0 auto">
     <div class="welcome">
       <h1>Bonjour !<br>Prêt à réviser ? 🚀</h1>
-      <p>Choisis ton école</p>
+      <p>Choisis ta classe</p>
     </div>
     <div class="hub-cards">
-      <button class="hub-card hub-primaire" onclick="goPrimaire()">
+      <div class="hub-card hub-primaire">
         <span class="hub-icon">🎒</span><span class="hub-name">Primaire</span>
-        <span class="hub-desc">CE2 · CM1 · CM2 · cours, QCM et questions</span>
-      </button>
-      <button class="hub-card hub-college" onclick="goCollege()">
+        <div class="hub-classes">
+          <button class="classe-btn" type="button" data-classe="CE2" onclick="goClasse('CE2')">CE2</button>
+          <button class="classe-btn" type="button" data-classe="CM1" onclick="goClasse('CM1')">CM1</button>
+          <button class="classe-btn" type="button" data-classe="CM2" onclick="goClasse('CM2')">CM2</button>
+        </div>
+      </div>
+      <div class="hub-card hub-college">
         <span class="hub-icon">🏫</span><span class="hub-name">Collège</span>
-        <span class="hub-desc">6e · leçons du cahier en questions</span>
-      </button>
+        <div class="hub-classes">
+          <button class="classe-btn" type="button" data-classe="6e" onclick="goClasse('6e')">6e</button>
+          <button class="classe-btn" type="button" data-classe="5e" onclick="goClasse('5e')">5e</button>
+          <button class="classe-btn" type="button" data-classe="4e" onclick="goClasse('4e')">4e</button>
+          <button class="classe-btn" type="button" data-classe="3e" onclick="goClasse('3e')">3e</button>
+        </div>
+      </div>
     </div>
   </div>
 </div>
@@ -70,22 +79,24 @@
 <!-- COLLÈGE -->
 <div id="college" class="screen">
   <div style="padding:18px 14px;max-width:760px;margin:0 auto">
-    <button class="btn-hub-back" onclick="goHub()">← Primaire · Collège</button>
+    <button class="btn-hub-back" onclick="goHub()">← Toutes les classes</button>
     <div class="welcome">
-      <h1>Collège 🏫</h1>
+      <h1 id="college-titre">Collège 🏫</h1>
       <p>Choisis une leçon · Réponds · Refais tes erreurs</p>
     </div>
+    <div class="classe-tabs" id="college-classes" role="group" aria-label="Classe"></div>
     <div id="college-cards"></div>
   </div>
 </div>
 
 <div id="home" class="screen">
   <div id="home-inner" style="padding:18px 14px;max-width:760px;margin:0 auto">
-    <button class="btn-hub-back" onclick="goHub()">← Primaire · Collège</button>
+    <button class="btn-hub-back" onclick="goHub()">← Toutes les classes</button>
     <div class="welcome">
-      <h1>Primaire 🎒</h1>
+      <h1 id="primaire-titre">Primaire 🎒</h1>
       <p>Choisis une matière · Lis le cours · Lance un quiz</p>
     </div>
+    <div class="classe-tabs" id="primaire-classes" role="group" aria-label="Classe"></div>
     <div class="subject-cards" id="subject-cards"></div>
   </div>
 </div>
@@ -171,60 +182,60 @@
 <script src="data/ce2/sciences.js"></script>
 <script src="data/ce2/emc.js"></script>
 <script>const LECONS = [];</script>
-<script src="data/college/6e/svt.js?v=2027010101"></script>
-<script src="data/college/6e/allemand.js?v=2027010101"></script>
-<script src="data/college/6e/histgeo.js?v=2027010101"></script>
-<script src="data/college/6e/francais.js?v=2027010101"></script>
-<script src="data/college/6e/programme-francais.js?v=2027010101"></script>
-<script src="data/college/6e/programme-maths.js?v=2027010101"></script>
-<script src="data/college/6e/programme-histoire.js?v=2027010101"></script>
-<script src="data/college/6e/programme-geo.js?v=2027010101"></script>
-<script src="data/college/6e/programme-emc.js?v=2027010101"></script>
-<script src="data/college/6e/programme-sciences.js?v=2027010101"></script>
-<script src="data/college/6e/programme-anglais.js?v=2027010101"></script>
-<script src="data/college/6e/programme-allemand.js?v=2027010101"></script>
-<script src="data/college/5e/francais.js?v=2027010101"></script>
-<script src="data/college/5e/maths.js?v=2027010101"></script>
-<script src="data/college/5e/histoire.js?v=2027010101"></script>
-<script src="data/college/5e/geo.js?v=2027010101"></script>
-<script src="data/college/5e/emc.js?v=2027010101"></script>
-<script src="data/college/5e/svt.js?v=2027010101"></script>
-<script src="data/college/5e/physique.js?v=2027010101"></script>
-<script src="data/college/5e/techno.js?v=2027010101"></script>
-<script src="data/college/5e/anglais.js?v=2027010101"></script>
-<script src="data/college/5e/allemand.js?v=2027010101"></script>
-<script src="data/college/4e/francais.js?v=2027010101"></script>
-<script src="data/college/4e/maths.js?v=2027010101"></script>
-<script src="data/college/4e/histoire.js?v=2027010101"></script>
-<script src="data/college/4e/geo.js?v=2027010101"></script>
-<script src="data/college/4e/emc.js?v=2027010101"></script>
-<script src="data/college/4e/svt.js?v=2027010101"></script>
-<script src="data/college/4e/physique.js?v=2027010101"></script>
-<script src="data/college/4e/techno.js?v=2027010101"></script>
-<script src="data/college/4e/anglais.js?v=2027010101"></script>
-<script src="data/college/4e/allemand.js?v=2027010101"></script>
-<script src="data/college/3e/francais.js?v=2027010101"></script>
-<script src="data/college/3e/maths.js?v=2027010101"></script>
-<script src="data/college/3e/histoire.js?v=2027010101"></script>
-<script src="data/college/3e/geo.js?v=2027010101"></script>
-<script src="data/college/3e/emc.js?v=2027010101"></script>
-<script src="data/college/3e/svt.js?v=2027010101"></script>
-<script src="data/college/3e/physique.js?v=2027010101"></script>
-<script src="data/college/3e/techno.js?v=2027010101"></script>
-<script src="data/college/3e/anglais.js?v=2027010101"></script>
-<script src="data/college/3e/allemand.js?v=2027010101"></script>
-<script src="js/core.js?v=2027010101"></script>
-<script src="js/primaire.js?v=2027010101"></script>
-<script src="js/historique.js?v=2027010101"></script>
-<script src="js/college.js?v=2027010101"></script>
-<script src="js/assistant.js?v=2027010101"></script>
-<script src="js/voix.js?v=2027010101"></script>
-<script src="js/profils.js?v=2027010101"></script>
-<script src="js/suivi.js?v=2027010101"></script>
-<script src="js/photo.js?v=2027010101"></script>
-<script src="js/retour.js?v=2027010101"></script>
+<script src="data/college/6e/svt.js?v=2027010102"></script>
+<script src="data/college/6e/allemand.js?v=2027010102"></script>
+<script src="data/college/6e/histgeo.js?v=2027010102"></script>
+<script src="data/college/6e/francais.js?v=2027010102"></script>
+<script src="data/college/6e/programme-francais.js?v=2027010102"></script>
+<script src="data/college/6e/programme-maths.js?v=2027010102"></script>
+<script src="data/college/6e/programme-histoire.js?v=2027010102"></script>
+<script src="data/college/6e/programme-geo.js?v=2027010102"></script>
+<script src="data/college/6e/programme-emc.js?v=2027010102"></script>
+<script src="data/college/6e/programme-sciences.js?v=2027010102"></script>
+<script src="data/college/6e/programme-anglais.js?v=2027010102"></script>
+<script src="data/college/6e/programme-allemand.js?v=2027010102"></script>
+<script src="data/college/5e/francais.js?v=2027010102"></script>
+<script src="data/college/5e/maths.js?v=2027010102"></script>
+<script src="data/college/5e/histoire.js?v=2027010102"></script>
+<script src="data/college/5e/geo.js?v=2027010102"></script>
+<script src="data/college/5e/emc.js?v=2027010102"></script>
+<script src="data/college/5e/svt.js?v=2027010102"></script>
+<script src="data/college/5e/physique.js?v=2027010102"></script>
+<script src="data/college/5e/techno.js?v=2027010102"></script>
+<script src="data/college/5e/anglais.js?v=2027010102"></script>
+<script src="data/college/5e/allemand.js?v=2027010102"></script>
+<script src="data/college/4e/francais.js?v=2027010102"></script>
+<script src="data/college/4e/maths.js?v=2027010102"></script>
+<script src="data/college/4e/histoire.js?v=2027010102"></script>
+<script src="data/college/4e/geo.js?v=2027010102"></script>
+<script src="data/college/4e/emc.js?v=2027010102"></script>
+<script src="data/college/4e/svt.js?v=2027010102"></script>
+<script src="data/college/4e/physique.js?v=2027010102"></script>
+<script src="data/college/4e/techno.js?v=2027010102"></script>
+<script src="data/college/4e/anglais.js?v=2027010102"></script>
+<script src="data/college/4e/allemand.js?v=2027010102"></script>
+<script src="data/college/3e/francais.js?v=2027010102"></script>
+<script src="data/college/3e/maths.js?v=2027010102"></script>
+<script src="data/college/3e/histoire.js?v=2027010102"></script>
+<script src="data/college/3e/geo.js?v=2027010102"></script>
+<script src="data/college/3e/emc.js?v=2027010102"></script>
+<script src="data/college/3e/svt.js?v=2027010102"></script>
+<script src="data/college/3e/physique.js?v=2027010102"></script>
+<script src="data/college/3e/techno.js?v=2027010102"></script>
+<script src="data/college/3e/anglais.js?v=2027010102"></script>
+<script src="data/college/3e/allemand.js?v=2027010102"></script>
+<script src="js/core.js?v=2027010102"></script>
+<script src="js/primaire.js?v=2027010102"></script>
+<script src="js/historique.js?v=2027010102"></script>
+<script src="js/college.js?v=2027010102"></script>
+<script src="js/assistant.js?v=2027010102"></script>
+<script src="js/voix.js?v=2027010102"></script>
+<script src="js/profils.js?v=2027010102"></script>
+<script src="js/suivi.js?v=2027010102"></script>
+<script src="js/photo.js?v=2027010102"></script>
+<script src="js/retour.js?v=2027010102"></script>
 <!-- Modules (un fichier par fonctionnalité) : ajouter ici -->
-<script src="js/app.js?v=2027010101"></script>
+<script src="js/app.js?v=2027010102"></script>
 <!-- ── BUY ME A COFFEE ──
      Chargé dans une iframe isolée (sandbox sans allow-same-origin) :
      le script tiers ne peut pas lire la clé API stockée dans le navigateur. -->

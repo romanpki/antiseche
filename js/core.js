@@ -79,10 +79,24 @@ function toggleApiDrawer(){
 }
 
 let lastHome='hub';
+// Classe affichée ('CE2'… '3e'), ou null pour toutes les classes.
+let classeVue=null;
+const CLASSES_PRIMAIRE=['CE2','CM1','CM2'], CLASSES_COLLEGE=['6e','5e','4e','3e'];
+const estPrimaire=c=>CLASSES_PRIMAIRE.includes(c);
+function classeDuLien(h){const c=String(h||'').replace('#','').toLowerCase();return [...CLASSES_PRIMAIRE,...CLASSES_COLLEGE].find(x=>x.toLowerCase()===c)||null;}
+function majLien(ecole){const ok=classeVue&&estPrimaire(classeVue)===(ecole==='primaire');history.replaceState(null,'','#'+(ok?classeVue.toLowerCase():ecole));}
 function goHub(){lastHome='hub';history.replaceState(null,'',location.pathname);showScreen('hub');}
-function goPrimaire(){lastHome='home';history.replaceState(null,'','#primaire');showScreen('home');}
-function goCollege(){history.replaceState(null,'','#college');showCollege();}
+function goPrimaire(){lastHome='home';if(classeVue&&!estPrimaire(classeVue)) classeVue=null;majLien('primaire');buildHomeCards();showScreen('home');}
+function goCollege(){if(estPrimaire(classeVue)) classeVue=null;majLien('college');showCollege();}
+function goClasse(c){classeVue=c;if(estPrimaire(c)) goPrimaire(); else goCollege();}
+function voirClasses(ecole){classeVue=null;if(ecole==='college') goCollege(); else goPrimaire();}
 function backHome(){if(lastHome==='college') showCollege(); else showScreen(lastHome);}
+// Barre de choix de la classe, en haut des écrans Primaire et Collège.
+function barreClasses(ecole){
+  const cl=ecole==='college'?CLASSES_COLLEGE:CLASSES_PRIMAIRE;
+  const b=(txt,on,act)=>`<button type="button" class="classe-tab${on?' active':''}" aria-pressed="${on}" onclick="${act}">${txt}</button>`;
+  return cl.map(c=>b(c,classeVue===c,`goClasse('${c}')`)).join('')+b('Toutes',!classeVue,`voirClasses('${ecole}')`);
+}
 
 function showScreen(name){
   document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
