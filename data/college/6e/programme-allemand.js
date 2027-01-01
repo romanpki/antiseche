@@ -98,7 +98,7 @@ COURS["allemand-6e"] = {
       <p>Exemples : <em>Ich bin müde.</em> (Je suis fatigué.) <em>Wir sind Freunde.</em> (Nous sommes amis.) <em>Hast du einen Bruder?</em> (As-tu un frère ?) <em>Sie hat eine Katze.</em> (Elle a un chat.)</p>
       <p><strong>Pièges</strong> : <em>ihr seid</em> (vous êtes) s'écrit avec un d, à ne pas confondre avec <em>seit</em> (depuis) ; <em>du hast</em> et <em>er hat</em> perdent le b.</p>
 
-      <h4>Les verbes réguliers (faibles)</h4>
+      <h4>Les verbes réguliers au présent</h4>
       <p>On enlève <strong>-en</strong> de l'infinitif pour obtenir le radical, puis on ajoute les terminaisons <strong>-e, -st, -t, -en, -t, -en</strong>.</p>
       <table>
         <tr><th>wohnen (habiter)</th><th>spielen (jouer)</th></tr>

@@ -13,7 +13,7 @@ COURS["histoire-6e"] = {
     {id: "reperes-temps", title: "Se repérer dans le temps : siècles, millénaires et grandes périodes", content: `
       <h4>Avant et après Jésus-Christ</h4>
       <p>En France, on compte les années à partir de la naissance de Jésus telle qu'on la calculait au VIe siècle : c'est l'<strong>an 1</strong>. Il n'y a <strong>pas d'année 0</strong>. Les années d'avant se notent <strong>av. J.-C.</strong> (ou avec un signe moins : -753) et se comptent « à l'envers » : l'an 500 av. J.-C. est plus ancien que l'an 300 av. J.-C.</p>
-      <p>Piège fréquent : on calcule les durées différemment selon les cas. De 753 av. J.-C. à 509 av. J.-C. : 753 - 509 = 244 ans. De 52 av. J.-C. à 476 ap. J.-C. : 52 + 476 = 528 ans (on additionne quand on passe de l'autre côté de l'an 1).</p>
+      <p>Piège fréquent : on calcule les durées différemment selon les cas. De 753 av. J.-C. à 509 av. J.-C. : 753 - 509 = 244 ans. De 52 av. J.-C. à 476 ap. J.-C. : 52 + 476 - 1 = 527 ans. On additionne quand on passe de l'autre côté de l'an 1, et on enlève 1 parce que l'année 0 n'existe pas.</p>
       <h4>Siècles et millénaires</h4>
       <ul>
         <li>Un <strong>siècle</strong> = 100 ans, un <strong>millénaire</strong> = 1 000 ans. On les écrit en chiffres romains : I, V, X, L (50), C (100), D (500), M (1 000).</li>
@@ -318,7 +318,7 @@ COURS["histoire-6e"] = {
     `},
     {id: "rome-chine-han", title: "L'Empire romain et la Chine des Han : la route de la soie", content: `
       <h4>Deux grands empires à la même époque</h4>
-      <p>À l'autre bout de l'Eurasie, en même temps que Rome, un autre immense empire existe : la <strong>Chine des Han</strong>. Les deux empires ne se sont jamais rencontrés directement, mais ils étaient reliés par des <strong>échanges</strong>.</p>
+      <p>À l'autre bout de l'Eurasie, en même temps que Rome, un autre immense empire existe : la <strong>Chine des Han</strong>. Les deux empires se connaissent très mal et n'ont presque aucun contact direct, mais ils sont reliés par des <strong>échanges</strong>.</p>
       <table>
         <tr><th></th><th>Empire romain</th><th>Chine des Han</th></tr>
         <tr><td>Dates</td><td>-27 à 476 (en Occident)</td><td><strong>-206 à 220</strong> ap. J.-C.</td></tr>

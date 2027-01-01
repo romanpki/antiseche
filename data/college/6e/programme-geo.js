@@ -197,7 +197,7 @@ COURS["geo-6e"] = {
       <ul>
         <li><strong>Shanghai</strong> (Chine) : premier port à conteneurs du monde. Les plus grands ports du monde sont aujourd'hui en <strong>Asie de l'Est</strong> (Chine, Singapour, Corée du Sud), « l'atelier du monde ».</li>
         <li><strong>Rotterdam</strong> (Pays-Bas) : premier port d'Europe, à l'embouchure du Rhin, au cœur de la <strong>Northern Range</strong> (la façade maritime de la mer du Nord, du Havre à Hambourg).</li>
-        <li>En France : <strong>Le Havre</strong> (premier port français pour les conteneurs), <strong>Marseille-Fos</strong> (premier port français en tonnage, en Méditerranée), Dunkerque.</li>
+        <li>En France : <strong>Haropa</strong>, qui réunit Le Havre, Rouen et Paris (premier ensemble portuaire français, environ 84 millions de tonnes en 2025), <strong>Marseille-Fos</strong> (premier port français de Méditerranée, environ 74 millions de tonnes), Dunkerque.</li>
       </ul>
       <h4>Les problèmes et les défis</h4>
       <ul>
@@ -249,7 +249,7 @@ COURS["geo-6e"] = {
       <h4>Des littoraux fragiles et menacés</h4>
       <ul>
         <li><strong>Érosion</strong> : le trait de côte recule (côte aquitaine, falaises normandes).</li>
-        <li><strong>Montée du niveau de la mer</strong> à cause du changement climatique, et risque de <strong>submersion marine</strong> lors des tempêtes : en 2010, la tempête <strong>Xynthia</strong> a inondé des quartiers construits trop près de la mer en Vendée et en Charente-Maritime (47 morts).</li>
+        <li><strong>Montée du niveau de la mer</strong> à cause du changement climatique, et risque de <strong>submersion marine</strong> lors des tempêtes : en 2010, la tempête <strong>Xynthia</strong> a inondé des quartiers construits trop près de la mer en Vendée et en Charente-Maritime. La tempête a fait 47 morts en France.</li>
       </ul>
       <h4>Protéger le littoral</h4>
       <p>En France, le <strong>Conservatoire du littoral</strong> (créé en 1975) achète des terrains côtiers pour les protéger de la construction. La <strong>loi Littoral</strong> (1986) limite les constructions au bord de la mer (en principe interdites dans une bande de 100 m hors zones déjà urbanisées). On parle aussi de <strong>tourisme durable</strong>.</p>

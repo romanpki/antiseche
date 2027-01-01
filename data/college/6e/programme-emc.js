@@ -221,7 +221,7 @@ COURS["emc-6e"] = {
       <ul>
         <li>La <strong>CNIL</strong> (Commission nationale de l'informatique et des libertés), créée en <strong>1978</strong>, veille à la protection des données personnelles en France.</li>
         <li>Le <strong>RGPD</strong> (règlement général sur la protection des données, 2018) protège les données des habitants de l'Union européenne. Il donne notamment un <strong>droit à l'effacement</strong> (« droit à l'oubli »), renforcé pour les données publiées quand on était mineur.</li>
-        <li>La plupart des réseaux sociaux sont interdits aux moins de 13 ans par leurs propres règles. La <strong>loi du 7 juillet 2023</strong> fixe une <strong>majorité numérique à 15 ans</strong> : en dessous de cet âge, l'inscription sur un réseau social doit être autorisée par un parent.</li>
+        <li>La plupart des réseaux sociaux sont interdits aux moins de 13 ans par leurs propres règles. La <strong>loi du 7 juillet 2023</strong> prévoit une <strong>majorité numérique à 15 ans</strong> : en dessous de cet âge, l'inscription sur un réseau social doit être autorisée par un parent. Les règles d'application évoluent encore : demande à un adulte de vérifier.</li>
       </ul>
       <h4>Les dangers et comment se protéger</h4>
       <ul>
