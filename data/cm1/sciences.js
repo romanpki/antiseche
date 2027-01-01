@@ -30,6 +30,8 @@ COURS["sciences-cm1"] = {
       <ul>
         <li>Une mesure a toujours une <strong>unité</strong> : 25 g, 12 cm, 18 °C.</li>
         <li>On refait l'expérience, ou on compare avec d'autres groupes. Si les résultats se ressemblent, ils sont plus sûrs. On dit que l'expérience est <strong>reproductible</strong>.</li>
+        <li>Deux mesures de la même chose sont rarement tout à fait égales : c'est la <strong>variabilité</strong> des mesures. C'est normal.</li>
+        <li>Je range mes mesures dans un tableau ou un graphique pour mieux les comparer.</li>
         <li>Si les résultats sont très différents, on cherche pourquoi et on améliore la méthode.</li>
       </ul>
       <h4>D'autres façons de chercher</h4>
@@ -42,7 +44,8 @@ COURS["sciences-cm1"] = {
       </ul>
       <h4>Les faits d'abord</h4>
       <p>Un <strong>fait</strong> peut être vérifié. Une <strong>opinion</strong> est ce que quelqu'un pense. En sciences, si une idée est contredite par des faits vérifiés, il faut changer d'idée.</p>
-      <p>Des femmes et des hommes font avancer les sciences. <strong>Marie Curie</strong>, par exemple, a étudié la radioactivité et a reçu deux prix Nobel, en 1903 et en 1911.</p>
+      <p>Une information lue ou entendue peut être fausse. Je me demande : qui l'a écrite ? à quelle date ? avec quelles preuves ? Puis je compare avec une autre <strong>source</strong> sérieuse : un livre, un musée, un site scientifique.</p>
+      <p>Les sciences sont faites pour tout le monde, filles et garçons. <strong>Marie Curie</strong> a étudié la radioactivité et a reçu deux prix Nobel, en 1903 et en 1911. <strong>Françoise Barré-Sinoussi</strong> a reçu le prix Nobel de médecine en 2008 pour la découverte du virus du sida.</p>
       <h4>La sécurité</h4>
       <p>Je ne goûte pas un produit, je ne mélange rien sans l'accord de l'adulte et je me lave les mains après les manipulations.</p>
       <h4>Ce que tu dois savoir faire</h4>
@@ -103,8 +106,10 @@ COURS["sciences-cm1"] = {
       <p>Pour trier des cailloux, du gravier et du sable, on utilise plusieurs tamis. On commence par celui qui a les <strong>plus grands trous</strong>.</p>
       <div class="exemple">Tamis 1, grands trous : il retient les cailloux.<br>Tamis 2, trous moyens : il retient le gravier.<br>Le sable passe partout et se retrouve en bas.<br>Si l'on commençait par le tamis le plus fin, les cailloux et le gravier resteraient ensemble dessus : ils ne seraient pas séparés.</div>
       <h4>Nettoyer de l'eau boueuse</h4>
-      <p>1. <strong>Décantation</strong> : je laisse la bouteille immobile pendant plusieurs heures. La terre se dépose au fond. L'eau du dessus devient plus claire.<br>2. Je récupère cette eau en la versant doucement. Je peux aussi faire percer un trou dans la bouteille, <strong>juste au-dessus du dépôt</strong>. Trop bas, la terre sortirait ; trop haut, il resterait beaucoup d'eau.<br>3. <strong>Filtration</strong> : je verse l'eau dans un filtre. Il retient de petits grains qui restaient.</p>
+      <p>1. <strong>Décantation</strong> : je laisse la bouteille immobile pendant plusieurs heures. La terre se dépose au fond. L'eau du dessus devient plus claire.<br>2. Je récupère cette eau en la versant doucement. Je peux aussi faire percer un trou dans la bouteille, <strong>juste au-dessus du dépôt</strong>. Trop bas, la terre sortirait ; trop haut, il resterait beaucoup d'eau dans la bouteille.<br>3. <strong>Filtration</strong> : je verse l'eau dans un filtre. Il retient de petits grains qui restaient.</p>
       <p>Plus les trous du filtre sont petits, plus l'eau obtenue est claire. Un papier filtre retient plus de grains qu'un tissu aux mailles larges.</p>
+      <h4>Séparer pour protéger la planète</h4>
+      <p>On trie aussi les déchets : le verre, le papier et les emballages sont séparés pour être recyclés. Dans une station d'épuration, on tamise, on décante et on filtre les eaux usées, puis d'autres traitements les nettoient avant leur retour à la rivière. L'eau est précieuse : en classe, je réutilise l'eau claire de mes expériences pour arroser.</p>
       <h4>Schématiser l'expérience</h4>
       <p>Mon schéma montre le matériel, le mélange de départ, le filtre et ce que j'obtiens. J'écris un titre et des légendes : entonnoir, filtre, solide retenu, liquide filtré.</p>
       <h4>Pièges fréquents</h4>
@@ -145,7 +150,7 @@ COURS["sciences-cm1"] = {
       <h4>Trouver la quantité maximale</h4>
       <p>1. Je mesure 100 mL d'eau.<br>2. J'ajoute une cuillère <strong>rase</strong> de sel. Je remue jusqu'à ce qu'il soit dissous.<br>3. Je recommence et je compte les cuillères.<br>4. Je m'arrête quand des grains restent au fond malgré l'agitation.<br>5. La quantité maximale est celle dissoute juste avant.</p>
       <div class="exemple">Une cuillère rase contient 5 g de sel. Dans 100 mL d'eau, 7 cuillères se dissolvent, mais pas la huitième en entier. J'ai donc dissous au moins 7 × 5 = <strong>35 g</strong>. Les scientifiques mesurent environ 36 g pour 100 mL d'eau à 20 °C.</div>
-      <p>Cette quantité dépend du solide : dans la même eau, on peut dissoudre beaucoup plus de sucre que de sel. Elle dépend aussi du volume d'eau : avec deux fois plus d'eau, on dissout deux fois plus de sel.</p>
+      <p>Cette quantité dépend du solide : dans la même eau, on peut dissoudre beaucoup plus de sucre que de sel. Elle dépend aussi du volume d'eau : avec plus d'eau, on peut dissoudre plus de sel. C'est pour cela que l'on garde toujours le même volume d'eau pendant l'expérience.</p>
       <h4>Comparer avec les autres groupes</h4>
       <p>Si les résultats sont différents, on cherche pourquoi : cuillères plus ou moins pleines, volume d'eau différent, agitation trop courte. On améliore la méthode : cuillère rase ou, mieux, balance pour peser le sel.</p>
       <h4>Pièges fréquents</h4>
@@ -258,7 +263,7 @@ COURS["sciences-cm1"] = {
       <div class="regle">Plus le Soleil est bas dans le ciel, plus l'ombre est longue. L'ombre est toujours à l'opposé du Soleil.</div>
       <p>Autrefois, on utilisait cette ombre pour lire l'heure : c'est le principe du <strong>cadran solaire</strong>.</p>
       <h4>Un déplacement apparent</h4>
-      <p>Nous voyons le Soleil se déplacer dans le ciel. On parle de déplacement <strong>apparent</strong>, car c'est en réalité la <strong>Terre</strong> qui tourne sur elle-même, en un jour environ.</p>
+      <p><strong>Du point de vue de la cour de récréation</strong>, nous voyons le Soleil se déplacer dans le ciel. On parle de déplacement <strong>apparent</strong>, car c'est en réalité la <strong>Terre</strong> qui tourne sur elle-même, en un jour environ.</p>
       <h4>Pourquoi voit-on la Lune ?</h4>
       <p>La Lune ne produit pas de lumière. Elle est éclairée par le <strong>Soleil</strong>. Une moitié de la Lune est donc toujours éclairée. Comme la Lune tourne autour de la Terre, nous voyons une partie plus ou moins grande de cette moitié.</p>
       <div class="regle">Les différentes formes visibles de la Lune s'appellent les <strong>phases de la Lune</strong>. Une <strong>lunaison</strong> est la durée entre deux nouvelles lunes : environ <strong>29 jours et demi</strong>.</div>
@@ -292,15 +297,15 @@ COURS["sciences-cm1"] = {
       </ul>`},
     {id: "especes-classification", title: "Les espèces et la classification", content: `
       <h4>Qu'est-ce qu'une espèce ?</h4>
-      <div class="regle">Une <strong>espèce</strong> est un ensemble d'êtres vivants qui peuvent se reproduire entre eux et avoir des petits capables, eux aussi, de se reproduire. On dit qu'ils sont <strong>interféconds</strong>.</div>
-      <div class="exemple">Un caniche et un labrador sont très différents. Pourtant, ils peuvent avoir des petits, qui auront des petits à leur tour. Ils sont de la même espèce : le chien.<br>Un âne et une jument peuvent avoir un petit, le mulet. Mais le mulet est presque toujours stérile : il ne peut pas se reproduire. L'âne et le cheval sont donc deux espèces différentes.</div>
+      <div class="regle">Une <strong>espèce</strong> est un ensemble d'individus capables de se reproduire entre eux. On dit que ces individus sont <strong>interféconds</strong>. Un <strong>individu</strong> est un seul être vivant.</div>
+      <div class="exemple">Un caniche et un labrador sont très différents. Pourtant, ils peuvent avoir des petits ensemble. Ils sont de la même espèce : le chien.<br>Un chien et un chat ne peuvent pas avoir de petits ensemble. Ce sont deux espèces différentes.</div>
       <h4>Trier, ranger, classer</h4>
       <ul>
         <li><strong>Trier</strong> : séparer selon un critère, par exemple ceux qui volent et ceux qui ne volent pas.</li>
         <li><strong>Ranger</strong> : mettre dans un ordre, par exemple du plus petit au plus grand.</li>
         <li><strong>Classer</strong> : réunir ceux qui <strong>possèdent</strong> les mêmes attributs.</li>
       </ul>
-      <p>Un <strong>attribut</strong> est une partie du corps que l'on peut observer : des poils, des plumes, quatre membres, un squelette.</p>
+      <p>Un <strong>attribut</strong> est un élément du corps que l'on peut observer : des poils, des plumes, quatre membres, un squelette.</p>
       <h4>Construire des groupes emboîtés</h4>
       <p>Prenons cinq espèces et cherchons ce qu'elles ont.</p>
       <table><tr><th></th><th>Squelette avec vertèbres</th><th>Quatre membres</th><th>Poils et mamelles</th><th>Plumes</th></tr>
@@ -322,7 +327,7 @@ COURS["sciences-cm1"] = {
       <h4>Identifier une espèce avec une clé</h4>
       <p>Une <strong>clé de détermination</strong> est une suite de questions. Chaque réponse mène à la question suivante, jusqu'au nom de l'être vivant.</p>
       <div class="exemple"><strong>Mini-clé des petites bêtes.</strong><br>1. A-t-elle des pattes ? Non : ver de terre, limace ou escargot. Oui : va en 2.<br>2. A-t-elle six pattes ? Oui : c'est un insecte. Non : va en 3.<br>3. A-t-elle huit pattes ? Oui : c'est une araignée ou une espèce proche. Non : va en 4.<br>4. A-t-elle quatorze pattes ? Oui : c'est un cloporte. Non : c'est peut-être un mille-pattes.</div>
-      <p>Une application peut aussi proposer un nom à partir d'une photo grâce à l'intelligence artificielle. Mais elle peut se tromper : il faut vérifier avec une clé ou un livre.</p>
+      <p>J'observe d'abord moi-même. Ensuite, une application peut proposer des noms à partir d'une photo grâce à l'intelligence artificielle. Elle donne plusieurs réponses, de la plus probable à la moins probable. Elle n'est donc pas certaine et peut se tromper : je compare avec ma clé.</p>
       <h4>Pièges fréquents</h4>
       <ul>
         <li>On ne classe pas avec ce qu'un animal n'a pas, ni avec ce qu'il mange, ni avec l'endroit où il vit.</li>
@@ -342,9 +347,9 @@ COURS["sciences-cm1"] = {
         <li>Le mâle produit des <strong>spermatozoïdes</strong>.</li>
         <li>La femelle produit des <strong>ovules</strong>.</li>
       </ul>
-      <div class="regle">La <strong>fécondation</strong> est la rencontre d'un spermatozoïde et d'un ovule. Ils s'unissent et forment une cellule-œuf : c'est le début d'un nouvel être vivant.</div>
+      <div class="regle">La <strong>fécondation</strong> est la rencontre d'un spermatozoïde et d'un ovule. Ils s'unissent et forment un <strong>œuf fécondé</strong>, aussi appelé cellule-œuf : c'est le début d'un nouvel être vivant.</div>
       <h4>Les étapes du développement</h4>
-      <p>1. <strong>Fécondation</strong> : formation de la cellule-œuf.<br>2. <strong>Développement de l'embryon</strong> : il grandit et ses organes se forment.<br>3. <strong>Éclosion</strong> (il sort de l'œuf) ou <strong>naissance</strong> (il sort du ventre de la mère).</p>
+      <p>1. <strong>Fécondation</strong> : formation de l'œuf fécondé.<br>2. <strong>Développement de l'embryon</strong> : il grandit et ses organes se forment. Cela se passe dans l'œuf pondu ou dans le corps de la femelle, dans ses <strong>voies génitales</strong> (ses organes de la reproduction).<br>3. <strong>Éclosion</strong> (il sort de l'œuf) ou <strong>naissance</strong> (il sort du ventre de la mère). C'est une <strong>larve</strong>, comme le têtard, ou un <strong>jeune</strong>, comme le poussin.</p>
       <h4>Fécondation externe ou interne</h4>
       <table><tr><th></th><th>Fécondation externe</th><th>Fécondation interne</th></tr>
         <tr><td>Où ?</td><td>À l'extérieur du corps, le plus souvent dans l'eau</td><td>Dans le corps de la femelle, après un accouplement</td></tr>
@@ -396,7 +401,7 @@ COURS["sciences-cm1"] = {
       <h4>Chaque être vivant a ses besoins</h4>
       <p>On trouve un être vivant là où le milieu lui convient.</p>
       <div class="exemple"><strong>Sous une pierre</strong> : il fait sombre et humide. On y trouve des cloportes, car ils se dessèchent vite à l'air sec.<br><strong>Sur un mur au soleil</strong> : il fait chaud et sec. On y voit des lézards, qui ont besoin de chaleur pour être actifs.<br><strong>En haute montagne</strong> : il fait froid et il y a du vent. Les plantes y sont petites et proches du sol.</div>
-      <p>Si le milieu change, les êtres vivants changent aussi. Quand une mare s'assèche, les têtards ne peuvent plus y vivre.</p>
+      <p>Un écosystème n'est pas figé. Si le milieu change, les êtres vivants présents changent aussi. Quand une mare s'assèche, les têtards ne peuvent plus y vivre.</p>
       <h4>Les relations entre espèces</h4>
       <table><tr><th>Relation</th><th>Définition</th><th>Exemple</th></tr>
         <tr><td><strong>Prédation</strong></td><td>Un animal, le prédateur, en capture un autre, la proie, pour le manger</td><td>La coccinelle mange des pucerons</td></tr>
@@ -421,6 +426,7 @@ COURS["sciences-cm1"] = {
     {id: "reseaux-alimentaires", title: "Les réseaux alimentaires", content: `
       <h4>Manger pour vivre et grandir</h4>
       <p>Les animaux mangent d'autres êtres vivants : des plantes, des animaux, des champignons ou leurs restes. Avec cette nourriture, ils fabriquent leur propre corps : muscles, os, poils. C'est pour cela qu'ils <strong>grandissent</strong> et que leur <strong>masse augmente</strong>.</p>
+      <p>En grandissant, l'animal <strong>produit de la matière</strong>. On le vérifie en mesurant sa longueur ou sa masse.</p>
       <div class="exemple"><strong>Une jeune chenille.</strong> Elle mange des feuilles chaque jour.<br>Jour 1 : 2 cm. Jour 5 : 3 cm. Jour 10 : 5 cm. Elle a grandi de 5 - 2 = <strong>3 cm</strong>. Sans feuilles, elle cesse de grandir et finit par mourir.</div>
       <h4>Les régimes alimentaires</h4>
       <ul>
@@ -429,7 +435,7 @@ COURS["sciences-cm1"] = {
         <li><strong>Omnivore</strong> : il mange des végétaux et des animaux. Exemples : sanglier, être humain.</li>
       </ul>
       <h4>La chaîne alimentaire</h4>
-      <div class="regle">Une <strong>chaîne alimentaire</strong> est une suite d'êtres vivants où chacun est mangé par le suivant. La <strong>flèche</strong> va de l'être vivant mangé vers celui qui le mange. Elle veut dire « est mangé par ».</div>
+      <div class="regle">Une <strong>chaîne alimentaire</strong> est une suite d'êtres vivants où chacun est mangé par le suivant. La <strong>flèche</strong> va de l'être vivant mangé vers celui qui le mange. Elle veut dire « est mangé par ». Elle montre le <strong>transfert de matière</strong> : la matière passe du mangé au mangeur.</div>
       <div class="exemple">feuille de chêne → chenille → mésange → épervier</div>
       <p>Le premier maillon est presque toujours un <strong>végétal</strong>.</p>
       <h4>Le réseau alimentaire</h4>
@@ -445,6 +451,7 @@ COURS["sciences-cm1"] = {
         <li><strong>La surpêche</strong> : on pêche trop de poissons, trop vite. Ils n'ont plus le temps de se reproduire. Leurs prédateurs manquent de nourriture et leurs proies peuvent devenir plus nombreuses.</li>
         <li><strong>Les espèces invasives</strong> : une espèce venue d'ailleurs se multiplie et nuit aux espèces locales. Le frelon asiatique, arrivé en France vers 2004, attaque les abeilles. Il y a alors moins d'insectes pour polliniser les fleurs.</li>
       </ul>
+      <p>L'être humain peut aussi agir pour protéger. Si l'on pêche moins, les poissons peuvent redevenir plus nombreux. Mais si le milieu a été trop abîmé, il ne se rétablit pas toujours.</p>
       <h4>Pièges fréquents</h4>
       <ul>
         <li>Le sens de la flèche : carotte → lapin, et jamais l'inverse. La flèche suit la nourriture.</li>
@@ -461,6 +468,7 @@ COURS["sciences-cm1"] = {
       <p>Une plante est un être vivant. Elle naît, grandit, se reproduit et meurt. Elle ne mange pas d'autres êtres vivants. De quoi a-t-elle besoin pour grandir ?</p>
       <div class="regle">Pour bien grandir, une plante verte a besoin d'<strong>eau</strong>, de <strong>lumière</strong>, d'<strong>air</strong> (elle y prend un gaz, le dioxyde de carbone) et de <strong>sels minéraux</strong>, présents dans le sol. Il lui faut aussi une <strong>température</strong> qui lui convient.</div>
       <h4>Chercher avec des expériences</h4>
+      <p>J'écris mon hypothèse et ce que je devrais observer : « <strong>Si</strong> la plante a besoin de lumière, <strong>alors</strong> elle poussera mal dans le noir. » Cette conséquence peut être vérifiée.</p>
       <p>Pour savoir si un élément est nécessaire, on compare deux plantes semblables. On ne change qu'<strong>une seule condition</strong>. La plante qui a tout s'appelle le <strong>témoin</strong>.</p>
       <table><tr><th>Pot</th><th>Eau</th><th>Lumière</th><th>Terreau</th><th>Résultat après deux à trois semaines</th></tr>
         <tr><td>A (témoin)</td><td>oui</td><td>oui</td><td>oui</td><td>Plante verte, bien développée</td></tr>
@@ -477,7 +485,7 @@ COURS["sciences-cm1"] = {
       <div class="exemple"><strong>Rédiger une conclusion.</strong> « Mon hypothèse était : la plante a besoin de lumière. Dans le noir, elle est devenue pâle et fragile. Mon hypothèse est donc validée. »</div>
       <p>On peut comparer B et C, mais on ne peut pas en tirer de conclusion, car deux conditions changent : l'eau et la lumière.</p>
       <h4>Une fabrique de matière</h4>
-      <p>Grâce à la lumière, la plante verte fabrique sa propre matière avec de l'eau, des sels minéraux et du dioxyde de carbone. Elle construit ainsi ses feuilles, sa tige, ses racines et ses fruits. C'est pourquoi les végétaux sont au début des chaînes alimentaires : ils nourrissent les animaux.</p>
+      <p>Grâce à la lumière, la plante verte fabrique sa propre matière avec de l'eau, des sels minéraux et du dioxyde de carbone. La matière qui forme le corps des êtres vivants s'appelle la <strong>matière organique</strong>. La plante construit ainsi ses feuilles, sa tige, ses racines et ses fruits. C'est pourquoi les végétaux sont au début des chaînes alimentaires : ils nourrissent les animaux.</p>
       <h4>Le rôle des organes</h4>
       <ul>
         <li>Les <strong>racines</strong> fixent la plante et absorbent l'eau et les sels minéraux.</li>
@@ -503,6 +511,7 @@ COURS["sciences-cm1"] = {
       <div class="regle">La <strong>météorologie</strong> étudie le temps qu'il fait : la température, la pluie, le vent, les nuages, à un endroit et à un moment précis.</div>
       <p>Elle sert à prévoir le temps pour s'habiller, cultiver, naviguer, voler en avion et prévenir des dangers comme les tempêtes.</p>
       <h4>Les instruments de mesure</h4>
+      <p>Un instrument qui détecte et mesure est un <strong>capteur</strong>. Il peut être électronique.</p>
       <table><tr><th>Instrument</th><th>Ce qu'il mesure</th><th>Unité</th></tr>
         <tr><td><strong>Thermomètre</strong></td><td>La température de l'air</td><td>Degré Celsius (°C)</td></tr>
         <tr><td><strong>Pluviomètre</strong></td><td>La quantité de pluie tombée</td><td>Millimètre (mm)</td></tr>
@@ -558,7 +567,15 @@ COURS["sciences-cm1"] = {
         <tr><td><strong>Émotions</strong></td><td>Ressentir de la joie, de la peur, de la colère</td></tr>
         <tr><td><strong>Rêves</strong></td><td>Ils se produisent pendant le sommeil</td></tr>
       </table>
-      <p>Certaines zones du cerveau sont plus spécialisées. Par exemple, une zone à l'arrière traite les images venues des yeux. Les scientifiques les observent grâce à l'<strong>imagerie médicale</strong>, comme l'IRM. Mais les zones travaillent ensemble.</p>
+      <p>Certaines zones du cerveau sont plus <strong>spécialisées</strong>. Les scientifiques les observent grâce à l'<strong>imagerie médicale</strong>, comme l'IRM.</p>
+      <ul>
+        <li>À l'<strong>arrière</strong> : la vision.</li>
+        <li>Sur les <strong>côtés</strong>, près des oreilles : l'audition.</li>
+        <li>Une bande <strong>en haut</strong>, d'un côté à l'autre : la commande des mouvements. Juste derrière : le toucher.</li>
+        <li>Chez la plupart des gens, surtout à <strong>gauche</strong> : le langage.</li>
+        <li><strong>À l'intérieur</strong> : des zones importantes pour la mémoire et les émotions.</li>
+      </ul>
+      <p>Mais ces zones travaillent toujours ensemble.</p>
       <h4>De l'organe des sens au cerveau</h4>
       <div class="regle">Les <strong>organes des sens</strong> captent des informations. Les nerfs les transmettent. Le <strong>cerveau</strong> les interprète : c'est la <strong>perception</strong>.</div>
       <p>Les cinq sens les plus connus sont la vue (yeux), l'ouïe (oreilles), l'odorat (nez), le goût (langue) et le toucher (peau).</p>
@@ -655,7 +672,7 @@ COURS["sciences-cm1"] = {
       </ul>
       <p>Dans une même classe, certains ont commencé leur puberté et d'autres non. Les deux sont <strong>normaux</strong>. Les changements n'arrivent pas tous en même temps et ne sont pas identiques chez tout le monde.</p>
       <h4>Lire une courbe de croissance</h4>
-      <p>Une <strong>courbe de croissance</strong> montre la taille selon l'âge. L'âge est sur l'axe horizontal et la taille sur l'axe vertical. Quand la courbe monte plus fort, la personne grandit plus vite.</p>
+      <p>Une <strong>courbe de croissance</strong> montre la taille selon l'âge. Il en existe aussi pour la masse. L'âge est sur l'axe horizontal et la taille sur l'axe vertical. Quand la courbe monte plus fort, la personne grandit plus vite.</p>
       <table><tr><th>Âge</th><th>Taille de l'enfant A</th><th>Taille de l'enfant B</th></tr>
         <tr><td>9 ans</td><td>133 cm</td><td>133 cm</td></tr>
         <tr><td>10 ans</td><td>138 cm</td><td>138 cm</td></tr>
@@ -691,12 +708,12 @@ COURS["sciences-cm1"] = {
       <h4>Un même besoin, plusieurs réponses</h4>
       <p>Le choix de l'objet dépend du <strong>contexte</strong>, c'est-à-dire de la situation.</p>
       <table><tr><th>Besoin : boire</th><th>Contexte</th><th>Pourquoi cet objet ?</th></tr>
-        <tr><td>Verre</td><td>À table</td><td>Stable, facile à laver</td></tr>
+        <tr><td>Verre et carafe</td><td>À table</td><td>Stables, faciles à laver, on se sert à plusieurs</td></tr>
         <tr><td>Gourde</td><td>À l'école, en promenade</td><td>Se ferme et se réutilise</td></tr>
         <tr><td>Poche à eau avec tuyau</td><td>Pendant une randonnée ou une course</td><td>On boit sans s'arrêter</td></tr>
         <tr><td>Perfusion</td><td>À l'hôpital</td><td>Apporte de l'eau à un malade qui ne peut pas boire</td></tr>
       </table>
-      <p>Autre exemple, se déplacer en ville : on peut choisir la marche, le vélo, la trottinette, le bus, le tramway, le métro ou la voiture. On compare la distance, le prix, le temps, la place et la pollution.</p>
+      <p>Autre exemple, se déplacer en ville : de bonnes chaussures pour une promenade, un vélo ou des rollers pour faire du sport, un bus, un tramway ou une voiture pour un trajet plus long, un camion pour livrer des marchandises. On compare la distance, le prix, le temps, la place et la pollution.</p>
       <h4>Les objets évoluent</h4>
       <p>Au cours du temps, les objets changent. Les raisons peuvent être :</p>
       <ul>
@@ -714,8 +731,9 @@ COURS["sciences-cm1"] = {
         <tr><td>Depuis 1981 en France</td><td>TGV</td><td>Très rapide : forme allongée et voies spéciales</td></tr>
         <tr><td>Aujourd'hui</td><td>Trains à batterie ou à hydrogène, en cours d'essai ou de mise en service</td><td>Rouler sans diesel là où la ligne n'est pas électrifiée</td></tr>
       </table>
+      <p>Les <strong>usages</strong> changent aussi. Les premiers chemins de fer servaient surtout à transporter du charbon. Ensuite, le train a transporté de plus en plus de voyageurs : pour le travail, puis pour les vacances. Aujourd'hui, on le choisit aussi parce qu'un train électrique pollue beaucoup moins qu'un avion ou qu'une voiture à essence.</p>
       <h4>Exemple 2 : les textiles</h4>
-      <p>Autrefois, on s'habillait avec des matières <strong>naturelles</strong> : laine, lin, coton, soie. Au XX<sup>e</sup> siècle apparaissent des matières <strong>synthétiques</strong>, fabriquées à partir du pétrole, comme le nylon et le polyester. Elles sont solides, légères et sèchent vite. Mais elles polluent : au lavage, elles perdent de minuscules fibres de plastique. Aujourd'hui, on cherche à recycler les tissus et à garder ses vêtements plus longtemps.</p>
+      <p>À la préhistoire, on porte des peaux d'animaux, puis on apprend à tisser des fibres. Longtemps, on utilise des matières <strong>naturelles</strong>, selon le lieu : la laine des moutons protège du froid, le lin et le coton sont agréables quand il fait chaud, la soie vient d'abord de Chine. Au XX<sup>e</sup> siècle apparaissent des matières <strong>synthétiques</strong>, fabriquées à partir du pétrole, comme le nylon et le polyester. Elles sont solides, légères et sèchent vite. Mais, au lavage, elles perdent de minuscules fibres de plastique qui polluent l'eau. Aujourd'hui, on cherche à recycler les tissus et à garder ses vêtements plus longtemps.</p>
       <h4>Comparer deux objets : la méthode</h4>
       <p>1. Quel besoin ont-ils en commun ?<br>2. À quelle époque et dans quel lieu sont-ils utilisés ?<br>3. Quels matériaux et quelle énergie utilisent-ils ?<br>4. Quels sont les avantages et les inconvénients de chacun ?</p>
       <h4>Pièges fréquents</h4>
@@ -744,7 +762,8 @@ COURS["sciences-cm1"] = {
         <tr><td>Contenir l'encre</td><td>La cartouche, un tube fin en plastique</td></tr>
         <tr><td>Déposer l'encre sur le papier</td><td>La bille de métal, qui roule à la pointe</td></tr>
         <tr><td>Tenir le stylo en main</td><td>Le corps, long et léger, parfois à six côtés pour ne pas rouler</td></tr>
-        <tr><td>Empêcher l'encre de sécher ou de tacher</td><td>Le capuchon</td></tr>
+        <tr><td>Protéger la pointe et éviter les taches</td><td>Le capuchon, ou bouchon</td></tr>
+        <tr><td>Accrocher le stylo à une feuille ou à une poche</td><td>L'agrafe, la partie allongée du capuchon</td></tr>
       </table>
       <p>Comment fonctionne-t-il ? Quand je fais glisser le stylo, la bille tourne. Elle prend de l'encre dans la cartouche et la dépose sur la feuille.</p>
       <h4>Exemple 2 : le casque de vélo</h4>
@@ -786,7 +805,7 @@ COURS["sciences-cm1"] = {
       </ul>`},
     {id: "programmation", title: "La programmation d'un objet", content: `
       <h4>Qu'est-ce qu'un programme ?</h4>
-      <div class="regle">Un <strong>programme</strong> est une suite d'<strong>instructions</strong> écrites dans un langage que la machine comprend. La machine les exécute dans l'ordre.</div>
+      <div class="regle">Un <strong>programme</strong> est une suite d'<strong>instructions</strong> écrites dans un langage que la machine comprend. La machine les exécute dans l'ordre. La suite d'étapes, avant d'être écrite pour la machine, s'appelle un <strong>algorithme</strong>.</div>
       <p>Une <strong>instruction</strong> est un ordre simple et précis : avancer, tourner, attendre. Un robot ne réfléchit pas : il fait exactement ce qui est écrit.</p>
       <p>Des programmes se trouvent dans les robots, les ascenseurs, les feux de circulation, les machines à laver et les jeux vidéo.</p>
       <h4>Programmer avec des blocs</h4>
@@ -814,6 +833,8 @@ COURS["sciences-cm1"] = {
       <p>Les deux programmes évitent l'obstacle et arrivent en C3. Le programme 1 est le plus efficace : il est plus rapide et plus court.</p>
       <h4>Tester et corriger</h4>
       <p>1. Je prévois ce que le robot va faire.<br>2. Je lance le programme et j'observe.<br>3. Si le résultat n'est pas bon, je cherche l'instruction qui pose problème. Une erreur dans un programme s'appelle un <strong>bug</strong>.<br>4. Je corrige et je recommence.</p>
+      <h4>Utiliser le numérique avec prudence</h4>
+      <p>Je demande l'accord d'un adulte avant d'installer une application. Je ne donne ni mon nom, ni mon adresse, ni mes mots de passe. Je limite mon temps d'écran. Si quelque chose me gêne, j'en parle.</p>
       <h4>Pièges fréquents</h4>
       <ul>
         <li>« Tourner à droite » ne fait pas avancer : le robot pivote sur place.</li>

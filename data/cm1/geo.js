@@ -34,10 +34,19 @@ COURS["geo-cm1"] = {
         <tr><td>Europe</td><td><strong>Europe</strong></td><td>À l'ouest de l'Asie, au nord de l'Afrique</td><td>France, Allemagne, Pologne</td></tr>
         <tr><td>Océanie</td><td><strong>Océanie</strong></td><td>Dans le Pacifique, au sud-est de l'Asie</td><td>Australie, Nouvelle-Zélande, Fidji</td></tr>
       </table>
+      <h4>De grands repères naturels et humains</h4>
+      <ul>
+        <li><strong>Montagnes</strong> : l'Himalaya en Asie, les Andes en Amérique du Sud, les Alpes en Europe.</li>
+        <li><strong>Déserts et forêts</strong> : le Sahara en Afrique, la forêt d'Amazonie en Amérique du Sud.</li>
+        <li><strong>Population</strong> : la Terre compte plus de 8 milliards d'habitants. Ils sont très nombreux en Asie et en Europe. Il y en a très peu dans les déserts, les hautes montagnes et les régions très froides.</li>
+      </ul>
       <h4>Et la France ?</h4>
       <p>La France hexagonale est en Europe. Des territoires français se trouvent aussi ailleurs : la <strong>Guadeloupe</strong> et la <strong>Martinique</strong> en Amérique, dans la mer des Caraïbes, la <strong>Guyane</strong> en Amérique du Sud, <strong>La Réunion</strong> et <strong>Mayotte</strong> dans l'océan Indien, la <strong>Polynésie française</strong> et la <strong>Nouvelle-Calédonie</strong> en Océanie.</p>
       <h4>Lire une carte</h4>
       <div class="exemple"><strong>Méthode TOLE.</strong> <strong>T</strong>itre : quel est le sujet ? <strong>O</strong>rientation : où est le nord ? <strong>L</strong>égende : que veulent dire les couleurs et les signes ? <strong>É</strong>chelle : quelle est la taille réelle ?<br>Ensuite, je fais une phrase : « En Asie de l'Est, je vois… »</div>
+      <h4>Réaliser une carte simple</h4>
+      <div class="exemple"><strong>Méthode.</strong> 1. Prends un fond de carte. 2. Choisis une couleur par aire régionale et colorie proprement. 3. Écris les noms bien à l'horizontale. 4. Fais la légende : une case par couleur. 5. Ajoute un titre et le nord.</div>
+      <p>Pour comprendre un lieu, pose-toi quatre questions : où ? qui ? comment ? pourquoi ici et pas ailleurs ?</p>
       <h4>Pièges fréquents</h4>
       <ul>
         <li>L'Afrique est un continent, pas un pays. Elle compte plus de 50 pays.</li>
@@ -48,6 +57,7 @@ COURS["geo-cm1"] = {
         <li>Placer les continents, les océans et l'équateur.</li>
         <li>Localiser et nommer les aires régionales du tableau.</li>
         <li>Lire une carte avec son titre et sa légende.</li>
+        <li>Compléter un fond de carte avec une légende.</li>
       </ul>`},
     {id: "pratiques-alimentaires", title: "Les façons de se nourrir dans le monde", content: `
       <h4>Tout le monde mange, mais pas de la même façon</h4>
@@ -96,12 +106,14 @@ COURS["geo-cm1"] = {
       <h4>La faim dans le monde</h4>
       <p>En 2025, selon les Nations unies, environ <strong>645 millions</strong> de personnes souffrent de la faim. C'est à peu près <strong>1 personne sur 13</strong>. L'Afrique est le continent le plus touché : environ 1 habitant sur 5.</p>
       <h4>Comparer des pays</h4>
+      <div class="regle">Un <strong>pays riche</strong> a un niveau de vie moyen élevé. Un <strong>pays en développement</strong> a un niveau de vie moyen plus faible : une partie des habitants n'a pas assez de nourriture, d'eau potable, de soins ou d'écoles.</div>
       <table><tr><th>Pays</th><th>Continent</th><th>Situation</th></tr>
         <tr><td><strong>États-Unis</strong></td><td>Amérique</td><td>Ration très riche, souvent avec beaucoup de viande, de sucre et de produits transformés. Le surpoids est fréquent.</td></tr>
         <tr><td><strong>France</strong></td><td>Europe</td><td>Ration riche et variée, avec beaucoup de produits laitiers et de viande.</td></tr>
         <tr><td><strong>Madagascar</strong></td><td>Afrique</td><td>Ration souvent insuffisante : beaucoup de riz ou de manioc, peu de viande et de lait.</td></tr>
         <tr><td><strong>Haïti</strong></td><td>Amérique</td><td>Une grande partie des habitants ne mange pas assez.</td></tr>
       </table>
+      <p><strong>À retenir</strong> : États-Unis et France ont une ration très riche, sur deux continents différents. Madagascar et Haïti ont une ration insuffisante, aussi sur deux continents différents.</p>
       <h4>Pays riche, pays en développement : les différences</h4>
       <table><tr><th></th><th>Pays riche</th><th>Pays en développement</th></tr>
         <tr><td>Quantité</td><td>Suffisante, parfois trop grande</td><td>Parfois insuffisante</td></tr>
@@ -145,6 +157,8 @@ COURS["geo-cm1"] = {
       <p>La <strong>chaîne de production</strong> est la suite des étapes qui mènent un aliment jusqu'à toi.</p>
       <div class="exemple"><strong>Le yaourt.</strong> 1. Des vaches sont élevées et traites à la ferme. 2. Un camion réfrigéré transporte le lait à la laiterie. 3. Le lait est chauffé, puis on ajoute des ferments : il devient du yaourt. 4. Le yaourt est mis en pot. 5. Un camion le livre au magasin. 6. Tu l'achètes et tu le manges.</div>
       <div class="exemple"><strong>La banane.</strong> 1. Elle est cultivée dans une plantation, en Martinique ou en Équateur, par exemple. 2. Elle est cueillie verte, lavée et mise en carton. 3. Un bateau réfrigéré la transporte jusqu'à un port d'Europe. 4. Elle mûrit dans un entrepôt. 5. Un camion la livre au magasin. Elle n'est pas transformée : elle reste un produit agricole.</div>
+      <div class="exemple"><strong>Le biscuit.</strong> 1. Un agriculteur récolte le blé. 2. Le moulin le transforme en farine. 3. À l'usine, on mélange la farine avec du sucre, du beurre et des œufs, puis on cuit la pâte. 4. Les biscuits sont emballés. 5. Un camion les livre au magasin.</div>
+      <p>Tu peux dessiner cette chaîne sous forme de <strong>schéma</strong> : une case par étape, reliée à la suivante par une flèche.</p>
       <h4>D'où viennent les aliments que tu manges ?</h4>
       <table><tr><th>Aliment</th><th>Provenance fréquente en France</th></tr>
         <tr><td>Lait, blé, pommes, pommes de terre</td><td>France</td></tr>
@@ -170,7 +184,7 @@ COURS["geo-cm1"] = {
       <h4>Ce que tu dois savoir faire</h4>
       <ul>
         <li>Trier des produits agricoles et des produits transformés.</li>
-        <li>Décrire dans l'ordre la chaîne de production d'un aliment.</li>
+        <li>Décrire dans l'ordre la chaîne de production d'un aliment, avec des phrases ou un schéma.</li>
         <li>Trouver la provenance d'un aliment et la montrer sur un planisphère.</li>
       </ul>`},
     {id: "inegalites-monde", title: "Les inégalités dans le monde", content: `
@@ -346,7 +360,7 @@ COURS["geo-cm1"] = {
       <h4>Deux façons de mesurer une distance</h4>
       <ul>
         <li><strong>La distance kilométrique</strong> : la longueur du trajet, en mètres ou en kilomètres.</li>
-        <li><strong>La distance-temps</strong> : la durée du trajet, en minutes ou en heures.</li>
+        <li><strong>La distance en temps</strong>, ou distance-temps : la durée du trajet, en minutes ou en heures.</li>
       </ul>
       <p>La distance en kilomètres ne change pas quand on garde la même route. La distance-temps change selon le transport, les arrêts et les embouteillages.</p>
       <div class="exemple"><strong>Paris et Marseille.</strong> Par la route, il y a environ 775 km, soit à peu près 7 h 30 en voiture sans longue pause. En TGV, le trajet dure un peu plus de 3 heures. Le train rapproche donc les deux villes en temps.</div>
@@ -361,7 +375,7 @@ COURS["geo-cm1"] = {
       <h4>Un monde inégalement équipé</h4>
       <p>L'Europe, l'Amérique du Nord et l'Asie de l'Est ont beaucoup d'aéroports, d'autoroutes ou de trains rapides. Dans certaines régions, les routes sont rares ou de mauvaise qualité. Un trajet de 100 km peut alors prendre une journée.</p>
       <h4>Les transports et l'environnement</h4>
-      <p>L'avion et la voiture à essence rejettent beaucoup de gaz qui réchauffent la planète. Le train électrique en rejette beaucoup moins en France. La marche et le vélo n'en rejettent pas pendant le trajet.</p>
+      <p>L'avion et la voiture à essence rejettent beaucoup de gaz qui réchauffent la planète. Ces gaz produits par les activités humaines causent le <strong>dérèglement climatique</strong>. Le train électrique en rejette beaucoup moins en France. La marche et le vélo n'en rejettent pas pendant le trajet.</p>
       <h4>Pièges fréquents</h4>
       <ul>
         <li>Le transport est le véhicule ou la façon de bouger. L'infrastructure est la construction.</li>
@@ -389,7 +403,7 @@ COURS["geo-cm1"] = {
       </table>
       <h4>Communiquer avec le monde entier</h4>
       <p>Autrefois, une lettre mettait des jours ou des semaines pour aller sur un autre continent. Aujourd'hui, un message arrive en moins d'une seconde ou presque. Les lieux éloignés semblent plus proches.</p>
-      <div class="exemple">Une famille vit à Lyon et une grand-mère vit à La Réunion, à plus de 9 000 km. Elles se parlent en vidéo. Il faut seulement penser au <strong>décalage horaire</strong> : quand il est midi à Lyon en hiver, il est 15 heures à La Réunion.</div>
+      <div class="exemple">Une famille vit à Lyon et une grand-mère vit à La Réunion, à environ 9 000 km. Elles se parlent en vidéo. Il faut seulement penser au <strong>décalage horaire</strong> : quand il est midi à Lyon en hiver, il est 15 heures à La Réunion.</div>
       <h4>Des usages différents selon les personnes</h4>
       <ul>
         <li><strong>L'âge</strong> : un enfant joue ou apprend, un adulte travaille ou fait des démarches, et certaines personnes âgées l'utilisent peu.</li>
@@ -422,8 +436,8 @@ COURS["geo-cm1"] = {
       <div class="exemple">Tu envoies une photo de Paris à New York.<br>1. Elle part de ton appareil par wifi jusqu'à la box, ou par une antenne de téléphone.<br>2. Elle suit des câbles sous terre jusqu'à la côte.<br>3. Elle traverse l'océan Atlantique dans un câble sous-marin.<br>4. Elle arrive sur la côte américaine, puis suit d'autres câbles.<br>5. Elle s'affiche sur l'appareil de ton amie. Tout cela prend très peu de temps.</div>
       <h4>Les câbles</h4>
       <ul>
-        <li>Les <strong>câbles terrestres</strong> traversent les continents, souvent sous le sol, le long des routes et des voies ferrées.</li>
-        <li>Les <strong>câbles sous-marins</strong> sont posés au fond des mers par des navires spéciaux, les câbliers. Ils relient les continents et les îles.</li>
+        <li>Les <strong>câbles terrestres</strong>, ou câbles continentaux, traversent les continents, souvent sous le sol, le long des routes et des voies ferrées.</li>
+        <li>Les <strong>câbles sous-marins</strong> sont posés au fond des mers par des navires spéciaux, les câbliers. Ils relient entre elles les aires régionales du monde et les îles.</li>
       </ul>
       <p>Ces câbles contiennent des <strong>fibres optiques</strong>. Ce sont des fils de verre très fins dans lesquels l'information voyage sous forme de lumière. Il existe des centaines de câbles sous-marins. Presque toutes les communications entre continents passent par eux.</p>
       <h4>Les satellites</h4>
@@ -465,6 +479,7 @@ COURS["geo-cm1"] = {
         <tr><td>Afrique</td><td>42</td></tr>
       </table>
       <p>Ces groupes de pays sont ceux d'une organisation des Nations unies. L'écart dépend beaucoup de la richesse : environ 93 habitants sur 100 sont connectés dans les pays riches, contre 32 sur 100 dans les pays les plus pauvres.</p>
+      <p>Une carte du taux d'accès donne un chiffre <strong>par pays</strong>. Au Danemark ou en Corée du Sud, presque tout le monde utilise Internet. Le Tchad et le Burundi, en Afrique subsaharienne, sont parmi les pays les moins connectés.</p>
       <h4>Pourquoi ces inégalités ?</h4>
       <ul>
         <li><strong>Le manque de réseau</strong> : pas de câble ni d'antenne à proximité.</li>

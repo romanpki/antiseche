@@ -14,7 +14,7 @@ COURS["emc-cm1"] = {
       <h4>Faire société</h4>
       <p>Une <strong>société</strong> est un groupe de personnes qui vivent ensemble avec des règles communes. La classe, l'école, la commune et le pays sont des lieux où l'on fait société. Pour que cela fonctionne, chacun doit y participer.</p>
       <h4>Qu'est-ce que le civisme ?</h4>
-      <div class="regle">Le <strong>civisme</strong>, c'est agir pour le bien de tous en respectant les règles. Le bien de tous s'appelle aussi l'<strong>intérêt général</strong>.</div>
+      <div class="regle">Le <strong>civisme</strong>, c'est l'action d'une personne qui agit pour le <strong>bien public</strong>, dans le respect des règles. Le bien public est ce qui est bon pour tous. On parle aussi d'<strong>intérêt général</strong>.</div>
       <p>L'<strong>intérêt particulier</strong> est ce qui est bon pour moi seul. L'intérêt général est ce qui est utile à toute la collectivité. Parfois, les deux s'opposent.</p>
       <div class="exemple"><strong>Situation.</strong> Je suis pressé et j'ai envie de doubler tout le monde à la cantine. Mon intérêt particulier : manger plus vite. L'intérêt général : que chacun attende son tour, sans dispute. Être civique, c'est faire la queue.</div>
       <h4>Des exemples de civisme</h4>
@@ -36,7 +36,7 @@ COURS["emc-cm1"] = {
       <div class="exemple">Dans une école de 200 élèves, si chacun laisse un seul papier par terre chaque jour, cela fait 200 papiers par jour, et 800 papiers pour une semaine de 4 jours.</div>
       <h4>Civisme, politesse et loi</h4>
       <ul>
-        <li>La <strong>politesse</strong> : dire bonjour, merci, s'il te plaît.</li>
+        <li>La <strong>politesse</strong> : dire bonjour, merci, s'il te plaît. Elle <strong>fait partie du civisme</strong> : on connaît les règles, on choisit de les suivre et on respecte ainsi les autres.</li>
         <li>La <strong>loi</strong> : une règle obligatoire pour tous dans le pays. Ne pas la respecter peut être puni.</li>
         <li>Le <strong>civisme</strong> va plus loin : on respecte la règle parce qu'on a compris qu'elle est utile à tous, même quand personne ne regarde.</li>
       </ul>
@@ -94,6 +94,7 @@ COURS["emc-cm1"] = {
     {id: "danger-alerter", title: "Reconnaître un danger et alerter", content: `
       <h4>Un geste civique</h4>
       <p>Aider une personne en danger est un acte de civisme. Même un enfant peut sauver une vie en donnant l'<strong>alerte</strong>.</p>
+      <p>À l'école, deux formations t'y préparent : l'<strong>APS</strong> (apprendre à porter secours) et l'<strong>APER</strong> (attestation de première éducation à la route).</p>
       <h4>Reconnaître un danger</h4>
       <table><tr><th>Lieu</th><th>Dangers</th></tr>
         <tr><td>Maison</td><td>Feu, électricité, produits ménagers, médicaments, fenêtre ouverte, eau bouillante</td></tr>
@@ -140,7 +141,7 @@ COURS["emc-cm1"] = {
       </ul>`},
     {id: "civisme-numerique", title: "Le civisme numérique", content: `
       <h4>Être civique aussi en ligne</h4>
-      <p>Derrière un écran, il y a de vraies personnes. Les règles de respect et les lois s'appliquent aussi sur Internet. Une <strong>charte</strong> du numérique est un texte qui fixe les règles d'utilisation à l'école.</p>
+      <p>Derrière un écran, il y a de vraies personnes. Les règles de respect et les lois s'appliquent aussi sur Internet. À l'école, la <strong>charte pour l'éducation à la culture et à la citoyenneté numériques</strong> rappelle comment utiliser le numérique de façon responsable.</p>
       <h4>Chercher une information</h4>
       <p>Une <strong>information</strong> est un fait que l'on peut vérifier et qui intéresse un public. Tout ce qui est en ligne n'est pas vrai.</p>
       <div class="regle">La <strong>source</strong> est l'origine d'une information : la personne, le journal, le livre ou l'organisme qui la donne.</div>
@@ -167,7 +168,7 @@ COURS["emc-cm1"] = {
       </ul>
       <h4>La sobriété numérique</h4>
       <div class="regle">La <strong>sobriété numérique</strong>, c'est utiliser les appareils et Internet avec modération, pour consommer moins d'énergie et de matériaux.</div>
-      <p>Les vidéos, les jeux et les messages passent par des <strong>serveurs</strong>, de gros ordinateurs qui consomment beaucoup d'électricité. Fabriquer un téléphone demande aussi des métaux, de l'eau et de l'énergie.</p>
+      <p>Les vidéos, les jeux, les messages et les applications passent par des <strong>serveurs</strong>, de gros ordinateurs qui consomment beaucoup d'électricité. Fabriquer un téléphone demande aussi des métaux, de l'eau et de l'énergie.</p>
       <table><tr><th>Je peux</th><th>Pourquoi ?</th></tr>
         <tr><td>Garder mon appareil longtemps, le faire réparer</td><td>C'est surtout sa fabrication qui pollue</td></tr>
         <tr><td>Éteindre ce que je n'utilise pas</td><td>J'économise de l'électricité</td></tr>
@@ -182,6 +183,44 @@ COURS["emc-cm1"] = {
         <li>Trouver et interroger la source d'une information.</li>
         <li>Distinguer émetteur et récepteur, et relier une image à son texte.</li>
         <li>Expliquer la sobriété numérique et le droit à la déconnexion.</li>
+      </ul>`},
+    {id: "publier-information", title: "Publier de l'information en classe", content: `
+      <h4>Les espaces numériques de l'école</h4>
+      <ul>
+        <li>L'<strong>espace numérique de travail</strong> (ENT) est un site protégé. On y entre avec un identifiant et un mot de passe. On y trouve des devoirs, des documents et des messages.</li>
+        <li>Le <strong>blog</strong> de la classe ou de l'école est un site où l'on publie des textes et des images pour raconter des projets.</li>
+      </ul>
+      <p>Ce sont des lieux de l'école. Les règles de l'école s'y appliquent, même quand je suis à la maison.</p>
+      <h4>Hors ligne et en ligne : les mêmes règles</h4>
+      <table><tr><th>Dans la classe</th><th>En ligne</th></tr>
+        <tr><td>Je dis bonjour et merci</td><td>Je commence et je finis mon message poliment</td></tr>
+        <tr><td>Je ne fouille pas dans un cartable</td><td>Je n'utilise pas le compte d'un autre</td></tr>
+        <tr><td>Je ne coupe pas la parole</td><td>Je ne remplis pas la discussion de messages inutiles</td></tr>
+        <tr><td>Je ne recopie pas mon voisin</td><td>Je cite l'auteur du texte ou de l'image</td></tr>
+        <tr><td>Je range le matériel commun</td><td>Je n'efface pas le travail des autres</td></tr>
+      </table>
+      <h4>Qu'est-ce qu'une information ?</h4>
+      <div class="regle">Une <strong>information</strong> est un <strong>fait</strong>, <strong>vérifié</strong>, qui <strong>intéresse</strong> un public.</div>
+      <div class="exemple">« La fête de l'école aura lieu le 20 juin, annonce la directrice. » C'est une information.<br>« La fête sera géniale. » C'est une opinion.<br>« Il paraît que la fête est annulée. » C'est une rumeur : personne ne l'a vérifiée.<br>« J'ai mangé une pomme. » C'est vrai, mais cela n'intéresse pas le public.</div>
+      <h4>Écrire un article, pas à pas</h4>
+      <p>1. Je choisis un <strong>sujet</strong> utile à mes lecteurs.<br>2. Je cherche des <strong>sources</strong> : j'interroge une personne, je lis un document, j'observe.<br>3. Je <strong>vérifie</strong> avec au moins une autre source.<br>4. Je réponds aux questions <strong>qui, quoi, quand, où, comment, pourquoi</strong>.<br>5. J'écris un <strong>titre</strong> clair et je choisis une image avec sa <strong>légende</strong>.<br>6. Je fais relire par un camarade, puis par un adulte.<br>7. Je publie.</p>
+      <div class="exemple"><strong>Titre :</strong> Dix arbres plantés derrière l'école<br>« Mardi matin, les élèves de CM1 ont planté dix arbres derrière l'école, avec les jardiniers de la commune. Le but : créer de l'ombre dans la cour. »<br>Qui ? Les élèves et les jardiniers. Quoi ? Dix arbres plantés. Quand ? Mardi matin. Où ? Derrière l'école. Pourquoi ? Pour avoir de l'ombre. Comment ? Ensemble, avec l'aide de la commune.</div>
+      <h4>Émetteur et récepteurs</h4>
+      <p>Quand la classe publie, elle devient l'<strong>émetteur</strong>. Les lecteurs sont les <strong>récepteurs</strong>. La classe est donc responsable de ce qu'elle écrit. Si elle se trompe, elle corrige et elle le dit.</p>
+      <h4>Diffuser</h4>
+      <p>On peut diffuser par un journal papier, une affiche, une émission de radio scolaire, une vidéo ou le blog. Avant de publier une photo ou une voix, il faut l'accord de la personne. Pour un enfant, il faut aussi celui de ses parents.</p>
+      <h4>Pièges fréquents</h4>
+      <ul>
+        <li>Un titre ne doit pas mentir pour attirer les lecteurs.</li>
+        <li>Une image trouvée en ligne n'est pas forcément libre : elle a un auteur.</li>
+        <li>Ne mélange pas le fait et ton avis. Si tu donnes ton avis, dis-le.</li>
+      </ul>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul>
+        <li>Expliquer ce qu'est un ENT et un blog de classe.</li>
+        <li>Dire pourquoi les règles sont les mêmes en ligne et hors ligne.</li>
+        <li>Distinguer information, opinion et rumeur.</li>
+        <li>Écrire une courte information qui répond aux six questions.</li>
       </ul>`},
     {id: "civisme-ecologique", title: "Le civisme et l'environnement", content: `
       <h4>Un bien commun</h4>
@@ -211,7 +250,9 @@ COURS["emc-cm1"] = {
         <li><strong>L'État</strong> : le Parlement vote des lois, par exemple pour interdire certains objets en plastique jetables.</li>
         <li><strong>Les entreprises</strong> : elles peuvent polluer moins et fabriquer des objets plus solides.</li>
       </ul>
-      <p>En France, la <strong>Charte de l'environnement</strong> fait partie des textes constitutionnels depuis 2005. Elle affirme que chacun a le droit de vivre dans un environnement équilibré et respectueux de la santé, et le devoir de participer à sa protection.</p>
+      <h4>Partager les lieux de vie</h4>
+      <p>La cour, le parc, la plage ou le hall d'un immeuble servent à beaucoup de personnes. Avoir une <strong>conscience écologique et civique</strong>, c'est penser à ceux qui viendront après moi et aux êtres vivants qui s'y trouvent.</p>
+      <div class="exemple">Dans la cour, la classe prévoit un coin calme, un coin pour les ballons et un coin de plantes. Chacun y trouve sa place. Une équipe arrose les plantes, une autre vérifie que rien ne traîne.</div>
       <h4>Réfléchir à un choix</h4>
       <div class="exemple"><strong>Situation.</strong> La mairie veut transformer un parking en jardin. Des parents sont contents : les enfants auront de l'ombre. Un commerçant s'inquiète : où vont se garer ses clients ? Chacun donne ses raisons. On cherche une solution pour le plus grand nombre, par exemple garder quelques places et planter des arbres.</div>
       <h4>Pièges fréquents</h4>
@@ -229,6 +270,7 @@ COURS["emc-cm1"] = {
       <h4>Que veut dire démocratie ?</h4>
       <p>Le mot vient du grec : <em>dêmos</em> veut dire « peuple » et <em>kratos</em> veut dire « pouvoir ».</p>
       <div class="regle">La <strong>démocratie</strong> est un régime où le pouvoir appartient au <strong>peuple</strong>. Les citoyens participent aux décisions, surtout en votant.</div>
+      <p>Un <strong>citoyen</strong> ou une <strong>citoyenne</strong> est membre d'un pays, avec des droits et des devoirs. À partir de 18 ans, il ou elle peut voter et être candidat. La <strong>citoyenneté</strong> est cette qualité de citoyen.</p>
       <p>Dans une <strong>dictature</strong>, au contraire, une personne ou un petit groupe garde tout le pouvoir. Les opposants peuvent être punis.</p>
       <h4>Ce qu'il faut pour une vraie démocratie</h4>
       <ul>
@@ -258,7 +300,7 @@ COURS["emc-cm1"] = {
       <h4>Lire un résultat</h4>
       <div class="exemple">Une classe de 25 élèves élit son délégué ou sa déléguée. Candidat A : 13 voix. Candidate B : 9 voix. Bulletins blancs : 3. Vérification : 13 + 9 + 3 = 25. Il y a 13 + 9 = 22 voix pour les candidats. A est élu, car il a plus de la moitié de ces voix : c'est la <strong>majorité absolue</strong>.</div>
       <h4>La démocratie à l'école</h4>
-      <p>Tu peux élire des délégués et participer à un <strong>conseil d'élèves</strong>. On y propose des idées, on discute, puis on vote. Les délégués parlent au nom de la classe, et pas seulement pour leurs amis. Tout ne se vote pas : on ne peut pas voter une décision contraire à la loi ou qui exclut un élève.</p>
+      <p>Tu peux élire des délégués et participer à un <strong>conseil d'élèves</strong>. On y propose des idées, on discute, puis on vote. Les délégués parlent au nom de la classe, et pas seulement pour leurs amis. Au collège, ils participent au <strong>conseil de classe</strong>. Tout ne se vote pas : on ne peut pas voter une décision contraire à la loi ou qui exclut un élève.</p>
       <h4>Pièges fréquents</h4>
       <ul>
         <li>La majorité décide, mais elle doit respecter les droits de la minorité.</li>
@@ -357,7 +399,7 @@ COURS["emc-cm1"] = {
       <ul>
         <li>On ne traite jamais une personne comme un <strong>objet</strong>. C'est pourquoi l'<strong>esclavage</strong> est un crime.</li>
         <li>On n'humilie pas, on ne frappe pas, on n'insulte pas.</li>
-        <li>On respecte le <strong>corps</strong> et l'<strong>intimité</strong> de chacun.</li>
+        <li>On respecte l'<strong>intégrité</strong> de chacun, la sienne comme celle des autres : personne n'a le droit d'abîmer le corps ou l'esprit d'une personne, ni de toucher son corps ou son <strong>intimité</strong> sans son accord.</li>
         <li>Chacun doit pouvoir se nourrir, se loger, se soigner et s'instruire.</li>
       </ul>
       <h4>Des textes importants</h4>
@@ -375,6 +417,9 @@ COURS["emc-cm1"] = {
       <div class="regle">La <strong>tolérance</strong>, c'est accepter que les autres pensent, croient ou vivent autrement que soi, tant qu'ils respectent la loi et les autres.</div>
       <p>En France, chacun est libre de croire en une religion, de ne croire en aucune ou de changer d'avis. Chacun peut avoir ses <strong>convictions</strong>, c'est-à-dire des idées auxquelles il tient. On peut être en désaccord avec une idée, mais on respecte toujours la personne.</p>
       <div class="exemple">Un élève ne mange pas de viande. Un autre pratique une religion. Une autre n'en a pas. Je peux poser des questions avec gentillesse : « Peux-tu m'expliquer ? » Je ne me moque pas et je n'oblige personne à faire comme moi.</div>
+      <h4>Assumer ses choix, respecter ceux des autres</h4>
+      <p><strong>Assumer</strong> un choix, c'est dire « c'est mon choix » et en accepter les conséquences, sans se cacher et sans suivre le groupe.</p>
+      <div class="exemple">« J'aime la danse, même si mes amis préfèrent le judo. Toi, tu fais du judo, et c'est très bien. »</div>
       <h4>Les limites de la tolérance</h4>
       <p>Tolérer ne veut pas dire tout accepter. On ne tolère pas le racisme, la violence ou l'humiliation, car ils détruisent la dignité des autres.</p>
       <div class="exemple"><strong>Trois situations.</strong><br>« Je n'aime pas ta musique. » C'est un goût : on l'accepte.<br>« Je ne suis pas d'accord avec toi, et voici pourquoi. » C'est un débat : c'est permis.<br>« Les gens comme toi ne devraient pas être ici. » C'est une atteinte à la dignité : ce n'est pas acceptable.</div>
@@ -569,9 +614,9 @@ COURS["emc-cm1"] = {
   periods: [
     {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["civisme","civilite-incivilites","democratie-vote"]},
     {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["harcelement-cyberviolences","egalite-droits","dignite-tolerance"]},
-    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["civisme-numerique","empathie","debat-regle"]},
+    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["civisme-numerique","empathie","debat-regle","publier-information"]},
     {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["fraternite","civisme-ecologique"]},
     {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["ddhc-articles","danger-alerter"]},
-    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["civisme","civilite-incivilites","danger-alerter","civisme-numerique","civisme-ecologique","democratie-vote","ddhc-articles","egalite-droits","dignite-tolerance","harcelement-cyberviolences","fraternite","empathie","debat-regle"]}
+    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["civisme","civilite-incivilites","danger-alerter","civisme-numerique","publier-information","civisme-ecologique","democratie-vote","ddhc-articles","egalite-droits","dignite-tolerance","harcelement-cyberviolences","fraternite","empathie","debat-regle"]}
   ]
 };

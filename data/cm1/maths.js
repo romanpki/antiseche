@@ -10,8 +10,51 @@ COURS["maths-cm1"] = {
   badgeClass: "badge-cm1",
   desc: "Nombres et calculs · Problèmes · Mesures · Géométrie · Données",
   themes: [
+    {id: "numeration-cm1", title: "Compter et comparer jusqu'à 9 999", content: `
+      <p>En début d'année, tu consolides les nombres de 4 chiffres au plus. Les nombres de 5 et 6 chiffres arrivent au milieu de l'année.</p>
+      <h4>Compter une grande collection</h4>
+      <p>Compter un par un est long et on se trompe. Je m'organise : 1) je fais des paquets de 10 ; 2) avec 10 paquets de 10, je fais une centaine ; 3) avec 10 centaines, je fais un millier ; 4) je compte ce qui reste seul.</p>
+      <div class="exemple">2 caisses de 1 000 bouchons, 13 sachets de 100, 4 tubes de 10 et 6 bouchons seuls.<br>13 centaines = 1 millier et 3 centaines.<br>2 000 + 1 300 + 40 + 6 = <strong>3 346 bouchons</strong>.</div>
+      <p>Pour comparer deux collections, je les organise de la même façon : d'abord les milliers, puis les centaines, les dizaines et les unités.</p>
+      <p>Dans l'autre sens, pour préparer 1 250 jetons, je peux prendre 1 millier, 2 centaines et 5 dizaines, ou bien 12 centaines et 5 dizaines, ou encore 125 dizaines.</p>
+      <h4>Les échanges entre les unités</h4>
+      <ul>
+        <li>1 dizaine = 10 unités</li>
+        <li>1 centaine = 10 dizaines = 100 unités</li>
+        <li>1 millier = 10 centaines = 100 dizaines = 1 000 unités</li>
+      </ul>
+      <p>Avec le matériel : un petit cube vaut 1, une barre vaut 10, une plaque vaut 100, un gros cube vaut 1 000.</p>
+      <h4>Plusieurs écritures pour un même nombre</h4>
+      <div class="exemple">5 083 = 5 000 + 80 + 3<br>5 083 = (5 × 1 000) + (8 × 10) + (3 × 1)<br>5 083 = 50 centaines + 83 unités = 508 dizaines + 3 unités<br>En lettres : cinq-mille-quatre-vingt-trois.</div>
+      <p>La place du chiffre compte : dans 5 083, le 8 vaut 80 ; dans 5 803, le 8 vaut 800.</p>
+      <h4>Les mots pour comparer</h4>
+      <table><tr><th>Je dis</th><th>J'écris</th></tr>
+        <tr><td>2 400 est <strong>égal à</strong> 24 centaines</td><td>2 400 = 24 × 100</td></tr>
+        <tr><td>3 120 est <strong>supérieur à</strong> 3 102</td><td>3 120 &gt; 3 102</td></tr>
+        <tr><td>987 est <strong>inférieur à</strong> 1 003</td><td>987 &lt; 1 003</td></tr>
+        <tr><td>4 560 est <strong>compris entre</strong> 4 500 et 4 600</td><td>4 500 &lt; 4 560 &lt; 4 600</td></tr>
+      </table>
+      <p>Pour comparer 3 120 et 3 102 : mêmes milliers, mêmes centaines, mais 2 dizaines sont plus que 0 dizaine. Donc 3 120 &gt; 3 102.</p>
+      <h4>Ranger</h4>
+      <p>Dans l'ordre <strong>croissant</strong>, du plus petit au plus grand : 989 &lt; 1 089 &lt; 1 098 &lt; 1 908. Dans l'ordre <strong>décroissant</strong>, du plus grand au plus petit : 1 908 &gt; 1 098 &gt; 1 089 &gt; 989.</p>
+      <h4>Se repérer sur une demi-droite graduée</h4>
+      <div class="exemple">Entre 3 000 et 4 000, il y a 10 intervalles : chacun vaut 100. La sixième graduation après 3 000 est <strong>3 600</strong>.<br>Le nombre 3 650 se place au milieu entre 3 600 et 3 700.</div>
+      <h4>Pièges fréquents</h4>
+      <ul>
+        <li>Oublier le zéro : quatre-mille-vingt-cinq s'écrit 4 025, et non 425.</li>
+        <li>Après 2 999 vient 3 000, et non 2 1000.</li>
+        <li>Écrire 13 au rang des centaines : 13 centaines, c'est 1 millier et 3 centaines.</li>
+      </ul>
+      <div class="regle">🔑 Avec 10 éléments d'un rang, je fabrique 1 élément du rang juste à gauche.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul>
+        <li>Compter une collection en faisant des groupements, et préparer une collection demandée.</li>
+        <li>Passer d'une écriture d'un nombre à une autre.</li>
+        <li>Utiliser « égal à », « supérieur à », « inférieur à », « compris entre … et … ».</li>
+        <li>Ranger des nombres et les placer sur une demi-droite graduée.</li>
+      </ul>`},
     {id: "nombres-cm1", title: "Les nombres entiers jusqu'à 999 999", content: `
-      <p>En début d'année, tu travailles avec des nombres de 4 chiffres. Au milieu de l'année, tu passes aux nombres de 5 et 6 chiffres.</p>
+      <p>Tu connais déjà les nombres de 4 chiffres. Voici deux nouveaux rangs : les dizaines de mille et les centaines de mille. Les nombres ont maintenant jusqu'à 6 chiffres.</p>
       <h4>Chiffre ou nombre ?</h4>
       <p>Il y a dix <strong>chiffres</strong>, de 0 à 9. Ils servent à écrire tous les <strong>nombres</strong>, comme les lettres servent à écrire les mots.</p>
       <h4>Classes et rangs</h4>
@@ -38,9 +81,9 @@ COURS["maths-cm1"] = {
         <li>Le nombre qui a le plus de chiffres est le plus grand : 12 004 &gt; 9 998.</li>
         <li>S'ils ont autant de chiffres, je compare chiffre par chiffre à partir de la gauche : 83 420 &lt; 83 502, car 4 centaines &lt; 5 centaines.</li>
       </ul>
-      <p>Le signe &lt; veut dire « plus petit que », le signe &gt; veut dire « plus grand que ». L'ordre <strong>croissant</strong> va du plus petit au plus grand, l'ordre <strong>décroissant</strong> du plus grand au plus petit.</p>
+      <p>Le signe &lt; veut dire « est inférieur à » (plus petit), le signe &gt; veut dire « est supérieur à » (plus grand), le signe = veut dire « est égal à ». L'ordre <strong>croissant</strong> va du plus petit au plus grand, l'ordre <strong>décroissant</strong> du plus grand au plus petit.</p>
       <h4>Encadrer, intercaler</h4>
-      <p><strong>Encadrer</strong>, c'est placer un nombre entre deux autres. <strong>Intercaler</strong>, c'est trouver un nombre entre deux autres.</p>
+      <p><strong>Encadrer</strong>, c'est placer un nombre entre deux autres : 27 384 est <strong>compris entre</strong> 27 000 et 28 000. <strong>Intercaler</strong>, c'est trouver un nombre entre deux autres.</p>
       <div class="exemple">Au millier : 27 000 &lt; 27 384 &lt; 28 000. À la centaine : 27 300 &lt; 27 384 &lt; 27 400.<br>Entre 5 998 et 6 002, je peux intercaler 6 000.</div>
       <h4>Placer sur une demi-droite graduée</h4>
       <p>1) Je lis deux nombres repères. 2) Je calcule l'écart. 3) Je compte les intervalles entre eux. 4) Je divise pour trouver la valeur d'une graduation.</p>
@@ -85,7 +128,7 @@ COURS["maths-cm1"] = {
         <li><strong>Ajouter 8, 18, 28, 38</strong> : j'ajoute la dizaine suivante, puis j'enlève 2. 57 + 38 = 57 + 40 − 2 = 95.</li>
         <li><strong>Soustraire 9, 19, 29, 39</strong> : j'enlève la dizaine suivante, puis je rajoute 1. 83 − 19 = 83 − 20 + 1 = 64.</li>
         <li><strong>Soustraire 8, 18, 28, 38</strong> : j'enlève la dizaine suivante, puis je rajoute 2. 91 − 28 = 91 − 30 + 2 = 63.</li>
-        <li><strong>Ajouter au bon rang</strong> : 1 462 + 300 = 1 762 ; 4,45 + 0,3 = 4,75 ; 6,2 + 3 = 9,2.</li>
+        <li><strong>Ajouter ou soustraire au bon rang</strong>, quand il n'y a pas de retenue : un seul chiffre change. 1 462 + 300 = 1 762 ; 6,2 + 3 = 9,2 ; 4,45 + 0,3 (3 dixièmes) = 4,75 ; 4,45 + 0,03 (3 centièmes) = 4,48 ; 52,7 − 20 = 32,7 ; 8,69 − 0,5 = 8,19 ; 8,69 − 0,05 = 8,64.</li>
       </ul>
       <h4>Multiplier astucieusement</h4>
       <ul>
@@ -246,7 +289,9 @@ COURS["maths-cm1"] = {
         <li>Le nombre du bas est le <strong>dénominateur</strong> : en combien de parts égales on partage l'unité.</li>
         <li>Le nombre du haut est le <strong>numérateur</strong> : combien de parts on prend.</li>
       </ul>
-      <p>Une fraction est un <strong>nombre</strong> : on peut la placer sur une droite, la comparer, l'additionner.</p>
+      <p>Une fraction est un <strong>nombre</strong> : on peut la placer sur une droite, la comparer, l'additionner. Elle se glisse entre les nombres entiers.</p>
+      <p>Elle sert aussi à <strong>mesurer</strong> quand les entiers ne suffisent pas.</p>
+      <div class="exemple">Je mesure un ruban avec une bande unité pliée en 4. Le ruban a la longueur d'une bande entière et de 3 quarts de bande. Il mesure 1 + 3/4, c'est-à-dire <strong>7/4</strong> de la bande unité.</div>
       <h4>Lire une fraction</h4>
       <p>1/2 : un demi ; 1/3 : un tiers ; 1/4 : un quart. Ensuite, on ajoute « ième » : 1/5, un cinquième ; 3/8, trois huitièmes ; 7/10, sept dixièmes ; 5/12, cinq douzièmes ; 9/100, neuf centièmes.</p>
       <h4>Une fraction et la fraction unité</h4>
@@ -307,8 +352,8 @@ COURS["maths-cm1"] = {
       <h4>Prendre une fraction d'une quantité</h4>
       <p>Prendre <strong>un tiers</strong>, c'est partager en 3 parts égales et prendre une part. Pour 1/3, je divise par 3 ; pour 1/4, je divise par 4.</p>
       <div class="exemple">1/3 de 12 œufs : 12 ÷ 3 = <strong>4 œufs</strong>.<br>1/10 de 500 g : 500 ÷ 10 = <strong>50 g</strong>.<br>1/5 de 60 kg : 60 ÷ 5 = <strong>12 kg</strong>.</div>
-      <p>Pour plusieurs parts, je cherche d'abord une part, puis je multiplie.</p>
-      <div class="exemple">3/4 de 20 € : un quart de 20 € = 5 €, donc trois quarts = 3 × 5 = <strong>15 €</strong>.</div>
+      <div class="exemple">1/4 de 100 m : 100 ÷ 4 = <strong>25 m</strong>.<br>1/2 de 30 élèves : 30 ÷ 2 = <strong>15 élèves</strong>.</div>
+      <p>En CM1, on prend une seule part : 1/2, 1/3, 1/4, 1/5, 1/10… En CM2, tu apprendras à en prendre plusieurs, comme 2/3 ou 3/4 d'une quantité.</p>
       <h4>Un problème résolu</h4>
       <div class="exemple">Une bouteille contient 1 litre de jus. On verse 1/4 de litre, puis 3/8 de litre. Quelle fraction reste-t-il ?<br>Versé : 1/4 + 3/8 = 2/8 + 3/8 = 5/8.<br>Reste : 8/8 − 5/8 = 3/8. Il reste <strong>3/8 de litre</strong>.</div>
       <h4>Pièges fréquents</h4>
@@ -322,7 +367,7 @@ COURS["maths-cm1"] = {
       <ul>
         <li>Comparer deux fractions et expliquer ta méthode.</li>
         <li>Additionner et soustraire des fractions.</li>
-        <li>Calculer une fraction d'une quantité ou d'une mesure.</li>
+        <li>Calculer un demi, un tiers, un quart, un dixième… d'une quantité ou d'une mesure.</li>
       </ul>`},
     {id: "decimaux-cm1", title: "Fractions décimales et nombres décimaux", content: `
       <h4>Les fractions décimales</h4>
@@ -339,7 +384,7 @@ COURS["maths-cm1"] = {
       </table>
       <div class="exemple">17,48 = 10 + 7 + 4/10 + 8/100 = 17 + 48/100 = 1748/100<br>On lit « dix-sept virgule quarante-huit » ou « dix-sept unités et quarante-huit centièmes ».</div>
       <h4>Passer d'une écriture à l'autre</h4>
-      <div class="exemple">417/100 : 400/100 font 4 unités, il reste 17/100. Donc 417/100 = 4 + 17/100 = <strong>4,17</strong>.<br>26/10 = 2 + 6/10 = <strong>2,6</strong>.<br>5/100 = <strong>0,05</strong> : zéro dixième et cinq centièmes.</div>
+      <div class="exemple">417/100 : 400/100 font 4 unités, il reste 17/100. Donc 417/100 = 4 + 17/100 = <strong>4,17</strong>.<br>Je peux décomposer encore : 17/100 = 1/10 + 7/100. Donc 417/100 = 4 + 1/10 + 7/100.<br>26/10 = 2 + 6/10 = <strong>2,6</strong>.<br>5/100 = <strong>0,05</strong> : zéro dixième et cinq centièmes.</div>
       <h4>Les zéros utiles et inutiles</h4>
       <p>2,6 = 2,60, car 6 dixièmes = 60 centièmes. Un zéro tout à droite après la virgule ne change rien. Mais 2,06 est différent de 2,6.</p>
       <h4>Partie entière et arrondi à l'unité</h4>
@@ -349,10 +394,13 @@ COURS["maths-cm1"] = {
       <h4>Comparer</h4>
       <p>1) Je compare les parties entières. 2) Si elles sont égales, je compare les dixièmes. 3) S'ils sont égaux, je compare les centièmes.</p>
       <div class="exemple">4,52 et 4,7 : même partie entière ; 5 dixièmes &lt; 7 dixièmes. Donc 4,52 &lt; 4,7.<br>On peut aussi écrire 4,7 = 4,70 et voir que 52 centièmes &lt; 70 centièmes.</div>
+      <h4>Comparer et ranger des fractions décimales</h4>
+      <p>J'écris tout en centièmes, car 1/10 = 10/100.</p>
+      <div class="exemple">3/10 et 27/100 : 3/10 = 30/100, et 30/100 &gt; 27/100. Donc 3/10 &gt; 27/100.<br>Ordre croissant : 27/100 &lt; 3/10 &lt; 105/100 &lt; 12/10 (soit 27, 30, 105 et 120 centièmes).<br>Encadrer entre deux entiers : 417/100 = 4 + 17/100, donc 4 &lt; 417/100 &lt; 5.<br>Intercaler entre 3/10 et 4/10 : 35/100 convient, car 30/100 &lt; 35/100 &lt; 40/100.</div>
       <h4>Encadrer et intercaler</h4>
       <p>Entre deux entiers : 17 &lt; 17,48 &lt; 18. Entre deux nombres décimaux, on peut toujours en trouver un autre : entre 2,9 et 3, il y a 2,95 ; entre 1,9 et 2, il y a 1,91.</p>
       <h4>Placer sur une demi-droite graduée</h4>
-      <p>Entre 2 et 3, je partage en 10 : chaque graduation vaut 0,1. Le nombre 2,8 est à la 8e graduation après 2. Pour placer 2,83, je partage encore l'espace entre 2,8 et 2,9 en 10 centièmes.</p>
+      <p>Entre 2 et 3, je partage en 10 : chaque graduation vaut 0,1. Le nombre 2,8 est à la 8e graduation après 2. La fraction décimale 28/10 se place au même endroit, car 28/10 = 2 + 8/10 = 2,8. Pour placer 2,83, je partage encore l'espace entre 2,8 et 2,9 en 10 centièmes.</p>
       <h4>Dans la vie</h4>
       <p>1 € = 100 centimes, donc 7,05 € = 7 € et 5 centimes. 1 m = 100 cm, donc 1,61 m = 1 m et 61 cm.</p>
       <h4>Pièges fréquents</h4>
@@ -371,11 +419,12 @@ COURS["maths-cm1"] = {
     {id: "problemes-cm1", title: "Résoudre des problèmes", content: `
       <h4>La méthode en quatre étapes</h4>
       <ul>
-        <li><strong>1. Comprendre</strong> : je lis deux fois. Qu'est-ce que je sais ? Qu'est-ce que je cherche ?</li>
+        <li><strong>1. Comprendre</strong> : je lis deux fois et je raconte l'histoire avec mes mots. Qu'est-ce que je sais ? Qu'est-ce que je cherche ?</li>
         <li><strong>2. Modéliser</strong> : je fais un schéma en barres et je choisis l'opération.</li>
         <li><strong>3. Calculer</strong> : de tête, en ligne ou en posant.</li>
         <li><strong>4. Répondre</strong> : j'écris une phrase avec l'unité et je me demande si c'est possible.</li>
       </ul>
+      <p>Questions à se poser à la fin : « J'ai trouvé plus de jetons rouges que de jetons en tout, est-ce possible ? » Non ! « Une voiture de 4,5 m de long, est-ce possible ? » Oui. « 800 km entre Paris et New York ? » Non, c'est presque 6 000 km.</p>
       <h4>Problèmes d'addition et de soustraction</h4>
       <p><strong>Parties et tout.</strong> Tout = partie 1 + partie 2. Si je cherche une partie, je soustrais.</p>
       <div class="exemple">Un panier de fruits pèse 6 kg. Il contient 3,4 kg de pommes et des poires. Masse des poires : 6 − 3,4 = <strong>2,6 kg</strong>.</div>
@@ -430,6 +479,7 @@ COURS["maths-cm1"] = {
       <h4>Un symbole pour un nombre inconnu</h4>
       <p>On peut remplacer un nombre qu'on ne connaît pas par une lettre ou un dessin. Le même symbole cache toujours le même nombre.</p>
       <div class="exemple">3 × (2 + N) = 27. Combien vaut N ?<br>3 × 9 = 27, donc 2 + N = 9. Alors <strong>N = 7</strong>.</div>
+      <div class="exemple">2 paires de ciseaux et 3 stylos coûtent 20 €. Avec C pour une paire de ciseaux et S pour un stylo, j'écris : C + C + S + S + S = 20.<br>Si un stylo coûte 2 €, les 3 stylos coûtent 6 €. Il reste 14 € pour 2 paires : <strong>C = 7</strong>.</div>
       <div class="exemple">Un tee-shirt coûte 12 €, la livraison coûte 5 €. Pour N tee-shirts, le prix est (N × 12) + 5. Pour 4 tee-shirts : (4 × 12) + 5 = <strong>53 €</strong>.</div>
       <h4>Avec un schéma en barres</h4>
       <div class="exemple">Je pense à un nombre. Son triple plus 7 donne 100. Quel est ce nombre ?<br>Je dessine 3 barres égales et un morceau de 7. Le tout mesure 100.<br>Les 3 barres : 100 − 7 = 93. Une barre : 93 ÷ 3 = <strong>31</strong>.</div>
@@ -438,7 +488,8 @@ COURS["maths-cm1"] = {
       <h4>Exécuter un programme de calcul</h4>
       <p>Un <strong>programme de calcul</strong> est une liste d'instructions à suivre dans l'ordre.</p>
       <div class="exemple">Choisis un nombre. Ajoute 2. Multiplie le résultat par 4.<br>Avec 5 : 5 + 2 = 7, puis 7 × 4 = <strong>28</strong>.</div>
-      <p>L'ordre compte : si je multiplie avant d'ajouter, j'obtiens 5 × 4 + 2 = 22.</p>
+      <p>L'ordre compte : si je multiplie avant d'ajouter, j'obtiens (5 × 4) + 2 = 22.</p>
+      <p>On peut aussi confier le programme à une machine, avec des blocs (comme dans Scratch) ou avec un <strong>tableur</strong>. C'est pratique pour vérifier, ou pour trouver un nombre très loin dans une suite.</p>
       <h4>Continuer une suite de nombres</h4>
       <p>Je regarde comment passer d'un nombre au suivant, j'écris la <strong>règle</strong>, puis je vérifie sur toute la suite.</p>
       <table><tr><th>Suite</th><th>Règle</th><th>Nombre suivant</th></tr>
@@ -504,7 +555,7 @@ COURS["maths-cm1"] = {
       <p>J'utilise une règle graduée ou un mètre pour les longueurs, une balance pour les masses, un verre gradué pour les contenances. Sur une règle, je place le <strong>0</strong> au début de l'objet, pas le bord de la règle.</p>
       <h4>Comparer et calculer</h4>
       <p>Avant de comparer ou de calculer, je mets tout dans la <strong>même unité</strong>.</p>
-      <div class="exemple">Qui est le plus long : 2,15 m ou 208 cm ? 2,15 m = 215 cm. Donc 2,15 m &gt; 208 cm.<br>Un sac pèse 1,2 kg. J'ajoute 350 g. 1 200 + 350 = <strong>1 550 g</strong>, soit 1,55 kg.</div>
+      <div class="exemple">Qui est le plus long : 2,15 m ou 208 cm ? 2,15 m = 215 cm. Donc 2,15 m &gt; 208 cm.<br>Le plus lourd : 0,8 kg ou 750 g ? 0,8 kg = 800 g. Donc 0,8 kg &gt; 750 g.<br>Qui contient le plus : 3 dL ou 33 cL ? 3 dL = 30 cL. Donc 3 dL &lt; 33 cL.<br>Un sac pèse 1,2 kg. J'ajoute 350 g. 1 200 + 350 = <strong>1 550 g</strong>, soit 1,55 kg.</div>
       <h4>Pièges fréquents</h4>
       <ul>
         <li>Le plus grand nombre n'est pas toujours la plus grande mesure : 80 cm &lt; 2 m.</li>
@@ -629,6 +680,7 @@ COURS["maths-cm1"] = {
         <tr><td><strong>Droite</strong></td><td>un trait droit qui ne s'arrête jamais</td><td>(AB) ou (d)</td></tr>
         <tr><td><strong>Demi-droite</strong></td><td>elle part d'un point et continue sans fin d'un seul côté</td><td>[AB)</td></tr>
       </table>
+      <p>Tu n'as pas à retenir les parenthèses et les crochets par cœur : l'énoncé dira toujours « le segment [AB] » ou « la droite (AB) ».</p>
       <ul>
         <li>Des points <strong>alignés</strong> sont sur une même droite.</li>
         <li>Le <strong>milieu</strong> d'un segment est le point du segment situé à égale distance des deux extrémités.</li>
@@ -664,7 +716,7 @@ COURS["maths-cm1"] = {
       <div class="regle">🔑 Perpendiculaires : un angle droit. Parallèles : toujours le même écart.</div>
       <h4>Ce que tu dois savoir faire</h4>
       <ul>
-        <li>Utiliser les mots et les notations de la géométrie.</li>
+        <li>Utiliser les mots et les codes de la géométrie (angle droit, longueurs égales).</li>
         <li>Reconnaître et tracer des droites perpendiculaires et parallèles.</li>
         <li>Nommer un angle, le classer (aigu, droit, obtus) et comparer deux angles.</li>
       </ul>`},
@@ -696,7 +748,9 @@ COURS["maths-cm1"] = {
       <p>1) Je fais un dessin à main levée avec les mesures. 2) Je choisis mes instruments : règle graduée pour les longueurs, équerre pour les angles droits, compas pour les cercles et pour reporter une longueur. 3) Je trace finement. 4) Je vérifie.</p>
       <div class="exemple">Rectangle ABCD, AB = 6 cm et BC = 4 cm : je trace [AB] de 6 cm. Avec l'équerre, je trace un angle droit en A et un autre en B. Je mesure 4 cm sur chaque côté, du même côté de [AB]. Je relie C et D.</div>
       <div class="exemple">Triangle de côtés 6 cm, 5 cm et 4 cm : je trace [AB] de 6 cm. Je trace un arc de cercle de centre A et de rayon 5 cm, puis un arc de centre B et de rayon 4 cm. Ils se coupent en C.</div>
-      <p>Un <strong>programme de construction</strong> donne les étapes dans l'ordre, avec les mots exacts. On doit pouvoir refaire la figure sans la voir.</p>
+      <p>Triangle rectangle : je commence par l'angle droit avec l'équerre, puis je mesure les deux côtés de cet angle et je relie.</p>
+      <p>Un <strong>programme de construction</strong> donne les étapes dans l'ordre, avec les mots exacts. On doit pouvoir faire la figure sans la voir.</p>
+      <div class="exemple">« Trace un rectangle ABCD tel que AB = 6 cm et BC = 4 cm. Marque le milieu I du côté [AB]. Trace le cercle de centre A qui passe par I. »<br>I est à 3 cm de A, donc le rayon du cercle est <strong>3 cm</strong>.</div>
       <h4>Axe de symétrie</h4>
       <p>Une droite est un <strong>axe de symétrie</strong> si, en pliant la figure le long de cette droite, les deux parties se superposent exactement.</p>
       <ul>
@@ -717,7 +771,7 @@ COURS["maths-cm1"] = {
       <div class="regle">🔑 On ne reconnaît pas une figure à l'œil : on vérifie ses propriétés avec les instruments.</div>
       <h4>Ce que tu dois savoir faire</h4>
       <ul>
-        <li>Nommer, décrire et construire les figures de la leçon.</li>
+        <li>Nommer et décrire les figures de la leçon ; construire un carré, un rectangle, un triangle, un cercle et des figures composées.</li>
         <li>Suivre un programme de construction.</li>
         <li>Trouver un axe de symétrie et compléter une figure.</li>
       </ul>`},
@@ -728,10 +782,11 @@ COURS["maths-cm1"] = {
         <li>Une <strong>arête</strong> est le segment où deux faces se touchent.</li>
         <li>Un <strong>sommet</strong> est un coin, où les arêtes se rejoignent.</li>
       </ul>
+      <p>Un solide dont toutes les faces sont des polygones est un <strong>polyèdre</strong> : cube, pavé, prisme, pyramide. Le cylindre, le cône et la boule n'en sont pas.</p>
       <h4>Les solides à connaître</h4>
       <table><tr><th>Solide</th><th>Faces</th><th>Objet</th></tr>
         <tr><td><strong>Cube</strong></td><td>6 carrés identiques ; 12 arêtes ; 8 sommets</td><td>dé</td></tr>
-        <tr><td><strong>Pavé droit</strong></td><td>6 rectangles (parfois deux sont des carrés) ; 12 arêtes ; 8 sommets</td><td>boîte à chaussures</td></tr>
+        <tr><td><strong>Pavé</strong> (ou pavé droit)</td><td>6 rectangles (parfois deux sont des carrés) ; 12 arêtes ; 8 sommets</td><td>boîte à chaussures</td></tr>
         <tr><td><strong>Prisme droit</strong></td><td>2 bases identiques et parallèles ; les autres faces sont des rectangles</td><td>tente à deux pans</td></tr>
         <tr><td><strong>Pyramide</strong></td><td>1 base (un polygone) ; les autres faces sont des triangles qui se rejoignent en un sommet</td><td>pyramide d'Égypte</td></tr>
         <tr><td><strong>Cylindre</strong></td><td>2 disques identiques et une surface courbe</td><td>boîte de conserve</td></tr>
@@ -739,13 +794,15 @@ COURS["maths-cm1"] = {
         <tr><td><strong>Boule</strong></td><td>aucune face plane</td><td>bille</td></tr>
       </table>
       <div class="exemple">Un prisme droit à base triangulaire a 2 triangles et 3 rectangles : 5 faces.<br>Une pyramide à base carrée a 1 carré et 4 triangles : 5 faces, 8 arêtes, 5 sommets.</div>
-      <p>Le cube est un pavé droit particulier : toutes ses faces sont carrées.</p>
+      <p>Le cube est un pavé particulier : toutes ses faces sont carrées.</p>
+      <p>Pour justifier, je parle des faces : « C'est une pyramide, car elle a une base et toutes ses autres faces sont des triangles qui ont un sommet commun. »</p>
       <h4>Voir un solide dessiné</h4>
       <p>Sur un dessin en perspective, les arêtes qu'on ne voit pas sont en <strong>pointillés</strong>. Certaines faces semblent penchées, mais ce sont de vrais carrés ou de vrais rectangles.</p>
       <h4>Le patron du cube</h4>
       <p>Un <strong>patron</strong> est une figure plane en un seul morceau. En la pliant, on obtient le solide, sans trou ni faces superposées.</p>
       <p>Pour vérifier un patron de cube : 1) je compte <strong>6 carrés</strong> égaux ; 2) je plie dans ma tête, ou pour de vrai, à partir d'un carré qui sert de fond ; 3) je vérifie que deux carrés ne tombent pas au même endroit.</p>
       <div class="exemple">Une ligne de 4 carrés avec un carré en haut et un carré en bas : c'est un patron du cube.<br>Une ligne de 6 carrés : ce n'est pas un patron. En pliant, des faces se superposent et il manque deux côtés.</div>
+      <p>Pour <strong>construire</strong> le patron d'un cube de 3 cm d'arête : 1) je trace un rectangle de 12 cm sur 3 cm et je le partage en 4 carrés de 3 cm de côté ; 2) je trace un carré de 3 cm au-dessus d'un des carrés, et un autre au-dessous ; 3) je découpe et je plie pour vérifier.</p>
       <p>Dans une ligne de 4 carrés, le 1er et le 3e sont des faces <strong>opposées</strong>, le 2e et le 4e aussi.</p>
       <h4>Compter des cubes empilés</h4>
       <p>Je compte étage par étage, sans oublier les cubes <strong>cachés</strong> qui soutiennent les autres.</p>
@@ -754,6 +811,7 @@ COURS["maths-cm1"] = {
       <p>Les instructions : avancer, reculer, tourner d'un <strong>quart de tour</strong> à gauche ou à droite, faire <strong>demi-tour</strong> (deux quarts de tour).</p>
       <p>On peut les remplacer par un code, à condition d'écrire une légende. Par exemple : A = avancer d'une case, D = tourner d'un quart de tour à droite, G = tourner d'un quart de tour à gauche.</p>
       <div class="exemple">Un robot regarde vers le haut de la feuille. Programme : A A D A.<br>Il monte de 2 cases, tourne vers la droite, puis avance d'une case à droite. Il arrive 2 cases plus haut et 1 case plus à droite.</div>
+      <p>Dans un quartier ou une ville, j'utilise des repères : « Sors de l'école, tourne à gauche, longe le parc, prends la deuxième rue à droite. »</p>
       <p>Pour suivre un plan, je me mets à la place de celui qui se déplace : sa droite et sa gauche changent quand il tourne.</p>
       <h4>Pièges fréquents</h4>
       <ul>
@@ -765,7 +823,7 @@ COURS["maths-cm1"] = {
       <h4>Ce que tu dois savoir faire</h4>
       <ul>
         <li>Reconnaître, nommer et décrire les solides.</li>
-        <li>Construire un solide ; reconnaître et compléter un patron de cube.</li>
+        <li>Construire un solide ; reconnaître et construire un patron de cube.</li>
         <li>Suivre et écrire une suite d'instructions de déplacement.</li>
         <li>Compter les cubes d'un assemblage.</li>
       </ul>`},
@@ -779,16 +837,17 @@ COURS["maths-cm1"] = {
         <li><strong>Non</strong> : un lot en promotion. 1 stylo à 2 €, mais 3 stylos à 5 €. Le prix n'est pas 3 fois plus grand.</li>
       </ul>
       <p>La question à se poser : « Si j'en prends deux fois plus, est-ce que l'autre nombre double forcément ? »</p>
-      <h4>Méthode 1 : multiplier ou diviser</h4>
+      <h4>La méthode : combien de fois plus, combien de fois moins ?</h4>
       <p>Je cherche combien de fois plus, ou combien de fois moins, et je fais pareil pour l'autre grandeur.</p>
       <div class="exemple">5 manuels identiques pèsent 2 kg. Combien pèsent 15 manuels ?<br>15, c'est 3 fois 5. Donc la masse est 3 fois plus grande : 3 × 2 = <strong>6 kg</strong>.</div>
       <div class="exemple">400 g de cerises coûtent 7 €. Combien coûtent 200 g ?<br>200 g, c'est la moitié de 400 g. Le prix est la moitié de 7 €, soit <strong>3,50 €</strong>.</div>
-      <h4>Méthode 2 : additionner</h4>
-      <p>Je combine deux quantités dont je connais déjà la valeur.</p>
-      <div class="exemple">10 allumettes mises bout à bout mesurent 50 cm. Combien mesurent 15 allumettes ?<br>5 allumettes, c'est la moitié de 10 : elles mesurent 25 cm.<br>15 = 10 + 5, donc 50 + 25 = <strong>75 cm</strong>.</div>
-      <p>Je peux aussi soustraire. Pour 9 allumettes, j'enlève une allumette à 10 : 50 − 5 = 45 cm.</p>
-      <h4>Mélanger les deux méthodes</h4>
-      <div class="exemple">400 g de cerises coûtent 7 €. Combien coûte 1 kg ?<br>1 kg = 1 000 g = 400 g + 400 g + 200 g.<br>7 € + 7 € + 3,50 € = <strong>17,50 €</strong>.</div>
+      <div class="exemple">Une pile de 400 feuilles a une épaisseur de 40 mm. Quelle est l'épaisseur de 100 feuilles ?<br>100 feuilles, c'est 4 fois moins. L'épaisseur est 4 fois plus petite : 40 ÷ 4 = <strong>10 mm</strong>.</div>
+      <h4>Pas besoin du prix d'un seul</h4>
+      <div class="exemple">4 petits pains coûtent 7 €. Combien coûtent 12 petits pains ?<br>12, c'est 3 fois 4. Je paie donc 3 fois plus : 3 × 7 = <strong>21 €</strong>.</div>
+      <p>Chercher le prix d'un seul pain serait plus long : 7 ÷ 4 ne tombe pas sur un nombre entier. Je regarde d'abord le lien entre les deux quantités.</p>
+      <h4>En deux étapes</h4>
+      <p>Parfois, le lien n'est pas direct. Je passe par une quantité facile.</p>
+      <div class="exemple">400 g de cerises coûtent 7 €. Combien coûte 1 kg ?<br>200 g, c'est 2 fois moins que 400 g : 7 ÷ 2 = 3,50 €.<br>1 kg = 1 000 g, c'est 5 fois plus que 200 g : 5 × 3,50 = <strong>17,50 €</strong>.</div>
       <h4>Comment rédiger</h4>
       <p>En CM1, j'explique avec des phrases, sans tableau :</p>
       <ul>
@@ -798,7 +857,7 @@ COURS["maths-cm1"] = {
         <li>4. Je vérifie : plus de manuels, plus lourd. C'est logique.</li>
       </ul>
       <h4>Un problème à ta portée</h4>
-      <div class="exemple">Une recette pour 4 personnes demande 6 œufs et 200 g de sucre. Que faut-il pour 12 personnes, et pour 6 personnes ?<br>12 personnes, c'est 3 fois plus : 3 × 6 = <strong>18 œufs</strong> et 3 × 200 = <strong>600 g</strong> de sucre.<br>6 personnes, c'est 4 + 2. Pour 2 personnes, la moitié : 3 œufs et 100 g. Donc 6 + 3 = <strong>9 œufs</strong> et 200 + 100 = <strong>300 g</strong>.</div>
+      <div class="exemple">Une recette pour 4 personnes demande 6 œufs et 200 g de sucre. Que faut-il pour 12 personnes, et pour 2 personnes ?<br>12 personnes, c'est 3 fois plus : 3 × 6 = <strong>18 œufs</strong> et 3 × 200 = <strong>600 g</strong> de sucre.<br>2 personnes, c'est 2 fois moins : 6 ÷ 2 = <strong>3 œufs</strong> et 200 ÷ 2 = <strong>100 g</strong> de sucre.</div>
       <h4>Pièges fréquents</h4>
       <ul>
         <li><strong>Ajouter au lieu de multiplier</strong>. 5 manuels pèsent 2 kg. Pour 10 manuels, on ne dit pas « 5 de plus, donc 2 + 5 = 7 kg ». On dit « 2 fois plus, donc 4 kg ».</li>
@@ -809,10 +868,10 @@ COURS["maths-cm1"] = {
       <h4>Ce que tu dois savoir faire</h4>
       <ul>
         <li>Dire si une situation est proportionnelle et expliquer pourquoi.</li>
-        <li>Résoudre un problème en multipliant, en divisant ou en additionnant.</li>
+        <li>Résoudre un problème en cherchant « combien de fois plus » ou « combien de fois moins ».</li>
         <li>Rédiger ton raisonnement avec des phrases.</li>
       </ul>`},
-    {id: "donnees-probabilites-cm1", title: "Tableaux, graphiques et probabilités", content: `
+    {id: "donnees-probabilites-cm1", title: "Tableaux et graphiques", content: `
       <h4>Recueillir des données</h4>
       <p>Une <strong>donnée</strong> est une information recueillie par une enquête, une mesure ou une observation. Elle peut être :</p>
       <ul>
@@ -836,44 +895,79 @@ COURS["maths-cm1"] = {
       <p>Une <strong>courbe</strong> montre comment une mesure change, souvent avec le temps. Pour placer un point, je pars de la valeur sur l'axe horizontal, je monte tout droit, et je m'arrête en face de la valeur sur l'axe vertical.</p>
       <div class="exemple">Hauteur d'une plante : jour 0, 2 cm ; jour 5, 4 cm ; jour 10, 9 cm.<br>La courbe monte : la plante grandit. Entre le jour 5 et le jour 10, elle a pris 9 − 4 = <strong>5 cm</strong>.</div>
       <p>Quand il y a deux courbes, la <strong>légende</strong> dit à quoi correspond chacune.</p>
-      <h4>Le hasard : issues possibles</h4>
-      <p>Dans une <strong>expérience aléatoire</strong>, on ne peut pas prévoir le résultat. Chaque résultat possible est une <strong>issue</strong>.</p>
-      <ul>
-        <li>Lancer une pièce : 2 issues, pile ou face.</li>
-        <li>Lancer un dé : 6 issues, 1, 2, 3, 4, 5, 6.</li>
-      </ul>
-      <h4>Les mots des probabilités</h4>
-      <table><tr><th>Mot</th><th>Exemple avec un dé à 6 faces</th></tr>
-        <tr><td><strong>Impossible</strong></td><td>obtenir 7</td></tr>
-        <tr><td><strong>Peu probable</strong> (moins d'une chance sur deux)</td><td>obtenir 2</td></tr>
-        <tr><td><strong>Une chance sur deux</strong></td><td>obtenir un nombre pair (2, 4, 6)</td></tr>
-        <tr><td><strong>Probable</strong> (plus d'une chance sur deux)</td><td>obtenir un nombre plus petit que 6</td></tr>
-        <tr><td><strong>Certain</strong></td><td>obtenir un nombre plus petit que 7</td></tr>
-      </table>
-      <p>Tout ce qui n'est pas impossible est <strong>possible</strong>.</p>
-      <h4>Les mêmes chances</h4>
-      <p>Avec un dé non truqué, chaque face a autant de chances de sortir : c'est l'<strong>équiprobabilité</strong>. Mais ce n'est pas toujours le cas.</p>
-      <div class="exemple">Un sac contient 5 billes noires et 1 bille blanche. Il y a 2 couleurs possibles, mais pas une chance sur deux pour chacune. Tirer une noire est <strong>plus probable</strong>, car il y a plus de billes noires.</div>
+      <h4>Résoudre un problème avec des données</h4>
+      <div class="exemple">Une association compte les nids d'hirondelles d'un village (nombres inventés) : 40 nids la première année, 36 la deuxième, 30 la troisième, 24 la quatrième.<br>Combien de nids ont disparu en tout ? 40 − 24 = <strong>16</strong>.<br>Entre quelles années la baisse est-elle la plus faible ? De 40 à 36 : 4. De 36 à 30 : 6. De 30 à 24 : 6. C'est entre la <strong>première et la deuxième</strong> année.</div>
+      <div class="exemple">Avec le tableau des transports : combien d'élèves de CM1 et de CM2 viennent à pied ou à vélo ?<br>Étape 1, à pied : 12 + 9 = 21. Étape 2, à vélo : 5 + 6 = 11. Étape 3 : 21 + 11 = <strong>32 élèves</strong>.</div>
+      <p>Je note toujours d'où viennent les nombres : quelle ligne, quelle barre, quel point.</p>
       <h4>Pièges fréquents</h4>
       <ul>
         <li>Lire la hauteur d'une barre sans regarder l'échelle.</li>
-        <li>Croire que « deux issues » veut toujours dire « une chance sur deux ».</li>
-        <li>Croire que le dé a une mémoire : après trois « 6 », un nouveau 6 a toujours les mêmes chances de sortir.</li>
+        <li>Confondre la ligne et la colonne dans un tableau à double entrée.</li>
+        <li>Choisir une échelle trop petite : si le plus grand nombre est 50, une graduation de 5 ou 10 est plus pratique que de 1.</li>
+        <li>Confondre « quelle est la valeur ? » et « de combien a-t-elle augmenté ? ». Pour une augmentation, je soustrais.</li>
       </ul>
-      <div class="regle">🔑 Devant un graphique : le titre, les axes, l'échelle, la légende, puis la question. Devant le hasard : je liste toutes les issues.</div>
+      <div class="regle">🔑 Devant un graphique : le titre, les axes, l'échelle, la légende, puis la question.</div>
       <h4>Ce que tu dois savoir faire</h4>
       <ul>
-        <li>Lire et construire un tableau, un diagramme en barres, des points sur un graphique.</li>
-        <li>Résoudre un problème à partir de données.</li>
-        <li>Trouver toutes les issues et comparer des probabilités avec les bons mots.</li>
+        <li>Recueillir des données et les présenter dans un tableau, un diagramme en barres ou avec des points dans un repère.</li>
+        <li>Lire un tableau simple ou à double entrée, un diagramme en barres, une courbe.</li>
+        <li>Résoudre un problème en une ou plusieurs étapes à partir de ces données.</li>
+      </ul>`},
+    {id: "probabilites-cm1", title: "Le hasard et les probabilités", content: `
+      <h4>Une expérience aléatoire</h4>
+      <p>Une <strong>expérience aléatoire</strong> dépend du hasard : on connaît les résultats possibles, mais on ne peut pas dire à l'avance lequel va arriver.</p>
+      <ul>
+        <li><strong>Oui</strong> : lancer un dé, lancer une pièce, tirer une bille dans un sac sans regarder, tirer une carte dans un jeu mélangé.</li>
+        <li><strong>Non</strong> : lâcher une pierre et regarder si elle tombe, calculer 3 × 4. Le résultat est connu d'avance.</li>
+      </ul>
+      <h4>Les issues</h4>
+      <p>Chaque résultat possible est une <strong>issue</strong>. Je fais la liste de toutes les issues, sans en oublier.</p>
+      <table><tr><th>Expérience</th><th>Issues possibles</th></tr>
+        <tr><td>Lancer une pièce</td><td>pile, face : 2 issues</td></tr>
+        <tr><td>Lancer un dé à 6 faces</td><td>1, 2, 3, 4, 5, 6 : 6 issues</td></tr>
+        <tr><td>Regarder la famille d'une carte tirée au hasard</td><td>cœur, carreau, trèfle, pique : 4 issues</td></tr>
+        <tr><td>Tirer une boule dans une urne qui contient des boules rouges, vertes et jaunes, et regarder sa couleur</td><td>rouge, vert, jaune : 3 issues</td></tr>
+      </table>
+      <p>Une <strong>urne</strong> est une boîte ou un sac opaque : on tire sans voir.</p>
+      <p>Un <strong>évènement</strong> est quelque chose qui peut arriver ou non. Il peut regrouper plusieurs issues : « obtenir un nombre pair » avec un dé, c'est obtenir 2, 4 ou 6.</p>
+      <h4>Les mots, de « impossible » à « certain »</h4>
+      <table><tr><th>Mot</th><th>Exemple avec un dé à 6 faces</th></tr>
+        <tr><td><strong>Impossible</strong> : cela n'arrivera pas</td><td>obtenir 7</td></tr>
+        <tr><td><strong>Peu probable</strong> : moins d'une chance sur deux</td><td>obtenir 2</td></tr>
+        <tr><td><strong>Une chance sur deux</strong></td><td>obtenir un nombre pair (2, 4, 6)</td></tr>
+        <tr><td><strong>Probable</strong> : plus d'une chance sur deux</td><td>obtenir un nombre plus petit que 6</td></tr>
+        <tr><td><strong>Certain</strong> : cela arrivera toujours</td><td>obtenir un nombre plus petit que 7</td></tr>
+      </table>
+      <p>Un évènement <strong>possible</strong> peut se réaliser. Tout ce qui n'est pas impossible est possible.</p>
+      <p><strong>Une chance sur deux</strong> veut dire : il y a autant de chances que cela arrive que de chances que cela n'arrive pas.</p>
+      <h4>Comparer des évènements</h4>
+      <p>Quand les issues ont toutes la même chance, je compte celles qui conviennent.</p>
+      <div class="exemple">Avec un dé, qu'est-ce qui est le plus probable : « obtenir 5 » ou « obtenir plus de 2 » ?<br>« Obtenir 5 » : 1 issue. « Obtenir plus de 2 » : 3, 4, 5, 6, soit 4 issues. Le second est <strong>plus probable</strong>.</div>
+      <div class="exemple">Un jeu de 32 cartes a 16 cartes rouges et 16 cartes noires. Tirer une rouge : <strong>une chance sur deux</strong>.<br>Un jeu de 52 cartes a 13 cœurs et 39 autres cartes. Tirer un cœur est <strong>peu probable</strong>.</div>
+      <h4>Les mêmes chances : l'équiprobabilité</h4>
+      <p>Avec un dé bien équilibré, chaque face a autant de chances de sortir : c'est une situation d'<strong>équiprobabilité</strong>. C'est vrai aussi pour pile et face. Mais ce n'est pas toujours le cas.</p>
+      <div class="exemple">Un sac contient 5 billes noires et 1 bille blanche. Il y a 2 couleurs possibles, mais pas une chance sur deux pour chacune. Tirer une noire est <strong>plus probable</strong>, car il y a plus de billes noires.<br>Pour avoir une chance sur deux, il faut autant de noires que de blanches, par exemple 3 et 3.</div>
+      <h4>Pièges fréquents</h4>
+      <ul>
+        <li>Croire que « deux issues » veut toujours dire « une chance sur deux ».</li>
+        <li>Croire que « peu probable » veut dire « impossible ». Gagner à une grande loterie est très peu probable, mais possible.</li>
+        <li>Croire que « probable » veut dire « certain » : l'évènement peut ne pas se réaliser.</li>
+      </ul>
+      <div class="regle">🔑 Devant le hasard : je liste toutes les issues, je regarde si elles ont les mêmes chances, puis je compare.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul>
+        <li>Reconnaître une expérience aléatoire et donner toutes ses issues.</li>
+        <li>Utiliser les mots impossible, possible, certain, probable, peu probable, une chance sur deux.</li>
+        <li>Comparer deux évènements.</li>
+        <li>Reconnaître une situation d'équiprobabilité.</li>
       </ul>`}
   ],
   periods: [
-    {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["nombres-cm1","calcul-mental-cm1","problemes-cm1","droites-angles-cm1"]},
-    {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["fractions-cm1","decimaux-cm1","addition-soustraction-cm1","figures-symetrie-cm1"]},
-    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["multiplication-cm1","fractions-calcul-cm1","mesures-cm1","durees-cm1"]},
-    {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["division-cm1","algebre-cm1","perimetre-aire-cm1"]},
-    {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["solides-espace-cm1","proportionnalite-cm1","donnees-probabilites-cm1"]},
-    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["nombres-cm1","calcul-mental-cm1","addition-soustraction-cm1","multiplication-cm1","division-cm1","fractions-cm1","fractions-calcul-cm1","decimaux-cm1","problemes-cm1","algebre-cm1","mesures-cm1","perimetre-aire-cm1","durees-cm1","droites-angles-cm1","figures-symetrie-cm1","solides-espace-cm1","proportionnalite-cm1","donnees-probabilites-cm1"]}
+    {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["numeration-cm1","calcul-mental-cm1","fractions-cm1","problemes-cm1"]},
+    {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["decimaux-cm1","addition-soustraction-cm1","droites-angles-cm1","figures-symetrie-cm1"]},
+    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["nombres-cm1","multiplication-cm1","fractions-calcul-cm1","mesures-cm1"]},
+    {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["division-cm1","algebre-cm1","perimetre-aire-cm1","durees-cm1"]},
+    {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["solides-espace-cm1","proportionnalite-cm1","donnees-probabilites-cm1","probabilites-cm1"]},
+    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["numeration-cm1","nombres-cm1","calcul-mental-cm1","addition-soustraction-cm1","multiplication-cm1","division-cm1","fractions-cm1","fractions-calcul-cm1","decimaux-cm1","problemes-cm1","algebre-cm1","mesures-cm1","perimetre-aire-cm1","durees-cm1","droites-angles-cm1","figures-symetrie-cm1","solides-espace-cm1","proportionnalite-cm1","donnees-probabilites-cm1","probabilites-cm1"]}
   ]
 };

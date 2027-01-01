@@ -8,7 +8,7 @@ COURS["histoire-ce2"] = {
   cardClass: "histoire-ce2",
   themeClass: "histoire-theme",
   badgeClass: "badge-ce2",
-  desc: "Calendrier et durées · Siècles · Frise · Grandes périodes · Modes de vie",
+  desc: "Calendrier et durées · Frise · Grandes périodes · Modes de vie · Images du monde",
   themes: [
     {id: "calendrier-ce2", title: "Les jours, les mois et les saisons", content: `
       <h4>Des rythmes qui recommencent</h4>
@@ -16,6 +16,9 @@ COURS["histoire-ce2"] = {
       <h4>La journée et la semaine</h4>
       <p>Un jour complet dure <strong>24 heures</strong>. Il commence à minuit. Il comprend la nuit, le matin, l'après-midi et la soirée. Midi, c'est 12 heures.</p>
       <p>Une semaine a <strong>7 jours</strong> : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.</p>
+      <p>Après dimanche, lundi revient. On peut dessiner les jours sur une roue : la <strong>roue des jours</strong>. Elle tourne sans fin.</p>
+      <p>L'<strong>emploi du temps</strong> montre l'ordre des moments d'une journée, avec leurs heures.</p>
+      <div class="exemple">8 h 30 : français. 10 h : récréation. 10 h 15 : maths. 11 h 30 : déjeuner. La récréation vient après le français et avant les maths.</div>
       <h4>Les 12 mois</h4>
       <table><tr><th>Durée</th><th>Mois</th></tr>
         <tr><td>31 jours</td><td>janvier, mars, mai, juillet, août, octobre, décembre</td></tr>
@@ -36,7 +39,7 @@ COURS["histoire-ce2"] = {
       <h4>Le piège</h4>
       <p>Les saisons ne commencent pas le 1<sup>er</sup> janvier. L'hiver commence en décembre et se termine en mars de l'année suivante.</p>
       <h4>Ce que tu dois savoir faire</h4>
-      <ul><li>Dire dans l'ordre les jours, les mois et les saisons.</li><li>Trouver une date sur un calendrier.</li><li>Écrire une date en chiffres.</li><li>Dire si un événement est quotidien, hebdomadaire, mensuel ou annuel.</li></ul>`},
+      <ul><li>Dire dans l'ordre les jours, les mois et les saisons.</li><li>Trouver une date sur un calendrier.</li><li>Écrire une date en chiffres.</li><li>Dire si un événement est quotidien, hebdomadaire, mensuel ou annuel.</li><li>Lire un emploi du temps.</li></ul>`},
     {id: "durees-ce2", title: "L'heure et les durées", content: `
       <h4>Mesurer le temps</h4>
       <p>Autrefois, on utilisait le <strong>cadran solaire</strong> (l'ombre tourne avec le Soleil) et le <strong>sablier</strong> (le sable coule). Aujourd'hui, on utilise l'horloge, la montre, le réveil et le <strong>chronomètre</strong>.</p>
@@ -44,13 +47,17 @@ COURS["histoire-ce2"] = {
       <ul><li>La <strong>petite aiguille</strong> montre les heures. Elle fait un tour en 12 heures.</li><li>La <strong>grande aiguille</strong> montre les minutes. Elle fait un tour en 60 minutes.</li><li>D'un nombre au suivant, la grande aiguille avance de 5 minutes.</li></ul>
       <div class="exemple">La petite aiguille est entre 3 et 4. La grande est sur le 6. Il est 3 h 30 le matin, ou 15 h 30 l'après-midi.</div>
       <p>À partir de 1 heure de l'après-midi, on ajoute 12 : 2 heures de l'après-midi, c'est 14 heures (2 + 12 = 14).</p>
+      <p>Sur une montre à <strong>affichage digital</strong>, on lit directement les nombres : 14:05 veut dire 14 heures et 5 minutes.</p>
       <h4>Les unités de durée</h4>
       <table><tr><th>Unité</th><th>Elle vaut</th></tr>
         <tr><td>1 minute</td><td>60 secondes</td></tr>
         <tr><td>1 heure</td><td>60 minutes</td></tr>
         <tr><td>1 jour</td><td>24 heures</td></tr>
         <tr><td>1 semaine</td><td>7 jours</td></tr>
-        <tr><td>1 année</td><td>12 mois</td></tr></table>
+        <tr><td>1 mois</td><td>28, 29, 30 ou 31 jours</td></tr>
+        <tr><td>1 année</td><td>12 mois, ou 365 jours (366 si elle est bissextile)</td></tr>
+        <tr><td>1 siècle</td><td>100 ans</td></tr>
+        <tr><td>1 millénaire</td><td>1 000 ans, ou 10 siècles</td></tr></table>
       <h4>Calculer une durée</h4>
       <p>Une heure dit <strong>quand</strong>. Une durée dit <strong>combien de temps</strong>. Pour la trouver, avance par petits bonds.</p>
       <div class="exemple">Un film commence à 14 h 40 et finit à 16 h 10.<br>De 14 h 40 à 15 h : 20 minutes.<br>De 15 h à 16 h : 1 heure.<br>De 16 h à 16 h 10 : 10 minutes.<br>Le film dure 1 h 30 min.</div>
@@ -86,6 +93,7 @@ COURS["histoire-ce2"] = {
     {id: "generations-ce2", title: "Les générations et la mémoire familiale", content: `
       <h4>Le temps ne revient pas en arrière</h4>
       <p>Les jours de la semaine recommencent. Mais un jour passé ne revient jamais. Tu ne seras plus jamais un bébé. On dit que le temps est <strong>irréversible</strong>.</p>
+      <p>L'<strong>éphéméride</strong> est un calendrier dont on arrache une feuille chaque jour. La feuille arrachée ne revient pas : le temps passé non plus.</p>
       <h4>Les générations</h4>
       <p>Une <strong>génération</strong> regroupe des personnes nées à peu près à la même époque. Entre deux générations d'une famille, il y a souvent <strong>25 à 30 ans</strong>.</p>
       <div class="exemple">Moi, puis mes parents, puis mes grands-parents, puis mes arrière-grands-parents : cela fait 4 générations.</div>
@@ -100,12 +108,19 @@ COURS["histoire-ce2"] = {
       <p>Attention : on peut oublier ou se tromper. On compare donc plusieurs témoignages et des documents.</p>
       <h4>La frise de ma vie</h4>
       <p>Trace une ligne. Place une marque par année, toujours à la même distance. Écris ensuite les événements : ma naissance, mes premiers pas, mon entrée à l'école, mon CP, mon CE2.</p>
+      <p>On peut agrandir la frise. Une marque peut valoir 10 ans. On y place alors la naissance des parents et des grands-parents. On ajoute aussi des événements de l'école, de la ville, du pays ou du monde.</p>
+      <div class="exemple">Frise d'une famille : 1955, naissance de la grand-mère ; 1969, des humains marchent sur la Lune ; 1985, naissance du père ; 2002, arrivée des pièces et des billets en euros ; 2018, naissance de l'enfant. En 1969, la grand-mère avait 14 ans : 1969 − 1955 = 14.</div>
       <h4>Ce que tu dois savoir faire</h4>
       <ul><li>Expliquer le mot génération.</li><li>Lire un arbre généalogique simple.</li><li>Poser des questions à un témoin.</li><li>Placer des événements de ta vie dans l'ordre.</li></ul>`},
     {id: "frise-ce2", title: "La frise et les traces du passé", content: `
       <h4>Situer des événements</h4>
-      <ul><li><strong>Avant</strong> : l'événement est plus ancien.</li><li><strong>Après</strong> : l'événement est plus récent.</li><li><strong>En même temps</strong> : les événements sont <strong>simultanés</strong>.</li></ul>
-      <p>Mots utiles : d'abord, ensuite, puis, enfin, autrefois, pendant, depuis, il y a longtemps.</p>
+      <ul><li><strong>Avant</strong> : l'événement est plus ancien. Il est <strong>antérieur</strong>.</li><li><strong>Après</strong> : l'événement est plus récent. Il est <strong>postérieur</strong>.</li><li><strong>En même temps</strong> : les événements sont <strong>simultanés</strong>.</li><li><strong>L'un après l'autre</strong> : les événements se <strong>succèdent</strong>.</li><li><strong>Sans s'arrêter</strong> : une chose dure, elle <strong>continue</strong>.</li></ul>
+      <p>Mots utiles : d'abord, ensuite, puis, enfin, autrefois, pendant, depuis, au fil du temps, il y a longtemps.</p>
+      <div class="regle">Pour savoir il y a combien d'années, je soustrais : année de départ − année de l'événement.</div>
+      <div class="exemple">La tour Eiffel est terminée en 1889. En 2025, c'était il y a 136 ans, car 2025 − 1889 = 136.</div>
+      <h4>L'ordre du temps dans un récit</h4>
+      <p>Un récit ne raconte pas toujours les faits dans l'ordre. Je cherche les dates et les petits mots de temps.</p>
+      <div class="exemple">« Le soir, la fillette retrouve enfin son chat. Il s'était enfui le matin. Pendant qu'elle le cherchait, il dormait au grenier. »<br>Dans l'ordre : le chat s'enfuit ; la fillette le cherche pendant qu'il dort ; elle le retrouve. Chercher et dormir sont simultanés.</div>
       <h4>La frise chronologique</h4>
       <p>Une <strong>frise chronologique</strong> est une ligne du temps. On la lit de gauche, le plus ancien, à droite, le plus récent. Les <strong>dates</strong> sont des points. Les <strong>périodes</strong> sont des morceaux de la ligne.</p>
       <div class="regle">Sur une frise, une même longueur représente toujours une même durée.</div>
@@ -125,7 +140,7 @@ COURS["histoire-ce2"] = {
       <h4>Le piège</h4>
       <p>Les dinosaures et les humains n'ont jamais vécu ensemble. Les grands dinosaures ont disparu il y a environ 66 millions d'années, bien avant les premiers humains.</p>
       <h4>Ce que tu dois savoir faire</h4>
-      <ul><li>Lire une frise et y placer une date.</li><li>Dire les cinq périodes dans l'ordre.</li><li>Dire si un événement est avant, après ou en même temps qu'un autre.</li><li>Citer des traces du passé.</li></ul>`},
+      <ul><li>Lire une frise et y placer une date.</li><li>Dire les cinq périodes dans l'ordre.</li><li>Dire si un événement est avant, après ou en même temps qu'un autre.</li><li>Citer des traces du passé.</li><li>Remettre dans l'ordre les événements d'un récit.</li></ul>`},
     {id: "prehistoire-ce2", title: "La Préhistoire", content: `
       <h4>Une très longue période</h4>
       <p>La <strong>Préhistoire</strong> commence avec les premiers humains, en Afrique, il y a environ 3 millions d'années. Elle se termine avec l'invention de l'<strong>écriture</strong>, vers 3300 av. J.-C. On la connaît grâce aux os, aux outils et aux peintures.</p>
@@ -200,6 +215,28 @@ COURS["histoire-ce2"] = {
       <p>Christophe Colomb n'a pas trouvé un pays vide. Des millions de personnes vivaient déjà en Amérique.</p>
       <h4>Ce que tu dois savoir faire</h4>
       <ul><li>Donner les dates du début et de la fin.</li><li>Dire qui sont Colomb, Léonard de Vinci et Louis XIV.</li><li>Comparer la vie à Versailles et celle des paysans.</li><li>Expliquer le mot esclave.</li></ul>`},
+    {id: "representations-monde-ce2", title: "Les images du monde à travers le temps", content: `
+      <h4>Qu'est-ce qu'une représentation du monde ?</h4>
+      <p>C'est l'image que des personnes se font de la Terre et du ciel. Une carte, un globe ou un dessin la montre. Cette image change quand on voyage et quand on fait des découvertes.</p>
+      <h4>Des images du monde, époque par époque</h4>
+      <table><tr><th>Époque</th><th>Comment on imagine le monde</th></tr>
+        <tr><td>Antiquité, Babylone (Irak d'aujourd'hui)</td><td>une tablette d'argile montre la Terre comme un disque entouré d'eau ; Babylone est presque au centre</td></tr>
+        <tr><td>Antiquité, Grèce</td><td>des savants comprennent que la Terre est ronde comme une boule ; la plupart la croient immobile, au centre de tout</td></tr>
+        <tr><td>Moyen Âge, Europe</td><td>des cartes rondes montrent trois continents : Asie, Europe, Afrique ; Jérusalem est souvent au centre et l'est est en haut</td></tr>
+        <tr><td>Moyen Âge, 1154</td><td>le savant arabe Al-Idrisi dessine une grande carte du monde connu ; le sud est en haut</td></tr>
+        <tr><td>Temps modernes, 1507</td><td>une carte porte pour la première fois le nom « America »</td></tr>
+        <tr><td>Aujourd'hui</td><td>les satellites photographient toute la Terre</td></tr></table>
+      <h4>La Terre tourne !</h4>
+      <p>Longtemps, presque tout le monde pense que le Soleil tourne autour de la Terre. En <strong>1543</strong>, le savant <strong>Copernic</strong> publie une autre idée : c'est la Terre qui tourne autour du Soleil. Vers 1610, <strong>Galilée</strong> observe le ciel avec une lunette. Il défend cette idée, mais l'Église le condamne en 1633. Aujourd'hui, on sait que la Terre tourne bien autour du Soleil.</p>
+      <h4>Voir la Terre de loin</h4>
+      <p>En <strong>1972</strong>, des astronautes photographient la Terre entière depuis l'espace. On y voit une boule bleue, avec des nuages blancs.</p>
+      <h4>Méthode pour comparer deux cartes</h4>
+      <p><strong>1.</strong> Je cherche la date et le lieu de chaque carte.<br><strong>2.</strong> Je regarde ce qui est au centre et ce qui est en haut.<br><strong>3.</strong> Je cherche les continents qui manquent.<br><strong>4.</strong> J'explique pourquoi.</p>
+      <div class="exemple">Sur une carte européenne de 1300, l'Amérique manque. C'est normal : ceux qui dessinaient ces cartes ne la connaissaient pas.</div>
+      <h4>Le piège</h4>
+      <p>On dit parfois qu'au Moyen Âge, tout le monde croyait la Terre plate. C'est faux. Les savants savaient qu'elle est ronde.</p>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Comparer une carte ancienne et une carte d'aujourd'hui.</li><li>Dire pourquoi l'Amérique manque sur les cartes européennes d'avant 1492.</li><li>Expliquer l'idée de Copernic.</li><li>Ranger des images du monde de la plus ancienne à la plus récente.</li></ul>`},
     {id: "xixe-siecle-ce2", title: "La Révolution et le XIXe siècle", content: `
       <h4>La Révolution française</h4>
       <p>En <strong>1789</strong>, beaucoup de Français ont faim et paient trop d'impôts. Ils trouvent la société injuste. Le <strong>14 juillet 1789</strong>, des Parisiens prennent la <strong>Bastille</strong>, une prison du roi.</p>
@@ -248,18 +285,20 @@ COURS["histoire-ce2"] = {
         <tr><td>XIX<sup>e</sup> siècle</td><td>pain, pommes de terre</td><td>ferme, petit logement ouvrier</td><td>à pied, en voiture à cheval, en train à vapeur</td></tr>
         <tr><td>Aujourd'hui</td><td>aliments du monde entier</td><td>maison ou immeuble avec eau et électricité</td><td>voiture, métro, TGV, avion</td></tr></table>
       <h4>Les outils et les vêtements</h4>
-      <p>Les outils ont d'abord été en pierre, puis en métal. Ensuite sont venues les machines à vapeur, puis les machines électriques et les ordinateurs. Les vêtements étaient en peau, puis en laine et en lin tissés à la main. Aujourd'hui, ils sont surtout fabriqués en usine.</p>
+      <p>Les outils ont d'abord été en pierre, puis en métal. Ensuite sont venues les machines à vapeur, puis les machines électriques et les ordinateurs. Les vêtements étaient d'abord en peau. Dans l'Antiquité, on porte une tunique. Au Moyen Âge, on porte de longues robes ou des tuniques en laine et en lin, tissés à la main. Au XIX<sup>e</sup> siècle, les usines fabriquent beaucoup de tissu de coton. Aujourd'hui, ils viennent surtout des usines.</p>
       <h4>La guerre</h4>
-      <p>Au Moyen Âge, on se bat à l'épée et à l'arc. Le canon apparaît à la fin de cette période. Au XX<sup>e</sup> siècle, les mitrailleuses, les chars et les avions font beaucoup plus de victimes, même parmi les civils.</p>
+      <p>Dans l'Antiquité, les soldats romains, les <strong>légionnaires</strong>, ont un casque, un bouclier, un glaive (une épée courte) et un javelot. Au Moyen Âge, on se bat à l'épée et à l'arc. Le canon apparaît à la fin de cette période. Au XX<sup>e</sup> siècle, les mitrailleuses, les chars et les avions font beaucoup plus de victimes, même parmi les civils.</p>
       <h4>L'école, il y a cent ans et aujourd'hui</h4>
       <p>Vers 1900, on écrit à la plume et à l'encre. Un poêle chauffe la classe. Aujourd'hui, on utilise des stylos et parfois un écran. Filles et garçons apprennent ensemble.</p>
       <h4>Méthode pour comparer</h4>
       <p><strong>1.</strong> Je choisis un critère : par exemple, se loger.<br><strong>2.</strong> Je décris chaque époque avec ce critère.<br><strong>3.</strong> Je dis ce qui est pareil et ce qui a changé.</p>
       <div class="exemple">Au Moyen Âge et aujourd'hui, on a besoin de se chauffer. Avant, on faisait un feu de bois. Maintenant, on utilise souvent un radiateur.</div>
+      <h4>Le lien avec l'environnement</h4>
+      <p>On vit avec ce que l'on trouve autour de soi. Près d'une forêt, on construit en bois. Près d'une carrière, on construit en pierre. Près de la mer, on mange du poisson. Aujourd'hui, les camions, les trains et les bateaux apportent des produits de très loin.</p>
       <h4>Le piège</h4>
       <p>À une même époque, tout le monde ne vit pas de la même façon. Un roi et un paysan n'ont ni la même maison ni les mêmes repas.</p>
       <h4>Ce que tu dois savoir faire</h4>
-      <ul><li>Ranger des objets du plus ancien au plus récent.</li><li>Comparer deux époques avec un critère.</li><li>Dire ce qui a changé et ce qui est resté.</li></ul>`},
+      <ul><li>Ranger des objets du plus ancien au plus récent.</li><li>Comparer deux époques avec un critère.</li><li>Dire ce qui a changé et ce qui est resté.</li><li>Comparer aussi les vêtements, les outils et la guerre.</li></ul>`},
     {id: "personnages-ce2", title: "Des vies de femmes et d'hommes", content: `
       <h4>Célèbres ou inconnus</h4>
       <p>L'histoire parle des rois et des reines. Elle parle aussi des gens ordinaires : paysannes, artisans, ouvrières, soldats. Tous ont fait l'histoire.</p>
@@ -271,6 +310,12 @@ COURS["histoire-ce2"] = {
         <tr><td>Mozart</td><td>Temps modernes, XVIII<sup>e</sup> siècle</td><td>musicien autrichien, il compose dès l'enfance</td></tr>
         <tr><td>Marie Curie</td><td>époque contemporaine</td><td>savante, deux prix Nobel</td></tr>
         <tr><td>Joséphine Baker</td><td>époque contemporaine, XX<sup>e</sup> siècle</td><td>artiste et résistante</td></tr></table>
+      <h4>Comment vivaient-ils ?</h4>
+      <table><tr><th>Qui ?</th><th>Maison</th><th>Journée</th></tr>
+        <tr><td>Une puissante : Aliénor d'Aquitaine</td><td>palais et châteaux</td><td>elle voyage à cheval, gouverne ses terres et reçoit des poètes</td></tr>
+        <tr><td>Un écrivain : Victor Hugo</td><td>appartement à Paris, puis maison sur l'île de Guernesey</td><td>il écrit debout, à la plume</td></tr>
+        <tr><td>Une savante : Marie Curie</td><td>logement à Paris ou près de Paris</td><td>elle fait des expériences dans un hangar froid</td></tr>
+        <tr><td>Un musicien : Mozart</td><td>logements en ville, à Salzbourg puis à Vienne</td><td>il compose, donne des leçons et des concerts ; enfant, il voyage en voiture à cheval</td></tr></table>
       <h4>Quatre vies ordinaires</h4>
       <ul>
         <li><strong>Une paysanne du Moyen Âge</strong> travaille aux champs, s'occupe des poules, file la laine et cuit la soupe. Elle porte une longue robe de laine.</li>
@@ -291,8 +336,8 @@ COURS["histoire-ce2"] = {
     {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["calendrier-ce2","durees-ce2","generations-ce2"]},
     {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["reperes-ce2","frise-ce2","prehistoire-ce2"]},
     {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["antiquite-ce2","moyen-age-ce2"]},
-    {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["temps-modernes-ce2","xixe-siecle-ce2"]},
+    {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["temps-modernes-ce2","representations-monde-ce2","xixe-siecle-ce2"]},
     {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["xxe-siecle-ce2","modes-vie-ce2","personnages-ce2"]},
-    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["calendrier-ce2","durees-ce2","reperes-ce2","generations-ce2","frise-ce2","prehistoire-ce2","antiquite-ce2","moyen-age-ce2","temps-modernes-ce2","xixe-siecle-ce2","xxe-siecle-ce2","modes-vie-ce2","personnages-ce2"]}
+    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["calendrier-ce2","durees-ce2","reperes-ce2","generations-ce2","frise-ce2","prehistoire-ce2","antiquite-ce2","moyen-age-ce2","temps-modernes-ce2","representations-monde-ce2","xixe-siecle-ce2","xxe-siecle-ce2","modes-vie-ce2","personnages-ce2"]}
   ]
 };

@@ -10,6 +10,39 @@ COURS["histoire"] = {
   badgeClass: "badge-cm2-h",
   desc: "Temps de la République · Âge industriel · Guerres mondiales · Union européenne",
   themes: [
+    {id: "methode-historien", title: "La frise, les sources et le récit historique", content: `
+      <h4>Se repérer dans le temps</h4>
+      <p>L'<strong>histoire</strong> étudie le passé des femmes et des hommes. Pour situer un fait, on utilise une <strong>frise chronologique</strong> : une ligne qui va du plus ancien, à gauche, au plus récent, à droite.</p>
+      <ul>
+        <li>Une <strong>décennie</strong> dure 10 ans, un <strong>siècle</strong> 100 ans, un <strong>millénaire</strong> 1 000 ans.</li>
+        <li>Une frise a une <strong>échelle</strong>. Sur une frise de toute l'histoire, 1 cm peut représenter un siècle. Sur une frise de la guerre de 1914-1918, 1 cm peut représenter un mois.</li>
+      </ul>
+      <table><tr><th>Grande période</th><th>Début et fin</th></tr>
+        <tr><td>Préhistoire</td><td>Des premiers humains à l'invention de l'écriture (vers 3300 avant J.-C.)</td></tr>
+        <tr><td>Antiquité</td><td>Jusqu'à la fin de l'Empire romain d'Occident (476)</td></tr>
+        <tr><td>Moyen Âge</td><td>De 476 à 1492</td></tr>
+        <tr><td>Temps modernes</td><td>De 1492 à 1789</td></tr>
+        <tr><td><strong>Époque contemporaine</strong></td><td>De 1789 à aujourd'hui : c'est le programme de CM2</td></tr>
+      </table>
+      <p>Ces dates ont été choisies par les historiens pour se repérer. Les changements réels sont souvent lents.</p>
+      <h4>Trouver le siècle d'une année</h4>
+      <div class="exemple">1892 : je prends le nombre de centaines, 18, et j'ajoute 1. 18 + 1 = 19, donc 1892 est au XIX<sup>e</sup> siècle. 1914 : 19 + 1 = 20, donc XX<sup>e</sup> siècle. Exception : une année qui finit par 00 termine le siècle. 1900 est la dernière année du XIX<sup>e</sup> siècle, et 2000 la dernière du XX<sup>e</sup>.</div>
+      <h4>Les sources de l'historien</h4>
+      <p>Une <strong>source</strong> est une trace du passé qui donne des informations : un texte de loi, une lettre, un journal, une photographie, une affiche, un objet, un bâtiment, un témoignage.</p>
+      <p>Pour étudier un document :</p>
+      <ul>
+        <li>1. J'identifie le document : sa nature, son auteur, sa date, son sujet, son public.</li>
+        <li>2. Je cherche le sens général, puis les informations utiles pour répondre à la question.</li>
+        <li>3. Je cherche le <strong>point de vue</strong> de l'auteur : que veut-il faire croire ou ressentir ? Que ne dit-il pas ?</li>
+        <li>4. Je compare avec une autre source.</li>
+      </ul>
+      <div class="exemple">Une affiche de 1916 montre un soldat souriant et demande de l'argent pour la guerre. Elle ne prouve pas que les soldats étaient heureux. Son message caché est : « Tout va bien, aidez-nous à gagner. » C'est de la <strong>propagande</strong>. Une lettre de soldat peut raconter autre chose.</div>
+      <h4>Histoire ou fiction ?</h4>
+      <p>Un <strong>récit historique</strong> raconte des faits vérifiés avec des sources. Il donne des dates, des lieux, et explique les causes et les conséquences. Une <strong>fiction</strong> (roman, film, bande dessinée) peut inventer des personnages et des dialogues, même quand l'époque est vraie.</p>
+      <p>Le récit des historiens peut changer, car on découvre de nouvelles sources et on pose de nouvelles questions.</p>
+      <div class="regle">Un document ne dit pas toujours toute la vérité. Je me demande toujours : qui parle, quand, à qui et pourquoi ?</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Ranger des faits dans l'ordre et trouver leur siècle.</li><li>Nommer les grandes périodes.</li><li>Présenter un document et dire son point de vue.</li><li>Distinguer un récit historique et une fiction.</li></ul>`},
     {id: "regimes", title: "De la Révolution à la République (1789-1870)", content: `
       <h4>L'idée principale</h4>
       <p>La République ne s'est pas installée d'un coup. Entre 1789 et 1870, la France change plusieurs fois de <strong>régime politique</strong>, c'est-à-dire de manière d'être gouvernée. Ces changements se font souvent dans la violence.</p>
@@ -230,9 +263,55 @@ COURS["histoire"] = {
       <div class="regle">La plus longue des cinq Républiques est, pour l'instant, la III<sup>e</sup> : 70 ans (1940 - 1870 = 70).</div>
       <h4>Ce que tu dois savoir faire</h4>
       <ul><li>Placer les cinq Républiques sur une frise.</li><li>Dire pourquoi la République disparaît entre 1940 et 1944.</li><li>Expliquer les mots Constitution et référendum.</li><li>Donner un exemple de droit obtenu sous la V<sup>e</sup> République.</li></ul>`},
+    {id: "democratie-droits-devoirs", title: "La démocratie, des droits et des devoirs", content: `
+      <h4>République et démocratie</h4>
+      <p>Dans une <strong>démocratie</strong>, le pouvoir vient du peuple. Les citoyens choisissent leurs dirigeants par des élections libres, et la loi protège les libertés de chacun.</p>
+      <p>Les deux mots ne veulent pas dire la même chose. Le Royaume-Uni a un roi, et c'est une démocratie. Au contraire, certaines républiques dans le monde sont des dictatures. La France d'aujourd'hui est à la fois une république et une démocratie.</p>
+      <h4>Une démocratie construite peu à peu</h4>
+      <p>La France a connu cinq Républiques. La démocratie y a progressé par étapes, et elle a parfois reculé.</p>
+      <table><tr><th>Date</th><th>Étape</th></tr>
+        <tr><td>1789</td><td>La Déclaration des droits de l'homme et du citoyen affirme la liberté et l'égalité en droits.</td></tr>
+        <tr><td>1848</td><td>Tous les citoyens hommes peuvent voter.</td></tr>
+        <tr><td>1881</td><td>La presse est libre.</td></tr>
+        <tr><td>1905</td><td>L'État est séparé des Églises.</td></tr>
+        <tr><td>1940-1944</td><td>Recul : le régime de Vichy supprime les libertés.</td></tr>
+        <tr><td>1944</td><td>Les femmes obtiennent le droit de vote.</td></tr>
+        <tr><td>1974</td><td>On peut voter dès 18 ans.</td></tr>
+      </table>
+      <h4>Des droits</h4>
+      <ul>
+        <li>Des <strong>libertés</strong> : s'exprimer, se réunir, croire ou ne pas croire, circuler.</li>
+        <li>Des <strong>droits politiques</strong> : voter, se présenter à une élection.</li>
+        <li>Des <strong>droits sociaux</strong> : aller à l'école, être soigné, faire grève, se syndiquer.</li>
+      </ul>
+      <h4>Des devoirs</h4>
+      <p>Un <strong>devoir</strong> est ce que l'on doit faire pour que la vie en commun soit possible.</p>
+      <table><tr><th>Devoir</th><th>Pourquoi ?</th></tr>
+        <tr><td>Respecter la loi et les autres</td><td>Pour que les droits de chacun soient protégés</td></tr>
+        <tr><td>Payer ses impôts</td><td>Pour financer les écoles, les hôpitaux, les routes, la police</td></tr>
+        <tr><td>Voter (devoir civique)</td><td>Pour participer aux choix du pays. En France, on n'est pas puni si l'on ne vote pas.</td></tr>
+        <tr><td>Porter secours à une personne en danger</td><td>Pour protéger la vie : un adulte doit au moins appeler les secours</td></tr>
+        <tr><td>Être juré si l'on est tiré au sort</td><td>Pour juger, avec des juges, les crimes les plus graves</td></tr>
+        <tr><td>Participer à la défense du pays si nécessaire</td><td>Pour protéger la nation</td></tr>
+      </table>
+      <p>Un enfant a aussi des droits et des devoirs : il a le droit d'être instruit et protégé, et il doit respecter les règles de l'école.</p>
+      <h4>Des droits toujours questionnés</h4>
+      <p>Une démocratie continue de discuter. Voici des questions d'aujourd'hui :</p>
+      <ul>
+        <li>Jusqu'où va la liberté d'expression sur les réseaux sociaux ?</li>
+        <li>Comment obtenir une vraie égalité entre les femmes et les hommes ?</li>
+        <li>Faut-il pouvoir voter à 16 ans, comme en Autriche ?</li>
+        <li>Comment donner envie de voter à ceux qui s'abstiennent ? <strong>S'abstenir</strong>, c'est ne pas aller voter.</li>
+      </ul>
+      <p>Les citoyens en débattent, et leurs représentants peuvent changer la loi.</p>
+      <div class="exemple">Un même sujet, un droit et un devoir : j'ai le droit de donner mon avis, et j'ai le devoir de ne pas insulter les autres.</div>
+      <div class="regle">Ne confonds pas un droit et un devoir. Un droit, c'est ce que la loi me permet ou me garantit. Un devoir, c'est ce que je dois faire.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Définir démocratie.</li><li>Citer trois droits et trois devoirs du citoyen.</li><li>Montrer, avec deux dates, que les droits ont été conquis peu à peu.</li><li>Donner un exemple de droit encore discuté aujourd'hui.</li></ul>`},
     {id: "energies-machines", title: "Énergies et machines de l'âge industriel", content: `
       <h4>L'âge industriel, c'est quoi ?</h4>
       <p>Avant, on fabriquait surtout les objets à la main, à la maison ou dans un petit atelier. Avec l'<strong>industrialisation</strong>, on produit en grande quantité avec des machines, dans des usines. Ce changement commence en Angleterre à la fin du XVIII<sup>e</sup> siècle. Il se développe en France surtout <strong>après 1830</strong>. Il dure très longtemps et transforme peu à peu tout le pays.</p>
+      <p>L'industrialisation touche tous les secteurs : le textile, les métaux, les mines, les transports, la chimie, l'alimentation (sucre, conserves), le commerce et l'agriculture.</p>
       <h4>Le charbon et la vapeur</h4>
       <p>Avant les machines, on utilisait la force des humains, des animaux, du vent et de l'eau. Au XIX<sup>e</sup> siècle, le <strong>charbon</strong>, aussi appelé <em>houille</em>, devient la grande source d'énergie.</p>
       <div class="exemple">Fonctionnement de la machine à vapeur : on brûle du charbon → l'eau chauffe → elle se transforme en vapeur → la vapeur pousse un piston → le mouvement fait tourner des roues ou des machines.</div>
@@ -273,7 +352,7 @@ COURS["histoire"] = {
         <li>Les familles vivent souvent dans des <strong>corons</strong>, des rangées de maisons construites par la compagnie minière.</li>
       </ul>
       <h4>L'usine et l'atelier</h4>
-      <p>Dans un <strong>atelier</strong>, quelques ouvriers ou artisans travaillent souvent à la main. Dans une <strong>usine</strong>, des centaines d'ouvriers travaillent avec des machines. Chacun fait une petite partie du travail : c'est la <strong>division du travail</strong>.</p>
+      <p>Dans un <strong>atelier</strong>, quelques ouvriers ou artisans travaillent souvent à la main. À Lyon, les <strong>canuts</strong> tissent la soie dans leur atelier. Ils se révoltent en 1831 et en 1834 pour être mieux payés. Dans une <strong>usine</strong>, des centaines d'ouvriers travaillent avec des machines. Chacun fait une petite partie du travail : c'est la <strong>division du travail</strong>.</p>
       <ul>
         <li>Les journées durent souvent 12 heures ou plus au milieu du XIX<sup>e</sup> siècle.</li>
         <li>Les salaires sont faibles. Les femmes sont payées moins que les hommes, et les enfants encore moins.</li>
@@ -422,6 +501,8 @@ COURS["histoire"] = {
         <tr><td>Août 1945</td><td>Les États-Unis lancent deux bombes atomiques sur Hiroshima et Nagasaki.</td></tr>
         <tr><td>2 septembre 1945</td><td>Le Japon signe sa capitulation. La guerre est terminée dans le monde.</td></tr>
       </table>
+      <h4>Pourquoi est-elle mondiale ?</h4>
+      <p>On se bat en Europe, en Afrique du Nord, en Asie, dans l'océan Pacifique et sur l'Atlantique. Le Japon avait déjà envahi une partie de la Chine à partir de 1937. Des soldats des colonies françaises et britanniques participent aux combats.</p>
       <h4>Une guerre contre les civils aussi</h4>
       <p>Un <strong>civil</strong> est une personne qui n'est pas militaire. Pendant cette guerre, les civils sont bombardés, affamés, déplacés et massacrés. En France, le village d'<strong>Oradour-sur-Glane</strong> est détruit le 10 juin 1944 par des soldats nazis, et 643 personnes y sont tuées.</p>
       <h4>Le bilan</h4>
@@ -454,7 +535,7 @@ COURS["histoire"] = {
         <li>La <strong>Milice</strong>, créée en 1943, combat les résistants avec les Allemands.</li>
       </ul>
       <h4>La France libre</h4>
-      <p>Le <strong>18 juin 1940</strong>, depuis Londres, le général <strong>de Gaulle</strong> appelle à la radio à continuer le combat. Des femmes et des hommes le rejoignent. Des territoires des colonies françaises d'Afrique se rallient. Les soldats de la France libre, puis de la France combattante, se battent avec les Alliés.</p>
+      <p>Le <strong>18 juin 1940</strong>, depuis Londres, le général <strong>de Gaulle</strong> appelle à la radio à continuer le combat. Des femmes et des hommes le rejoignent. Des territoires des colonies françaises d'Afrique se rallient. Les soldats de la <strong>France libre</strong> se battent avec les Alliés, par exemple en Afrique à <strong>Bir Hakeim</strong> en 1942. En juillet 1942, la France libre prend le nom de <strong>France combattante</strong> : ce nom réunit ceux qui combattent hors de France et les résistants de l'intérieur qui suivent de Gaulle.</p>
       <h4>La Résistance intérieure</h4>
       <p>En France, des personnes agissent en secret. Résister, c'est risquer la prison, la torture, la déportation ou la mort.</p>
       <ul>
@@ -507,8 +588,8 @@ COURS["histoire"] = {
         <tr><td>Plaque commémorative</td><td>Lieu où un résistant a été tué, où des Juifs ont été arrêtés, où un enfant déporté allait à l'école.</td></tr>
         <tr><td>Nom de rue</td><td>Hommage à une personne ou à une date : rue Jean-Moulin, place du 8-Mai-1945.</td></tr>
         <tr><td>Cimetière militaire</td><td>Tombes de soldats de plusieurs pays et de plusieurs religions.</td></tr>
-        <tr><td>Paysage</td><td>Trous d'obus, blockhaus, villages détruits.</td></tr>
-        <tr><td>Ville reconstruite</td><td>Le centre du Havre, rebâti en béton après les bombardements de 1944.</td></tr>
+        <tr><td>Paysage</td><td>Trous d'obus, blockhaus. Près de Verdun, des villages détruits, comme Fleury-devant-Douaumont, n'ont jamais été rebâtis.</td></tr>
+        <tr><td>Ville reconstruite</td><td>Reims, en grande partie rebâtie après 1918. Le centre du Havre, rebâti en béton après les bombardements de 1944.</td></tr>
       </table>
       <h4>Des lieux de mémoire</h4>
       <p>Un <strong>lieu de mémoire</strong> aide à se souvenir et à comprendre.</p>
@@ -524,9 +605,11 @@ COURS["histoire"] = {
       <p><strong>Commémorer</strong>, c'est se souvenir ensemble, au cours d'une cérémonie.</p>
       <ul>
         <li><strong>27 janvier</strong> : mémoire du génocide des Juifs.</li>
+        <li><strong>Dernier dimanche d'avril</strong> : souvenir des victimes de la déportation.</li>
         <li><strong>8 mai</strong> : victoire de 1945 sur l'Allemagne nazie (jour férié).</li>
         <li><strong>27 mai</strong> : journée de la Résistance.</li>
         <li><strong>18 juin</strong> : appel du général de Gaulle.</li>
+        <li><strong>16 juillet</strong>, ou le dimanche qui suit : souvenir de la rafle du Vél' d'Hiv et hommage aux Justes de France.</li>
         <li><strong>11 novembre</strong> : armistice de 1918 et hommage à tous les morts pour la France (jour férié).</li>
       </ul>
       <p>Lors d'une cérémonie, on dépose une gerbe de fleurs, on lit des textes, on fait une minute de silence et on chante La Marseillaise.</p>
@@ -573,11 +656,11 @@ COURS["histoire"] = {
       <ul><li>Expliquer pourquoi des pays ennemis se sont unis.</li><li>Placer 1951, 1957, 1992 et 2002 sur une frise.</li><li>Nommer les six pays fondateurs.</li></ul>`}
   ],
   periods: [
-    {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["regimes","centenaire","ecole-ferry"]},
-    {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["libertes","vote-femmes","colonisation","ve-republique"]},
-    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["energies-machines","travail","ville-industrielle","monde-rural"]},
-    {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["premiere-guerre","seconde-guerre","occupation-resistance"]},
+    {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["methode-historien","regimes","centenaire","ecole-ferry"]},
+    {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["colonisation","libertes","vote-femmes","ve-republique"]},
+    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["democratie-droits-devoirs","energies-machines","travail","ville-industrielle"]},
+    {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["monde-rural","premiere-guerre","seconde-guerre","occupation-resistance"]},
     {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["genocide","memoire","construction-europe"]},
-    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["regimes","centenaire","ecole-ferry","libertes","vote-femmes","colonisation","ve-republique","energies-machines","travail","ville-industrielle","monde-rural","premiere-guerre","seconde-guerre","occupation-resistance","genocide","memoire","construction-europe"]}
+    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["methode-historien","regimes","centenaire","ecole-ferry","colonisation","libertes","vote-femmes","ve-republique","democratie-droits-devoirs","energies-machines","travail","ville-industrielle","monde-rural","premiere-guerre","seconde-guerre","occupation-resistance","genocide","memoire","construction-europe"]}
   ]
 };

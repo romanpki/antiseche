@@ -10,6 +10,29 @@ COURS["sciences-ce2"] = {
   badgeClass: "badge-ce2",
   desc: "Vivant · Corps et santé · Matière, eau et air · Électricité · Numérique",
   themes: [
+    {id: "demarche-ce2", title: "La démarche scientifique", content: `
+      <h4>Chercher comme un scientifique</h4>
+      <p>En sciences, on ne croit pas une idée juste parce que quelqu'un l'a dite. On la vérifie. On observe, on fait une <strong>expérience</strong> ou on cherche dans un document.</p>
+      <h4>Les étapes</h4>
+      <p><strong>1. La question</strong> : qu'est-ce que je veux savoir ?<br><strong>2. L'hypothèse</strong> : c'est mon idée de réponse.<br><strong>3. L'expérience</strong> ou l'observation : je vérifie mon idée.<br><strong>4. Les résultats</strong> : je note ce que je vois et ce que je mesure.<br><strong>5. La conclusion</strong> : je réponds à la question.</p>
+      <div class="exemple">Question : un glaçon fond-il plus vite sur le radiateur ou sur la table ?<br>Hypothèse : plus vite sur le radiateur.<br>Expérience : deux glaçons identiques, deux assiettes identiques, un chronomètre.<br>Résultats : 8 minutes sur le radiateur, 40 minutes sur la table.<br>Conclusion : le glaçon fond plus vite quand il fait plus chaud.</div>
+      <div class="regle">Je change une seule chose à la fois. Ici, seul l'endroit change.</div>
+      <h4>Choisir le bon matériel</h4>
+      <table><tr><th>Je veux</th><th>J'utilise</th></tr>
+        <tr><td>voir un petit détail</td><td>une loupe</td></tr>
+        <tr><td>mesurer une longueur</td><td>une règle ou un mètre</td></tr>
+        <tr><td>mesurer une masse</td><td>une balance</td></tr>
+        <tr><td>mesurer une température</td><td>un thermomètre</td></tr>
+        <tr><td>mesurer une durée</td><td>un chronomètre</td></tr></table>
+      <p>Je manipule avec soin et je range à la fin.</p>
+      <h4>Noter ses résultats</h4>
+      <p>Je peux faire une liste, un tableau ou un <strong>dessin d'observation</strong>. Pour ce dessin, je travaille au crayon. Je dessine ce que je vois, et non ce que j'imagine. J'ajoute un titre, la date et les noms des parties.</p>
+      <h4>Chercher dans un documentaire</h4>
+      <p><strong>1.</strong> J'écris ma question.<br><strong>2.</strong> Je regarde le sommaire, les titres et les images.<br><strong>3.</strong> Je lis le passage utile.<br><strong>4.</strong> Je note la réponse avec mes mots et le nom du livre ou du site.</p>
+      <h4>Le piège</h4>
+      <p>Une hypothèse fausse n'est pas une faute. L'expérience a servi à apprendre quelque chose.</p>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Ranger les étapes d'une recherche.</li><li>Distinguer hypothèse et conclusion.</li><li>Choisir un instrument de mesure.</li><li>Trouver une information dans un document.</li></ul>`},
     {id: "vivant-ce2", title: "Le vivant et le non-vivant", content: `
       <h4>Comment reconnaître un être vivant ?</h4>
       <p>Un être vivant <strong>naît</strong>, <strong>se nourrit</strong>, <strong>respire</strong>, <strong>grandit</strong>, <strong>se reproduit</strong> et <strong>meurt</strong>. Se reproduire, c'est faire des petits ou de nouvelles plantes.</p>
@@ -80,7 +103,7 @@ COURS["sciences-ce2"] = {
       <h4>Prédateur et proie</h4>
       <p>Le <strong>prédateur</strong> chasse. La <strong>proie</strong> est mangée. Quand le chat attrape une souris, le chat est le prédateur et la souris est la proie.</p>
       <h4>La chaîne alimentaire</h4>
-      <p>Une <strong>chaîne alimentaire</strong> montre qui est mangé par qui.</p>
+      <p>Une <strong>chaîne alimentaire</strong> montre qui est mangé par qui. Quand des animaux en chassent d'autres, on parle aussi de <strong>chaîne de prédation</strong>.</p>
       <div class="regle">La flèche → se lit « est mangé par ».</div>
       <div class="exemple">salade → escargot → hérisson → renard<br>La salade est mangée par l'escargot, qui est mangé par le hérisson, qui peut être mangé par le renard.</div>
       <p>Le premier maillon est presque toujours un <strong>végétal</strong>. Dans la mer, ce sont souvent des algues minuscules.</p>
@@ -99,6 +122,8 @@ COURS["sciences-ce2"] = {
       <h4>Ils ont besoin les uns des autres</h4>
       <ul><li><strong>Se nourrir</strong> : la grenouille mange des insectes.</li><li><strong>S'abriter</strong> : l'oiseau fait son nid dans l'arbre.</li><li><strong>Se reproduire</strong> : l'abeille transporte le <strong>pollen</strong> de fleur en fleur. Cela aide les plantes à faire des fruits.</li><li><strong>Nettoyer</strong> : les vers de terre et les champignons transforment les feuilles mortes. Le sol devient plus riche.</li></ul>
       <p>On dit que les êtres vivants sont <strong>interdépendants</strong> : ils dépendent les uns des autres.</p>
+      <h4>Un petit milieu en classe</h4>
+      <p>Un <strong>écosystème</strong>, c'est un milieu avec tous ses êtres vivants et leurs relations. On peut en créer un petit dans un <strong>terrarium</strong> : de la terre humide, des feuilles mortes, une plante et quelques cloportes. Les cloportes mangent les feuilles mortes. La plante profite d'un sol plus riche. Ensuite, on remet les animaux dehors, là où on les a trouvés.</p>
       <h4>Les humains et le milieu</h4>
       <p>Les humains peuvent abîmer un milieu : polluer l'eau, couper une forêt, jeter des déchets. Ils peuvent aussi l'aider : planter une haie, garder une mare, poser un nichoir, ne pas utiliser de produits dangereux.</p>
       <h4>Ce qui entre et ce qui sort de l'école</h4>
@@ -111,6 +136,26 @@ COURS["sciences-ce2"] = {
       <p>Une petite bête qui pique ou que l'on trouve laide n'est pas inutile. La guêpe, par exemple, mange beaucoup d'autres insectes.</p>
       <h4>Ce que tu dois savoir faire</h4>
       <ul><li>Décrire un milieu et ses habitants.</li><li>Expliquer biodiversité et interdépendance avec un exemple.</li><li>Faire un schéma avec des flèches entre les êtres vivants.</li><li>Proposer un geste qui protège le milieu.</li></ul>`},
+    {id: "ecogestes-ce2", title: "Les éco-gestes", content: `
+      <h4>Qu'est-ce qu'un éco-geste ?</h4>
+      <p>Un <strong>éco-geste</strong> est une action simple qui protège l'environnement. On peut la faire seul ou tous ensemble. Un geste paraît petit. Mais si toute l'école le fait chaque jour, cela compte.</p>
+      <h4>Moins de déchets</h4>
+      <div class="regle">Le meilleur déchet est celui que l'on ne produit pas.</div>
+      <ul><li><strong>Réduire</strong> : une gourde à la place d'une bouteille en plastique.</li><li><strong>Réutiliser</strong> : réparer, donner, garder un bocal pour ranger des crayons.</li><li><strong>Recycler</strong> : trier pour que la matière serve à faire un nouvel objet.</li></ul>
+      <p>On trie le verre, les emballages, les papiers et les restes de repas. Les couleurs des bacs peuvent changer d'une commune à l'autre : lis les consignes.</p>
+      <h4>Économiser le papier</h4>
+      <p>Le papier est fait avec du bois. J'écris des deux côtés. Je garde les feuilles à moitié utilisées comme brouillon. J'imprime seulement si c'est utile.</p>
+      <h4>Économiser l'eau</h4>
+      <p>L'eau propre est précieuse. Je ferme le robinet quand je me brosse les dents. Je prends une douche courte à la place d'un bain. Je signale un robinet qui goutte.</p>
+      <div class="exemple">Un robinet ouvert laisse couler environ 10 litres d'eau par minute. Je le laisse ouvert 2 minutes pendant le brossage : 10 × 2 = 20. J'ai gaspillé 20 litres d'eau.</div>
+      <h4>Économiser l'énergie</h4>
+      <ul><li><strong>Éclairage</strong> : j'éteins la lumière en sortant de la pièce. Le jour, j'ouvre les volets.</li><li><strong>Chauffage</strong> : je ferme les portes et les fenêtres quand le radiateur chauffe. Pour aérer, j'ouvre en grand quelques minutes. Si j'ai un peu froid, je mets un pull.</li><li><strong>Appareils</strong> : j'éteins vraiment l'écran au lieu de le laisser en veille.</li><li><strong>Déplacements</strong> : je vais à pied ou à vélo quand le trajet est court.</li></ul>
+      <h4>Agir dans la classe</h4>
+      <p><strong>1.</strong> On observe pendant une semaine : lumières oubliées, feuilles jetées.<br><strong>2.</strong> On note les résultats dans un tableau.<br><strong>3.</strong> On choisit un geste et un responsable.<br><strong>4.</strong> On compte de nouveau pour voir si cela va mieux.</p>
+      <h4>Le piège</h4>
+      <p>Trier est utile, mais cela ne suffit pas. Il faut de l'énergie et de l'eau pour recycler. Moins jeter est encore mieux.</p>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Expliquer le mot éco-geste.</li><li>Donner un geste pour l'eau, le papier, les déchets, l'éclairage et le chauffage.</li><li>Distinguer réduire, réutiliser et recycler.</li><li>Expliquer pourquoi un geste est utile.</li></ul>`},
     {id: "corps-ce2", title: "Le corps en mouvement", content: `
       <h4>Comment le corps bouge-t-il ?</h4>
       <p>Pour faire un mouvement, trois éléments travaillent ensemble : les os, les articulations et les muscles.</p>
@@ -160,7 +205,7 @@ COURS["sciences-ce2"] = {
       <ul><li>Mesurer une taille et lire un tableau.</li><li>Calculer de combien un enfant a grandi.</li><li>Nommer les dents et dire leur rôle.</li><li>Expliquer comment éviter une carie.</li></ul>`},
     {id: "alimentation-ce2", title: "Une alimentation équilibrée", content: `
       <h4>Pourquoi manger ?</h4>
-      <p>Les aliments donnent de l'<strong>énergie</strong> pour bouger, penser et garder le corps chaud. Ils servent aussi à grandir et à rester en bonne santé.</p>
+      <p>Les aliments donnent de l'<strong>énergie</strong> pour bouger, penser et garder le corps chaud. On mange pour bouger : plus on fait de sport, plus le corps utilise d'énergie. Ils servent aussi à grandir et à rester en bonne santé.</p>
       <h4>Les familles d'aliments</h4>
       <table><tr><th>Famille</th><th>Exemples</th><th>Ce qu'elle apporte</th></tr>
         <tr><td>Fruits et légumes</td><td>pomme, carotte, salade</td><td>vitamines, fibres, eau</td></tr>
@@ -185,20 +230,29 @@ COURS["sciences-ce2"] = {
       <h4>Prendre soin de sa santé</h4>
       <p>Être en bonne santé, c'est se sentir bien dans son corps et dans sa tête. Des gestes simples aident chaque jour.</p>
       <h4>Le sommeil</h4>
-      <p>Pendant le sommeil, le corps grandit et se repose. Le cerveau range ce que tu as appris. À ton âge, il faut environ <strong>10 heures</strong> de sommeil par nuit. Certains enfants ont besoin d'un peu plus ou d'un peu moins.</p>
+      <p>Pendant le sommeil, le corps grandit et se repose. Le cerveau range ce que tu as appris. À ton âge, il faut environ <strong>10 heures</strong> de sommeil par nuit. Certains enfants ont besoin d'un peu plus ou d'un peu moins. Le besoin de sommeil change avec l'âge.</p>
+      <table><tr><th>Âge</th><th>Sommeil conseillé en 24 heures</th></tr>
+        <tr><td>3 à 5 ans</td><td>10 à 13 heures, avec la sieste</td></tr>
+        <tr><td>6 à 12 ans</td><td>9 à 12 heures</td></tr>
+        <tr><td>13 à 18 ans</td><td>8 à 10 heures</td></tr>
+        <tr><td>Adulte</td><td>au moins 7 heures</td></tr></table>
       <p>Si l'on dort trop peu, on est fatigué, énervé et moins attentif.</p>
       <div class="exemple">Je me couche à 21 h et je me lève à 7 h. De 21 h à minuit : 3 heures. De minuit à 7 h : 7 heures. J'ai dormi 10 heures.</div>
       <p>Pour bien dormir : un repas léger, une chambre calme et sombre, pas d'écran avant le coucher.</p>
       <h4>L'activité physique</h4>
       <p>Il faut bouger au moins <strong>1 heure par jour</strong> : marcher, courir, jouer, faire du vélo, nager. Bouger rend le cœur et les muscles plus forts. Cela aide aussi à mieux dormir et à être de bonne humeur.</p>
       <p>Il faut aussi des moments calmes. Respirer lentement ou s'étirer aide à se détendre : c'est la <strong>relaxation</strong>.</p>
+      <h4>Le rythme d'une journée</h4>
+      <p>Une journée alterne des moments d'activité, de repos et de sommeil. Après un effort, le corps a besoin de repos. Le matin, on est souvent encore un peu endormi. Le soir, on bâille et les yeux piquent : c'est le signal du sommeil. Se coucher chaque jour à la même heure aide le corps.</p>
       <h4>La propreté</h4>
       <ul><li><strong>Les mains</strong> : avec de l'eau et du savon, pendant 30 secondes. On les lave avant de manger, après les toilettes et après s'être mouché.</li><li><strong>Le corps</strong> : on se lave régulièrement et on change de sous-vêtements chaque jour.</li><li><strong>Les dents</strong> : on les brosse 2 fois par jour.</li></ul>
       <p>Les <strong>microbes</strong> sont de très petits êtres, invisibles à l'œil nu. Certains donnent des maladies, d'autres sont utiles. Pour protéger les autres, tousse dans ton coude et jette ton mouchoir.</p>
+      <h4>La sécurité</h4>
+      <ul><li>Je mets un casque à vélo et ma ceinture en voiture.</li><li>Je ne prends jamais un médicament sans un adulte.</li><li>Je ne touche pas aux produits ménagers.</li><li>En cas d'urgence, j'appelle le <strong>15</strong> (SAMU), le <strong>18</strong> (pompiers) ou le <strong>112</strong>.</li></ul>
       <h4>Le piège</h4>
       <p>Des mains qui semblent propres peuvent porter des microbes. L'eau seule ne suffit pas : il faut du savon.</p>
       <h4>Ce que tu dois savoir faire</h4>
-      <ul><li>Citer quatre règles d'hygiène de vie.</li><li>Calculer une durée de sommeil.</li><li>Dire pourquoi il faut bouger et dormir.</li><li>Expliquer quand et comment se laver les mains.</li></ul>`},
+      <ul><li>Citer quatre règles d'hygiène de vie.</li><li>Calculer une durée de sommeil.</li><li>Dire pourquoi il faut bouger et dormir.</li><li>Expliquer quand et comment se laver les mains.</li><li>Citer des règles de sécurité.</li></ul>`},
     {id: "matiere-ce2", title: "Les trois états de la matière", content: `
       <h4>La matière est partout</h4>
       <p>Tout ce que tu touches est fait de <strong>matière</strong> : la table, le lait, ta peau. L'air aussi est de la matière. La matière existe sous trois formes, appelées <strong>états</strong>.</p>
@@ -211,6 +265,13 @@ COURS["sciences-ce2"] = {
       <h4>Mesurer la matière</h4>
       <ul><li>La <strong>température</strong> se mesure avec un <strong>thermomètre</strong>, en degrés Celsius (°C).</li><li>La <strong>masse</strong> se mesure avec une <strong>balance</strong>, en grammes ou en kilogrammes.</li><li>Le <strong>volume</strong> d'un liquide est la place qu'il occupe. Il se mesure avec un verre doseur, en litres ou en centilitres.</li></ul>
       <p>Un litre d'eau a une masse d'environ 1 kg.</p>
+      <h4>Comparer les températures</h4>
+      <p>Je plonge le thermomètre dans l'eau. J'attends que le liquide ou les chiffres ne bougent plus, puis je lis.</p>
+      <table><tr><th>Ce que je mesure</th><th>Température (environ)</th></tr>
+        <tr><td>glace du congélateur</td><td>−18 °C</td></tr>
+        <tr><td>eau avec des glaçons qui fondent</td><td>0 °C</td></tr>
+        <tr><td>eau restée dans la classe</td><td>20 °C</td></tr></table>
+      <p>L'eau pure est solide au-dessous de 0 °C et liquide au-dessus. Pendant que la glace fond, le mélange bien remué reste à 0 °C.</p>
       <h4>Eau liquide et glace : l'expérience</h4>
       <p><strong>1.</strong> Je verse de l'eau dans une bouteille en plastique, sans la remplir.<br><strong>2.</strong> Je marque le niveau et je pèse la bouteille fermée.<br><strong>3.</strong> Je la mets au congélateur jusqu'au lendemain.<br><strong>4.</strong> Je regarde le niveau et je pèse encore.</p>
       <div class="exemple">La masse est la même. Mais le niveau est plus haut : la glace prend plus de place que l'eau liquide.</div>
@@ -218,7 +279,7 @@ COURS["sciences-ce2"] = {
       <h4>Les pièges</h4>
       <ul><li>Le sable et la farine coulent, mais ils sont solides. Chaque petit grain est un solide.</li><li>Ne mets jamais une bouteille en verre pleine d'eau au congélateur. Elle peut se casser.</li></ul>
       <h4>Ce que tu dois savoir faire</h4>
-      <ul><li>Dire si une matière est solide, liquide ou gazeuse.</li><li>Dessiner l'eau dans un verre penché.</li><li>Choisir le bon instrument de mesure.</li><li>Comparer la masse et le volume de l'eau et de la glace.</li></ul>`},
+      <ul><li>Dire si une matière est solide, liquide ou gazeuse.</li><li>Dessiner l'eau dans un verre penché.</li><li>Choisir le bon instrument de mesure.</li><li>Comparer la masse et le volume de l'eau et de la glace.</li><li>Comparer la température de l'eau liquide et de la glace.</li></ul>`},
     {id: "changements-etat-ce2", title: "Les changements d'état de l'eau", content: `
       <h4>L'eau change d'état</h4>
       <p>L'eau peut être solide (glace), liquide ou gazeuse (<strong>vapeur d'eau</strong>). Quand on la chauffe ou qu'on la refroidit, elle peut passer d'un état à un autre. C'est un <strong>changement d'état</strong>.</p>
@@ -299,6 +360,8 @@ COURS["sciences-ce2"] = {
       <h4>Fabriquer un objet</h4>
       <p><strong>1.</strong> Je dis à quoi il doit servir.<br><strong>2.</strong> Je dessine un <strong>schéma de montage</strong>.<br><strong>3.</strong> Je prépare le matériel et les outils.<br><strong>4.</strong> J'assemble les pièces dans l'ordre.<br><strong>5.</strong> J'essaie, puis j'améliore.</p>
       <div class="exemple">Un <strong>treuil</strong> sert à soulever une charge. Il a une manivelle, un axe et une ficelle qui s'enroule.</div>
+      <h4>À la maison et au travail</h4>
+      <p>Chaque activité a ses objets. Pour cuisiner : le couteau, le fouet, le four. Pour jardiner : la bêche, l'arrosoir. Un <strong>outil</strong> se tient à la main. Une <strong>machine</strong> utilise une énergie, comme l'électricité, et fait une partie du travail à notre place.</p>
       <h4>Des métiers et leurs outils</h4>
       <ul><li>Le menuisier ou la menuisière : scie, rabot, perceuse.</li><li>Le boulanger ou la boulangère : pétrin, four.</li><li>Le médecin : stéthoscope, thermomètre.</li><li>L'agriculteur ou l'agricultrice : tracteur, moissonneuse.</li></ul>
       <h4>Le piège</h4>
@@ -321,6 +384,9 @@ COURS["sciences-ce2"] = {
       <table><tr><th>Bons conducteurs</th><th>Isolants</th></tr>
         <tr><td>fer, cuivre, aluminium et les autres métaux</td><td>plastique, bois sec, verre, caoutchouc, carton</td></tr></table>
       <p>Un fil électrique a du cuivre à l'intérieur et du plastique autour. Le plastique nous protège.</p>
+      <h4>Fabriquer un jeu d'adresse</h4>
+      <p>Je relie une pile, une ampoule, un fil de fer tordu et une boucle en métal. Je dois faire passer la boucle le long du fil de fer sans le toucher. Si la boucle touche le fil de fer, le circuit se ferme et l'ampoule brille : perdu !</p>
+      <p>Je peux aussi éclairer une maison de poupée, avec un interrupteur. Ou fabriquer un quiz : la lampe brille quand je relie la question à la bonne réponse.</p>
       <h4>L'ampoule ne brille pas ?</h4>
       <p>Je vérifie : la pile est-elle usée ? L'ampoule est-elle bien vissée ou grillée ? Les fils touchent-ils bien les bornes ? L'interrupteur est-il fermé ?</p>
       <h4>Les dangers</h4>
@@ -348,20 +414,23 @@ COURS["sciences-ce2"] = {
       <h4>Déplacer ou dupliquer</h4>
       <p>Je sélectionne d'abord le texte avec la souris.</p>
       <ul><li><strong>Copier puis coller</strong> : le texte existe deux fois.</li><li><strong>Couper puis coller</strong> : le texte change de place.</li></ul>
+      <p>Pour <strong>supprimer</strong> un texte, je le sélectionne, puis j'appuie sur Retour arrière ou Suppr.</p>
       <h4>Le correcteur d'orthographe</h4>
       <p>Il souligne des mots qui semblent faux. Il propose une correction, mais c'est toi qui choisis.</p>
       <div class="exemple">« Le chien mange sa patté. » Le correcteur souligne « patté ». Il faut écrire « pâtée ».<br>« Il mange sont pain. » Le mot « sont » existe. Le correcteur peut ne rien dire. Il faut pourtant écrire « son pain ».</div>
+      <h4>D'autres usages</h4>
+      <ul><li><strong>Dessiner</strong> : un logiciel de dessin propose un pinceau, des formes, une gomme et des couleurs.</li><li><strong>Communiquer</strong> : on écrit un message avec une adresse, un objet et une formule de politesse.</li><li><strong>Rechercher</strong> : on tape deux ou trois mots précis dans un moteur de recherche pour enfants.</li></ul>
       <h4>Les pièges</h4>
       <ul><li>Si tu n'enregistres pas ton travail, tu peux le perdre.</li><li>Ne mets pas ton nom, ton adresse ou ton mot de passe sur Internet sans un adulte.</li></ul>
       <h4>Ce que tu dois savoir faire</h4>
-      <ul><li>Nommer les éléments d'un ordinateur et leur rôle.</li><li>Taper, corriger et mettre en forme un texte court.</li><li>Copier, couper et coller.</li><li>Enregistrer un fichier et le retrouver.</li></ul>`}
+      <ul><li>Nommer les éléments d'un ordinateur et leur rôle.</li><li>Taper, corriger et mettre en forme un texte court.</li><li>Copier, couper et coller.</li><li>Enregistrer un fichier et le retrouver.</li><li>Dire à quoi peut servir un ordinateur : écrire, dessiner, communiquer, rechercher.</li></ul>`}
   ],
   periods: [
-    {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["vivant-ce2","cycles-vie-ce2","vegetaux-ce2"]},
+    {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["demarche-ce2","vivant-ce2","cycles-vie-ce2","vegetaux-ce2"]},
     {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["corps-ce2","croissance-ce2","alimentation-ce2","sante-ce2"]},
     {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["matiere-ce2","changements-etat-ce2","eau-nature-ce2","air-ce2"]},
     {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["objets-ce2","electricite-ce2"]},
-    {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["alimentation-animaux-ce2","milieux-ce2","numerique-ce2"]},
-    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["vivant-ce2","cycles-vie-ce2","vegetaux-ce2","alimentation-animaux-ce2","milieux-ce2","corps-ce2","croissance-ce2","alimentation-ce2","sante-ce2","matiere-ce2","changements-etat-ce2","eau-nature-ce2","air-ce2","objets-ce2","electricite-ce2","numerique-ce2"]}
+    {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["alimentation-animaux-ce2","milieux-ce2","ecogestes-ce2","numerique-ce2"]},
+    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["demarche-ce2","vivant-ce2","cycles-vie-ce2","vegetaux-ce2","alimentation-animaux-ce2","milieux-ce2","ecogestes-ce2","corps-ce2","croissance-ce2","alimentation-ce2","sante-ce2","matiere-ce2","changements-etat-ce2","eau-nature-ce2","air-ce2","objets-ce2","electricite-ce2","numerique-ce2"]}
   ]
 };

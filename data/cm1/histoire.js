@@ -40,7 +40,9 @@ COURS["histoire-cm1"] = {
         <li>des images : les <strong>enluminures</strong>, petites peintures qui décorent les livres ;</li>
         <li>des objets retrouvés par les archéologues : outils, poteries, monnaies.</li>
       </ul>
-      <p>Il faut toujours se demander qui a fabriqué la source, quand et pourquoi. Un roman de chevalerie ou un film raconte une histoire inventée : ce n'est pas un récit historique.</p>
+      <p>Il faut toujours se demander <strong>qui</strong> a fabriqué la source, <strong>quand</strong> et <strong>pourquoi</strong>. Sur Internet aussi, vérifie qui a écrit la page et compare avec un livre ou le site d'un musée.</p>
+      <div class="regle"><strong>Récit historique</strong> : il raconte des faits vrais, appuyés sur des sources.<br><strong>Récit de fiction</strong> : il raconte une histoire inventée, comme un roman de chevalerie ou un film.</div>
+      <p>Une nouvelle fouille ou un texte retrouvé peut changer ce que l'on sait du passé.</p>
       <h4>Pièges fréquents</h4>
       <ul>
         <li>L'année 1250 est au XIII<sup>e</sup> siècle, pas au XII<sup>e</sup>.</li>
@@ -51,7 +53,8 @@ COURS["histoire-cm1"] = {
         <li>Placer le Moyen Âge (476 à 1492) sur une frise.</li>
         <li>Repérer sur cette frise les XI<sup>e</sup>, XII<sup>e</sup> et XIII<sup>e</sup> siècles.</li>
         <li>Trouver le siècle d'une année.</li>
-        <li>Citer plusieurs sources utiles à l'historien.</li>
+        <li>Citer plusieurs sources utiles à l'historien et dire si l'on peut leur faire confiance.</li>
+        <li>Distinguer un récit historique d'un récit de fiction.</li>
       </ul>`},
     {id: "seigneurie-chateau", title: "La seigneurie et le château", content: `
       <h4>Qu'est-ce qu'une seigneurie ?</h4>
@@ -254,6 +257,7 @@ COURS["histoire-cm1"] = {
     {id: "francois-ier", title: "François Ier, un roi mécène de la Renaissance", content: `
       <h4>Qui est François I<sup>er</sup> ?</h4>
       <p><strong>François I<sup>er</sup></strong> est roi de France de <strong>1515 à 1547</strong>. Il devient roi à vingt ans. La même année, il gagne la bataille de <strong>Marignan</strong>, en Italie.</p>
+      <p>La France est alors une <strong>monarchie</strong> : un pays dirigé par un roi. Quand le roi meurt, son fils aîné ou son plus proche parent homme lui succède.</p>
       <h4>Qu'est-ce que la Renaissance ?</h4>
       <p>La <strong>Renaissance</strong> est un grand mouvement artistique et intellectuel. Il naît en <strong>Italie</strong> au XV<sup>e</sup> siècle, puis se répand en Europe au XVI<sup>e</sup>.</p>
       <ul>
@@ -263,7 +267,7 @@ COURS["histoire-cm1"] = {
         <li>L'<strong>imprimerie</strong>, mise au point en Europe par Gutenberg vers 1450, fait circuler les livres et les idées.</li>
       </ul>
       <h4>Un roi mécène</h4>
-      <div class="regle">Un <strong>mécène</strong> est une personne riche ou puissante qui aide les artistes et les savants : elle les paie, les loge et leur commande des œuvres.</div>
+      <div class="regle">Un <strong>mécène</strong> est une personne riche ou puissante qui aide les artistes et les savants : elle les paie, les loge et leur commande des œuvres.<br>Un <strong>artiste</strong> crée des œuvres : peintures, sculptures, bâtiments, musique.</div>
       <p>Pendant ses guerres en Italie, François I<sup>er</sup> admire les palais et les œuvres de la Renaissance. Il invite des artistes italiens en France.</p>
       <h4>Léonard de Vinci en France</h4>
       <ul>
@@ -332,6 +336,13 @@ COURS["histoire-cm1"] = {
       <h4>Un règne très long</h4>
       <p><strong>Louis XIV</strong> règne de <strong>1643 à 1715</strong>. Il devient roi avant ses cinq ans. Sa mère, <strong>Anne d'Autriche</strong>, gouverne d'abord comme régente, avec le ministre Mazarin. Pendant son enfance, des nobles et des Parisiens se révoltent : c'est la Fronde. Louis XIV s'en souviendra.</p>
       <div class="exemple">Durée du règne : 1715 - 1643 = 72 ans. C'est le plus long de l'histoire de France.</div>
+      <h4>Trois rois sur la frise</h4>
+      <table><tr><th>Roi</th><th>Règne</th><th>Siècle</th><th>À retenir</th></tr>
+        <tr><td>François I<sup>er</sup></td><td>1515 à 1547</td><td>XVI<sup>e</sup></td><td>Roi mécène de la Renaissance</td></tr>
+        <tr><td>Henri IV</td><td>1589 à 1610</td><td>Fin du XVI<sup>e</sup>, début du XVII<sup>e</sup></td><td>Roi qui ramène la paix</td></tr>
+        <tr><td>Louis XIV</td><td>1643 à 1715</td><td>XVII<sup>e</sup>, début du XVIII<sup>e</sup></td><td>Roi au pouvoir absolu</td></tr>
+      </table>
+      <p>Ils ne se suivent pas directement : d'autres rois ont régné entre eux, comme Louis XIII, de 1610 à 1643.</p>
       <h4>La monarchie absolue</h4>
       <p>En <strong>1661</strong>, à la mort de Mazarin, le roi décide de gouverner sans Premier ministre.</p>
       <div class="regle">Dans une <strong>monarchie absolue</strong>, le roi a tous les pouvoirs : il fait les lois, gouverne, commande l'armée et rend la justice. Il dit tenir son pouvoir de Dieu : on parle de <strong>droit divin</strong>.</div>
@@ -366,7 +377,7 @@ COURS["histoire-cm1"] = {
       <p>Le palais et les guerres coûtent très cher. Le peuple paie de lourds impôts et souffre de famines, comme en 1693 et 1694.</p>
       <h4>Ce que tu dois savoir faire</h4>
       <ul>
-        <li>Situer le règne de Louis XIV sur une frise.</li>
+        <li>Situer sur une frise les règnes de François I<sup>er</sup>, Henri IV et Louis XIV, dans l'ordre.</li>
         <li>Définir la monarchie absolue.</li>
         <li>Expliquer, avec des exemples, comment Versailles montre le pouvoir du roi.</li>
         <li>Décrire le rôle des femmes à la Cour.</li>
@@ -450,7 +461,7 @@ COURS["histoire-cm1"] = {
       </ul>`},
     {id: "empires-coloniaux", title: "Les premiers empires coloniaux", content: `
       <h4>De l'exploration à la conquête</h4>
-      <p>Après 1492, des Européens s'emparent de terres en Amérique. Ils fondent des <strong>colonies</strong>.</p>
+      <p>Après 1492, des Européens s'emparent de terres en Amérique pour y prendre de l'or, de l'argent et des terres à cultiver. Ils fondent des <strong>colonies</strong>. C'est la première <strong>colonisation</strong>.</p>
       <div class="regle">Une <strong>colonie</strong> est un territoire conquis et dirigé par un pays étranger. Un <strong>empire colonial</strong> est l'ensemble des colonies d'un pays.</div>
       <h4>L'Amérique avant les Européens</h4>
       <p>De nombreux peuples <strong>amérindiens</strong> vivent sur ce continent. Certains ont bâti de grands États :</p>

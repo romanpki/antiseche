@@ -8,7 +8,7 @@ COURS["francais"] = {
   cardClass: "francais",
   themeClass: "francais-theme",
   badgeClass: "badge-cm2-f",
-  desc: "Grammaire · Conjugaison · Orthographe · Vocabulaire · Lecture et écriture",
+  desc: "Grammaire · Conjugaison · Orthographe et vocabulaire · Littérature · Écriture",
   themes: [
     {id: "phrases", title: "Types et formes de phrases", content: `
 <h4>Reconnaître une phrase</h4>
@@ -62,11 +62,11 @@ COURS["francais"] = {
 <tr><td>de cause</td><td>pourquoi ? à cause de quoi ?</td><td>La route est fermée <strong>à cause de la neige</strong>.</td></tr></table>
 <p>Un CC peut être un groupe avec préposition (<em>dans la cour</em>), un groupe nominal (<em>la nuit</em>) ou un adverbe (<em>ici, demain</em>).</p>
 <h4>Les manipulations pour analyser</h4>
-<ul><li><strong>Supprimer</strong> : si la phrase reste correcte, c'est souvent un CC.</li>
+<ul><li><strong>Supprimer</strong> (effacement) : si la phrase reste correcte, c'est souvent un CC.</li>
 <li><strong>Déplacer</strong> : un CC peut souvent passer au début de la phrase.</li>
-<li><strong>Remplacer</strong> : un sujet se remplace par il, elle, ils, elles.</li>
+<li><strong>Remplacer</strong> (substitution) : un sujet se remplace par il, elle, ils, elles.</li>
 <li><strong>Encadrer</strong> : « C'est… qui » pour le sujet, « ne… pas » pour le verbe.</li>
-<li><strong>Ajouter</strong> : on enrichit la phrase avec un nouveau groupe.</li></ul>
+<li><strong>Ajouter</strong> (addition) : on enrichit la phrase avec un nouveau groupe.</li></ul>
 <div class="exemple">Analyse : « À midi, le facteur apporte un colis. »<br>Verbe : apporte (le facteur <em>n'</em>apporte <em>pas</em>).<br>Sujet : le facteur (<em>c'est</em> le facteur <em>qui</em> apporte).<br>« À midi » se déplace et se supprime : CC de temps.<br>« un colis » ne se supprime pas bien et ne se déplace pas : complément d'objet, dans le groupe verbal.</div>
 <div class="regle">🔑 Piège : la même suite de mots peut avoir deux fonctions. <em><strong>La nuit</strong> tombe</em> (sujet) mais <em>Il travaille <strong>la nuit</strong></em> (CC de temps). Fais toujours les tests.</div>
 <h4>Ce que tu dois savoir faire</h4>
@@ -107,6 +107,11 @@ COURS["francais"] = {
 <h4>Nature et fonction</h4>
 <p>La <strong>nature</strong> (ou classe grammaticale) est la carte d'identité du mot. On la trouve dans le dictionnaire. La <strong>fonction</strong> est le rôle du mot ou du groupe dans une phrase précise. Elle change d'une phrase à l'autre.</p>
 <div class="exemple">« <strong>Le voilier</strong> avance. » et « J'admire <strong>le voilier</strong>. »<br>Nature : un groupe nominal dans les deux cas.<br>Fonction : sujet dans la première phrase, COD dans la seconde.</div>
+<p>Un <strong>groupe</strong> aussi a une nature. C'est son premier mot ou son mot principal qui la donne :</p>
+<table><tr><th>Nature du groupe</th><th>Exemple</th><th>Fonctions possibles</th></tr>
+<tr><td>groupe nominal</td><td>le voilier blanc</td><td>sujet, COD, attribut, CC</td></tr>
+<tr><td>groupe nominal prépositionnel (commence par une préposition)</td><td>dans le port, à sa voisine, de bois</td><td>CC, COI, complément du nom</td></tr></table>
+<p>Un mot seul peut remplir une fonction : un pronom peut être sujet, un adverbe peut être CC, un adjectif peut être épithète ou attribut.</p>
 <h4>Les classes variables</h4>
 <table><tr><th>Classe</th><th>Rôle</th><th>Exemples</th></tr>
 <tr><td>Nom commun, nom propre</td><td>désigne un être, une chose, une idée, un lieu</td><td>rivière, courage, Lyon</td></tr>
@@ -167,7 +172,7 @@ COURS["francais"] = {
 <h4>Les expansions du nom</h4>
 <p>On enrichit le nom avec des <strong>expansions</strong>. Elles sont facultatives et donnent des précisions.</p>
 <ul><li>L'<strong>épithète</strong> est un adjectif placé juste à côté du nom : <em>une <strong>petite</strong> maison <strong>blanche</strong></em>.</li>
-<li>Le <strong>complément du nom</strong> est un groupe introduit par une préposition (de, à, en, sans, pour…) : <em>une maison <strong>de pêcheur</strong>, une tarte <strong>aux pommes</strong>, une bague <strong>en or</strong></em>.</li></ul>
+<li>Le <strong>complément du nom</strong> est un <strong>groupe nominal prépositionnel</strong> : il est introduit par une préposition (de, à, en, sans, pour…) : <em>une maison <strong>de pêcheur</strong>, une tarte <strong>aux pommes</strong>, une bague <strong>en or</strong></em>.</li></ul>
 <div class="exemple">« les vieux volets bleus de la maison »<br>Nom noyau : volets. Épithètes : vieux, bleus. Complément du nom : de la maison.</div>
 <h4>Épithète ou attribut ?</h4>
 <p>L'épithète est <strong>dans le groupe nominal</strong>. L'attribut du sujet est <strong>séparé du nom par un verbe d'état</strong>.</p>
@@ -243,14 +248,26 @@ COURS["francais"] = {
 <p>Souvent l'infinitif + <strong>-ai, -as, -a, -ons, -ez, -ont</strong> : <em>je chanterai, tu finiras, il dira, nous prendrons</em>. Certains radicaux changent :</p>
 <ul><li>être : je serai. avoir : j'aurai. aller : j'irai. faire : je ferai.</li>
 <li>venir : je viendrai. pouvoir : je pourrai. voir : je verrai. vouloir : je voudrai.</li></ul>
-<h4>Les verbes dont le radical change</h4>
+<h4>Marque de temps et marque de personne</h4>
+<table><tr><th>Temps</th><th>Marque de temps</th><th>Exemple découpé</th></tr>
+<tr><td>présent</td><td>aucune</td><td>nous chant-ons</td></tr>
+<tr><td>imparfait</td><td>-ai- ou -i-</td><td>tu chant-ai-s, vous chant-i-ez</td></tr>
+<tr><td>futur</td><td>-r-</td><td>tu chante-r-as, nous fini-r-ons</td></tr></table>
+<h4>Les verbes du 1er groupe dont le radical change</h4>
 <table><tr><th>Verbes</th><th>Règle</th><th>Exemples</th></tr>
 <tr><td>en -cer</td><td>ç devant a et o</td><td>nous lançons, il lançait</td></tr>
 <tr><td>en -ger</td><td>ge devant a et o</td><td>nous nageons, il nageait</td></tr>
 <tr><td>en -yer</td><td>y devient i devant un e muet</td><td>il essuie, il essuiera, nous essuyons</td></tr>
 <tr><td>en -eler, -eter</td><td>è, ou double consonne pour appeler, jeter et leur famille</td><td>il gèle, il achète, il appelle, il jette</td></tr>
-<tr><td>e ou é avant la dernière syllabe</td><td>è devant une syllabe muette</td><td>lever : il lève ; espérer : il espère</td></tr></table>
-<p>Pour les verbes en -ayer, les deux formes sont correctes : <em>il paie, il paye</em>.</p>
+<tr><td>e ou é dans l'avant-dernière syllabe</td><td>è devant une syllabe muette</td><td>lever : il lève ; espérer : il espère</td></tr></table>
+<p>Pour les verbes en -ayer, les deux formes sont correctes : <em>il paie, il paye</em>. Au futur, <em>il espérera</em> et <em>il espèrera</em> sont admis.</p>
+<h4>Les verbes du 3e groupe dont le radical change</h4>
+<table><tr><th>Verbe</th><th>Radicaux au présent</th><th>Radical du futur</th></tr>
+<tr><td>venir</td><td>vien- (je viens), ven- (nous venons), vienn- (ils viennent)</td><td>viend-</td></tr>
+<tr><td>prendre</td><td>prend- (je prends), pren- (nous prenons), prenn- (ils prennent)</td><td>prend-</td></tr>
+<tr><td>pouvoir</td><td>peu- (je peux), pouv- (nous pouvons), peuv- (ils peuvent)</td><td>pour-</td></tr>
+<tr><td>vouloir</td><td>veu- (je veux), voul- (nous voulons), veul- (ils veulent)</td><td>voud-</td></tr>
+<tr><td>voir</td><td>voi- (je vois), voy- (nous voyons)</td><td>ver-</td></tr></table>
 <div class="regle">🔑 Pièges fréquents :<br>1. N'oublie pas le e des verbes en -er au futur : <em>je cri<strong>e</strong>rai, il jou<strong>e</strong>ra</em>.<br>2. À l'imparfait, « crier » a deux i avec nous et vous : <em>nous cr<strong>ii</strong>ons</em>. Le premier i vient du radical, le second de la terminaison.<br>3. « je » + futur = -rai. Essaie avec « nous » : <em>nous chanterons</em>, donc <em>je chanterai</em>.</div>
 <h4>Ce que tu dois savoir faire</h4>
 <ul><li>Conjuguer ces verbes aux trois temps, à toutes les personnes.</li><li>Séparer le radical et la terminaison.</li><li>Écrire les verbes dont le radical change.</li></ul>`},
@@ -277,6 +294,18 @@ COURS["francais"] = {
 <li>Prennent <strong>être</strong> : aller, venir, arriver, partir, entrer, rester, tomber, naître, mourir, devenir, revenir.</li>
 <li>Prennent aussi <strong>être</strong> tous les verbes avec « se » : <em>elle s'est levée</em>.</li>
 <li>Certains verbes changent selon le sens : <em>il <strong>est</strong> monté au grenier, il <strong>a</strong> monté la valise</em>.</li></ul>
+<h4>Tous les verbes à savoir au plus-que-parfait</h4>
+<table><tr><th>Verbe</th><th>je, j'</th><th>ils, elles</th></tr>
+<tr><td>être</td><td>avais été</td><td>avaient été</td></tr>
+<tr><td>avoir</td><td>avais eu</td><td>avaient eu</td></tr>
+<tr><td>chanter</td><td>avais chanté</td><td>avaient chanté</td></tr>
+<tr><td>faire</td><td>avais fait</td><td>avaient fait</td></tr>
+<tr><td>dire</td><td>avais dit</td><td>avaient dit</td></tr>
+<tr><td>venir</td><td>étais venu(e)</td><td>étaient venus, étaient venues</td></tr>
+<tr><td>pouvoir</td><td>avais pu</td><td>avaient pu</td></tr>
+<tr><td>voir</td><td>avais vu</td><td>avaient vu</td></tr>
+<tr><td>vouloir</td><td>avais voulu</td><td>avaient voulu</td></tr>
+<tr><td>prendre</td><td>avais pris</td><td>avaient pris</td></tr></table>
 <h4>Quand utiliser le plus-que-parfait ?</h4>
 <p>Il exprime une action passée qui a eu lieu <strong>avant une autre action passée</strong>.</p>
 <div class="exemple">« Quand nous sommes arrivés, le train <strong>était parti</strong>. »<br>D'abord le train part, ensuite nous arrivons.</div>
@@ -318,38 +347,34 @@ COURS["francais"] = {
 <div class="regle">🔑 Pièges fréquents :<br>1. Pas de t avec « il » au 1er groupe : <em>il chanta</em>.<br>2. « Nous » et « vous » prennent un accent circonflexe : <em>nous chantâmes, vous finîtes</em>.<br>3. « je chantai » (passé simple) et « je chantais » (imparfait) se ressemblent. Remplace « je » par « il » : <em>il chanta</em> ou <em>il chantait</em>.<br>4. Au 2e groupe, « il finit » s'écrit pareil au présent et au passé simple. Le contexte te renseigne.<br>5. Les verbes en -cer et -ger gardent leur son : <em>il lan<strong>ç</strong>a, il man<strong>ge</strong>a</em>, mais <em>ils lancèrent, ils mangèrent</em>.</div>
 <h4>Ce que tu dois savoir faire</h4>
 <ul><li>Reconnaître un verbe au passé simple et retrouver son infinitif.</li><li>Conjuguer être, avoir, les verbes des 1er et 2e groupes et les verbes du tableau.</li><li>Écrire un court récit au passé simple et à l'imparfait.</li></ul>`},
-    {id: "valeurs-temps", title: "Valeurs des temps", content: `
-<h4>Le temps qui passe et le temps du verbe</h4>
-<p>Quand on parle, on se place par rapport au moment présent : avant (<strong>passé</strong>), maintenant (<strong>présent</strong>), après (<strong>futur</strong>). Mais un même temps de conjugaison peut servir à plusieurs choses. On appelle cela les <strong>valeurs</strong> d'un temps.</p>
-<h4>Les temps du discours</h4>
-<p>On est dans le <strong>discours</strong> quand quelqu'un s'adresse à quelqu'un : conversation, dialogue, lettre, message. On y trouve je, tu, aujourd'hui, hier, demain. Les temps principaux sont le présent, le passé composé et le futur.</p>
-<div class="exemple">« Hier, j'<strong>ai planté</strong> des tomates. Aujourd'hui, je les <strong>arrose</strong>. Cet été, nous les <strong>mangerons</strong>. »</div>
-<h4>Les valeurs du présent</h4>
-<table><tr><th>Valeur</th><th>Exemple</th></tr>
-<tr><td>action qui se passe maintenant</td><td>Chut, le bébé dort.</td></tr>
-<tr><td>habitude</td><td>Le mardi, je nage.</td></tr>
-<tr><td>vérité générale, toujours vraie</td><td>L'eau bout à 100 °C au niveau de la mer.</td></tr>
-<tr><td>passé très proche</td><td>Il sort à l'instant.</td></tr>
-<tr><td>futur proche</td><td>Je pars demain.</td></tr></table>
-<h4>Les temps du récit</h4>
-<p>Dans un <strong>récit au passé</strong>, on raconte une histoire terminée. On y trouve souvent il ou elle, ce jour-là, la veille, le lendemain. Chaque temps a son rôle.</p>
-<table><tr><th>Temps</th><th>Rôle</th><th>Exemple</th></tr>
-<tr><td>imparfait</td><td>décor, description, habitude, action qui dure</td><td>La mer était calme. Chaque soir, le gardien allumait le phare.</td></tr>
-<tr><td>passé simple</td><td>action principale, souvent soudaine ou limitée dans le temps</td><td>Tout à coup, la lampe s'éteignit.</td></tr>
-<tr><td>plus-que-parfait</td><td>action qui a eu lieu avant une autre action passée</td><td>Le gardien avait oublié l'huile.</td></tr></table>
-<div class="exemple">« Il <strong>pleuvait</strong> (décor). Une vieille femme <strong>marchait</strong> (action qui dure) sur le chemin. Soudain, elle <strong>aperçut</strong> (action soudaine) une bourse que quelqu'un <strong>avait perdue</strong> (action d'avant). »</div>
-<p>Image utile : l'imparfait peint le décor, le passé simple fait avancer l'histoire.</p>
-<h4>Un récit peut utiliser d'autres temps</h4>
-<ul><li>Le passé composé remplace souvent le passé simple à l'oral et dans beaucoup de textes d'aujourd'hui : <em>Soudain, la lampe s'est éteinte.</em></li>
-<li>Dans un récit au passé, les dialogues sont au présent, au passé composé ou au futur, car un personnage parle : <em>Le gardien cria : « Qui est là ? »</em></li></ul>
-<h4>Méthode : choisir entre imparfait et passé simple</h4>
-<ul><li>1. Je me demande : est-ce le décor, une habitude, une action en cours ? J'écris l'imparfait.</li>
+    {id: "valeurs-temps", title: "Choisir les temps dans un récit", content: `
+<h4>Pourquoi choisir ?</h4>
+<p>Quand tu racontes une histoire au passé, tu emploies plusieurs temps. Bien les choisir rend ton texte <strong>cohérent</strong> : le lecteur comprend ce qui se passe, et dans quel ordre. Cette leçon t'aide à utiliser les temps appris au CM1 et au CM2. Tu étudieras les « valeurs des temps » en sixième.</p>
+<h4>Trois temps pour raconter au passé</h4>
+<table><tr><th>Temps</th><th>Ce qu'il raconte</th><th>Exemple</th></tr>
+<tr><td>imparfait</td><td>le décor, une description, une habitude, une action qui dure</td><td>La mer était calme. Chaque soir, le gardien allumait le phare.</td></tr>
+<tr><td>passé simple</td><td>une action qui fait avancer l'histoire</td><td>Tout à coup, la lampe s'éteignit.</td></tr>
+<tr><td>plus-que-parfait</td><td>une action qui a eu lieu avant une autre action passée</td><td>Le gardien avait oublié l'huile.</td></tr></table>
+<div class="exemple">« Il <strong>pleuvait</strong> (décor). Une vieille femme <strong>marchait</strong> (action qui dure) sur le chemin. Soudain, elle <strong>trouva</strong> (action nouvelle) une bourse que quelqu'un <strong>avait perdue</strong> (action d'avant). »</div>
+<p>Image utile : l'imparfait peint le décor, le passé simple fait avancer l'histoire, le plus-que-parfait revient en arrière.</p>
+<h4>Et le passé composé ?</h4>
+<p>À l'oral, et dans beaucoup de textes d'aujourd'hui, il remplace le passé simple : <em>Soudain, la lampe s'est éteinte.</em> Choisis l'un ou l'autre pour raconter, et garde-le.</p>
+<h4>Dans un dialogue</h4>
+<p>Quand un personnage parle, il emploie les temps de la conversation : présent, passé composé, futur.</p>
+<div class="exemple">Le gardien cria : « Qui est là ? J'ai entendu un bruit ! »</div>
+<h4>Méthode : imparfait ou passé simple ?</h4>
+<ul><li>1. Est-ce le décor, une habitude, une action en cours ? J'écris l'imparfait.</li>
 <li>2. Est-ce une action nouvelle qui fait avancer l'histoire ? J'écris le passé simple.</li>
-<li>3. Je cherche des indices. « Chaque jour, souvent, d'habitude » appellent l'imparfait. « Soudain, tout à coup, alors, enfin » appellent souvent le passé simple.</li></ul>
-<div class="exemple">« Les villageois (dormir) quand la cloche (sonner). »<br>dormir : action en cours, imparfait. sonner : action soudaine, passé simple.<br>Réponse : Les villageois <strong>dormaient</strong> quand la cloche <strong>sonna</strong>.</div>
-<div class="regle">🔑 Piège : ne mélange pas les temps sans raison. Si ton récit commence au passé simple et à l'imparfait, garde ces temps jusqu'au bout, sauf dans les dialogues.</div>
+<li>3. Je cherche des indices. « Chaque jour, souvent, d'habitude » appellent l'imparfait. « Soudain, tout à coup » appellent souvent le passé simple.</li></ul>
+<div class="exemple">« Les villageois (dormir) quand la cloche (sonner). »<br>dormir : action en cours, imparfait. sonner : action nouvelle, passé simple.<br>Réponse : Les villageois <strong>dormaient</strong> quand la cloche <strong>sonna</strong>.</div>
+<h4>Méthode : quand employer le plus-que-parfait ?</h4>
+<p>Je range les actions dans l'ordre où elles se sont passées. Celle qui s'est passée avant les autres se met au plus-que-parfait.</p>
+<div class="exemple">« Elle ouvrit le coffre que son grand-père (cacher). »<br>Ordre : d'abord le grand-père cache le coffre, ensuite elle l'ouvre.<br>Réponse : le coffre que son grand-père <strong>avait caché</strong>.</div>
+<h4>Écrire un petit récit</h4>
+<div class="exemple">La forêt <strong>dormait</strong>. Un renard <strong>cherchait</strong> son repas. Il n'<strong>avait</strong> rien <strong>mangé</strong> depuis la veille. Soudain, une branche <strong>craqua</strong>. Le renard <strong>leva</strong> la tête et <strong>disparut</strong> dans les fougères.</div>
+<div class="regle">🔑 Pièges fréquents :<br>1. Ne passe pas du passé au présent sans raison.<br>2. Ne mélange pas passé simple et passé composé pour raconter, sauf dans les dialogues.<br>3. Une suite d'actions ne se raconte pas à l'imparfait : <em>il entra, s'assit et parla</em>.</div>
 <h4>Ce que tu dois savoir faire</h4>
-<ul><li>Dire si un texte est un discours ou un récit au passé.</li><li>Expliquer pourquoi un verbe est à l'imparfait, au passé simple ou au plus-que-parfait.</li><li>Reconnaître quelques valeurs du présent.</li></ul>`},
+<ul><li>Repérer les temps d'un récit au passé et retrouver les infinitifs.</li><li>Choisir entre imparfait, passé simple et plus-que-parfait.</li><li>Écrire un court récit en gardant les mêmes temps.</li></ul>`},
     {id: "accord-sujet", title: "Accord du verbe et de l'attribut", content: `
 <h4>La règle principale</h4>
 <p>Le verbe s'accorde avec son <strong>sujet</strong>, en personne (1re, 2e, 3e) et en nombre (singulier, pluriel). À un temps composé, c'est l'auxiliaire qui s'accorde : <em>Les invités <strong>ont</strong> dansé.</em></p>
@@ -446,8 +471,7 @@ COURS["francais"] = {
 <tr><td>quel(s), quelle(s) / qu'elle(s)</td><td>qu'elle devient « qu'il »</td><td><strong>Quelle</strong> chance <strong>qu'elle</strong> soit là !</td></tr>
 <tr><td>quand / quant / qu'en</td><td>quand devient « lorsque » ; quant est suivi de à ; qu'en = que + en</td><td><strong>Quand</strong> pars-tu ? <strong>Qu'en</strong> dis-tu ? <strong>Quant</strong> à moi, je reste.</td></tr></table>
 <h4>Le cas de « tout »</h4>
-<ul><li>Devant un nom, il s'accorde : <em>tout le jour, toute la nuit, tous les jours, toutes les nuits</em>.</li>
-<li>Quand il veut dire « tout à fait », il est adverbe : <em>Ils sont <strong>tout</strong> contents.</em> Il s'accorde seulement devant un adjectif féminin qui commence par une consonne ou un h aspiré : <em>Elles sont <strong>toutes</strong> contentes.</em></li></ul>
+<p>Dans un groupe nominal, il s'accorde avec le nom : <em>tout le jour, toute la nuit, tous les jours, toutes les nuits</em>.</p>
 <div class="exemple">« Il (a/à) perdu (ses/ces) gants ; il ne (se/ce) souvient plus (où/ou). »<br>Il avait perdu : <strong>a</strong>. Les siens : <strong>ses</strong>. Je me souviens : <strong>se</strong>. Un lieu : <strong>où</strong>.</div>
 <div class="regle">🔑 Ne choisis jamais au hasard. À la relecture, fais le test de remplacement pour chaque homophone.</div>
 <h4>Ce que tu dois savoir faire</h4>
@@ -513,10 +537,10 @@ COURS["francais"] = {
 <tr><td>-eux, -al, -ique</td><td>adjectif</td><td>courageux, régional, magique</td></tr>
 <tr><td>-ment</td><td>adverbe de manière</td><td>calmement</td></tr>
 <tr><td>-ette, -eau, -on</td><td>diminutif : plus petit</td><td>maisonnette, renardeau, ourson</td></tr></table>
-<h4>Mots composés et racines anciennes</h4>
+<h4>Mots composés et éléments des mots savants</h4>
 <ul><li>Un <strong>mot composé</strong> assemble deux mots : <em>porte-clés, arc-en-ciel, pomme de terre</em>.</li>
-<li>Beaucoup de mots viennent du latin et du grec. Connaître ces <strong>racines</strong> aide à comprendre les mots des sciences et de l'histoire.</li></ul>
-<table><tr><th>Racine</th><th>Sens</th><th>Exemples</th></tr>
+<li>Certains <strong>éléments</strong> reviennent dans beaucoup de mots des sciences, de la géographie ou de l'histoire. Les connaître aide à comprendre un mot inconnu.</li></ul>
+<table><tr><th>Élément</th><th>Sens</th><th>Exemples</th></tr>
 <tr><td>bio</td><td>vie</td><td>biologie, biographie</td></tr>
 <tr><td>graph</td><td>écrire</td><td>orthographe, graphique</td></tr>
 <tr><td>télé</td><td>loin</td><td>téléphone, télescope</td></tr>
@@ -547,7 +571,7 @@ COURS["francais"] = {
 <tr><td>Synonymes</td><td>sens proche, même classe</td><td>courageux, brave, vaillant</td></tr>
 <tr><td>Antonymes</td><td>sens contraire, même classe</td><td>généreux, avare ; possible, impossible</td></tr>
 <tr><td>Homonymes</td><td>même prononciation, sens différents</td><td>vert, verre, vers, ver ; mer, mère, maire</td></tr>
-<tr><td>Mot générique et mots particuliers</td><td>une étiquette qui regroupe</td><td>outil : marteau, scie, tournevis</td></tr>
+<tr><td>Mot générique (hyperonyme) et mots particuliers (hyponymes)</td><td>une étiquette qui regroupe</td><td>outil : marteau, scie, tournevis</td></tr>
 <tr><td>Champ lexical</td><td>mots qui parlent du même thème</td><td>la mer : vague, marée, voile, naviguer, salé</td></tr></table>
 <p>Deux synonymes ne sont pas toujours interchangeables. Le sens peut être plus ou moins fort : <em>content, heureux, ravi</em>. Et le synonyme dépend du contexte : une boisson <em>fraîche</em> est froide, mais une nouvelle <em>fraîche</em> est récente.</p>
 <h4>Les registres de langue</h4>
@@ -575,6 +599,8 @@ COURS["francais"] = {
 <div class="exemple">« La fermière rentra, posa son parapluie trempé et se frotta les mains près du poêle. »<br>Explicite : elle a un parapluie.<br>Implicite : il pleut (parapluie trempé) et il fait froid (elle se réchauffe les mains).</div>
 <h4>Suivre les personnages et les liens</h4>
 <p>Cherche qui se cache derrière les pronoms et les autres mots : <em>le roi, il, ce vieil homme, le souverain</em> peuvent désigner la même personne. Repère aussi les mots de liaison : <em>d'abord, ensuite, enfin</em> (ordre), <em>car, parce que</em> (cause), <em>donc</em> (conséquence), <em>mais, pourtant</em> (opposition).</p>
+<h4>Restituer l'essentiel : exemple</h4>
+<div class="exemple">Texte : « Le vieux pêcheur remonta son filet, vide encore. Il soupira, compta ses pièces, puis décrocha du mur la montre de son père et partit vers la ville. »<br>L'essentiel : un pêcheur pauvre, qui ne prend plus de poisson, part sans doute vendre la montre de son père.<br>C'est écrit : le filet est vide, il compte ses pièces. C'est à deviner : il manque d'argent et il va vendre la montre, même si cela le rend triste (il soupire).</div>
 <h4>Les grands genres littéraires</h4>
 <table><tr><th>Genre</th><th>Comment le reconnaître</th></tr>
 <tr><td>Conte</td><td>récit dans un temps lointain (« Il était une fois »), héros, épreuves, souvent de la magie</td></tr>
@@ -597,6 +623,8 @@ COURS["francais"] = {
 <div class="exemple">Document 1, un récit : « Le berger conduisit ses bêtes vers les hauteurs dès les premiers jours de juin. »<br>Document 2, un texte documentaire : « En été, l'herbe des vallées sèche, mais celle des montagnes reste verte. »<br>Question : pourquoi le berger monte-t-il ? Réponse en réunissant les deux : pour que ses bêtes trouvent de l'herbe verte en été.</div>
 <h4>Répondre à une question sur un texte</h4>
 <p>Fais une phrase complète, reprends les mots de la question, et <strong>justifie</strong> : « Je le sais car le texte dit que… ». Tu peux aussi donner ton avis, en l'expliquant, et relier le texte à un autre livre, à un film ou à ce que tu as vécu.</p>
+<h4>Lire à voix haute</h4>
+<p>Je prépare : je marque les pauses aux signes de ponctuation et entre les groupes de mots, et je repère les <strong>liaisons</strong> (<em>les‿oiseaux, ils‿arrivent</em>). Je change ma voix pour les dialogues, je varie le rythme et le volume. Objectif en fin d'année : environ 120 mots par minute.</p>
 <div class="regle">🔑 Pièges : ne réponds pas de mémoire, retourne dans le texte. N'invente pas : une inférence s'appuie toujours sur un indice.</div>
 <h4>Ce que tu dois savoir faire</h4>
 <ul><li>Raconter l'essentiel d'un texte.</li><li>Trouver une information explicite et une information implicite.</li><li>Reconnaître un genre et dire pourquoi.</li><li>Combiner les informations de plusieurs documents.</li></ul>`},
@@ -624,6 +652,9 @@ COURS["francais"] = {
 <li><strong>Décrire</strong> : je choisis un ordre (de haut en bas, du plus près au plus loin). J'utilise des adjectifs, des compléments du nom et les cinq sens.</li>
 <li><strong>Faire parler</strong> : deux-points, guillemets, un tiret et une nouvelle ligne quand la personne qui parle change, et un verbe de parole précis : <em>murmurer, répondre, s'écrier, demander</em>.</li></ul>
 <div class="exemple">Le capitaine pointa l'horizon et s'écria :<br>« Terre !<br>– Où donc ? demanda le mousse.<br>– Là-bas, derrière la brume. »</div>
+<h4>Imaginer une suite enrichie</h4>
+<p>Je garde les personnages, le narrateur et les temps du texte. J'ajoute un court passage de <strong>description</strong> ou de <strong>dialogue</strong>, sans oublier de faire avancer l'histoire.</p>
+<div class="exemple">Début donné : « Zoé poussa la porte du grenier. »<br>Suite : « Une odeur de poussière flottait entre les malles grises. Soudain, une petite voix murmura :<br>– Enfin, tu es venue !<br>Zoé recula d'un pas. »</div>
 <h4>Expliquer et donner son avis</h4>
 <p>Pour donner ton avis, suis ce plan : je dis ce que je pense, je donne une raison, je l'appuie sur un exemple ou un document, je nuance.</p>
 <div class="exemple">« <strong>À mon avis</strong>, le loup du conte n'est pas vraiment méchant. <strong>En effet</strong>, le texte dit qu'il n'a rien mangé depuis dix jours. <strong>Cependant</strong>, il ment aux chevreaux. <strong>C'est pourquoi</strong> on se méfie de lui. »</div>
@@ -641,6 +672,139 @@ COURS["francais"] = {
 <p>Pour copier vite et sans faute, lis un groupe de mots entier, retiens-le, écris-le sans regarder, puis vérifie.</p>
 <h4>Ce que tu dois savoir faire</h4>
 <ul><li>Utiliser un brouillon.</li><li>Écrire une description, un dialogue, une explication, un avis.</li><li>Résumer une leçon.</li><li>Corriger et enrichir ton texte.</li></ul>`},
+    {id: "culture-litteraire", title: "Personnages, mondes et valeurs", content: `
+<h4>Lire en se posant des questions</h4>
+<p>Au cours moyen, les lectures suivent de grands thèmes : les héros, le merveilleux et l'étrange, les autres vies, la morale, la poésie, la découverte de soi. Au CM2, tu compares les œuvres et tu justifies ton avis.</p>
+<h4>Qu'est-ce qui fait un héros ?</h4>
+<p>Le mot « héros » a deux sens : le <strong>personnage principal</strong> d'une histoire, et une personne <strong>admirée</strong> pour son courage. Un personnage principal peut donc n'avoir rien d'extraordinaire.</p>
+<table><tr><th>Œuvre</th><th>Personnage</th><th>Force</th><th>Fragilité</th></tr>
+<tr><td>L'Odyssée, épopée attribuée à Homère (Antiquité)</td><td>Ulysse</td><td>ruse, persévérance</td><td>orgueil</td></tr>
+<tr><td>Le Roman de Renart (Moyen Âge)</td><td>Renart, le goupil</td><td>intelligence, parole habile</td><td>il ment et trompe</td></tr>
+<tr><td>Les Misérables, roman de Victor Hugo (1862)</td><td>Cosette</td><td>douceur, patience</td><td>enfant pauvre et maltraitée</td></tr></table>
+<p>Une <strong>épopée</strong> est un long récit ancien, souvent en vers, qui raconte les exploits d'un héros.</p>
+<div class="exemple">Prisonnier du Cyclope Polyphème, Ulysse lui dit qu'il s'appelle « Personne ». Blessé, le Cyclope crie que « Personne » lui fait du mal : aucun voisin ne vient l'aider. Ulysse gagne par la ruse, pas par la force. Mais ensuite, par orgueil, il crie son vrai nom, et il en sera puni.</div>
+<h4>Merveilleux ou étrange ?</h4>
+<ul><li>Dans le <strong>merveilleux</strong>, la magie fait partie du monde du récit. Personne ne s'en étonne. C'est le monde des contes.</li>
+<li>Dans l'<strong>étrange</strong>, un événement inexplicable trouble un monde ordinaire. Le personnage et le lecteur hésitent : rêve, erreur ou mystère ?</li></ul>
+<p>Repère les mots qui créent le doute ou la peur : <em>il lui sembla que, peut-être, une ombre, un murmure</em>.</p>
+<h4>Entrer dans une autre vie</h4>
+<p>Tu peux <strong>t'identifier</strong> à un personnage, ou prendre tes distances. Demande-toi : qu'aurais-je fait à sa place, à son époque ? Ressentir ce que vit un autre, c'est l'<strong>empathie</strong>.</p>
+<h4>Comprendre et discuter la morale</h4>
+<p>La morale est parfois <strong>explicite</strong> (écrite), parfois <strong>implicite</strong> (à trouver). Les récits interrogent des valeurs : justice, liberté, tolérance, respect des différences, protection de l'environnement.</p>
+<ul><li>1. Que fait le personnage, et pourquoi ?</li>
+<li>2. Quelles sont les conséquences, pour lui et pour les autres ?</li>
+<li>3. Quelle valeur est respectée ou oubliée ?</li>
+<li>4. Suis-je d'accord ? Je justifie.</li></ul>
+<div class="exemple">Dans « La Cigale et la Fourmi » de La Fontaine, la fourmi refuse d'aider la cigale affamée. On peut y voir un conseil : il faut être prévoyant. On peut aussi penser que la fourmi manque de générosité. Les deux avis se défendent avec le texte.</div>
+<h4>Se construire au contact des autres</h4>
+<p>Un personnage évolue au fil des rencontres, des conflits et des choix. Dans <em>La Belle et la Bête</em>, conte de Jeanne-Marie Leprince de Beaumont, Belle apprend à voir la bonté derrière une apparence effrayante.</p>
+<h4>Relier les œuvres</h4>
+<p>Compare avec un autre livre, un film, un tableau : même thème ? même type de héros ? même fin ?</p>
+<div class="exemple">« Ulysse et Renart sont tous deux rusés. Mais Ulysse ruse pour sauver ses compagnons et rentrer chez lui, alors que Renart ruse souvent pour voler de la nourriture. »</div>
+<div class="regle">🔑 Pièges fréquents :<br>1. Ne juge pas un personnage sans citer une de ses actions.<br>2. Ne confonds pas le résumé (ce qui arrive) et l'interprétation (ce que cela veut dire).<br>3. Merveilleux ne veut pas dire ici « très beau », mais « où la magie est normale ».</div>
+<h4>Ce que tu dois savoir faire</h4>
+<ul><li>Expliquer les forces, les fragilités et les motivations d'un personnage.</li><li>Distinguer merveilleux et étrange.</li><li>Discuter une morale avec des preuves.</li><li>Comparer deux œuvres.</li></ul>`},
+    {id: "poesie", title: "Poésie : sons, images, émotions", content: `
+<h4>La forme d'un poème</h4>
+<ul><li>Un <strong>vers</strong> est une ligne. Une <strong>strophe</strong> est un groupe de vers : deux vers forment un <strong>distique</strong>, trois un <strong>tercet</strong>, quatre un <strong>quatrain</strong>.</li>
+<li>Les <strong>rimes</strong> sont suivies (AABB), croisées (ABAB) ou embrassées (ABBA).</li>
+<li>Un poème en <strong>vers libres</strong> n'a ni rimes obligatoires ni longueur régulière.</li></ul>
+<h4>Compter les syllabes</h4>
+<p>On compte les syllabes que l'on prononce. Le <strong>e</strong> final ne compte pas en fin de vers, ni devant une voyelle. Un vers de 8 syllabes est un <strong>octosyllabe</strong>, de 12 un <strong>alexandrin</strong>.</p>
+<div class="exemple">« Demain, dès l'aube, à l'heure où blanchit la campagne » (Victor Hugo)<br>De / main / dès / l'au / b(e) à / l'heu / r(e) où / blan / chit / la / cam / pagn(e) : 12 syllabes, c'est un alexandrin.</div>
+<h4>Les sons</h4>
+<ul><li>Répéter une consonne : <em>Le <strong>s</strong>erpent <strong>s</strong>iffle <strong>s</strong>ur le <strong>s</strong>able <strong>s</strong>ec.</em> On croit entendre l'animal.</li>
+<li>Répéter une voyelle : <em>La l<strong>ou</strong>rde r<strong>ou</strong>e t<strong>ou</strong>rne.</em> Le vers paraît lent.</li></ul>
+<h4>Les images</h4>
+<table><tr><th>Image</th><th>Définition</th><th>Exemple</th></tr>
+<tr><td>Comparaison</td><td>rapproche deux choses avec comme, tel, pareil à</td><td>La mer est comme un miroir.</td></tr>
+<tr><td>Métaphore</td><td>rapproche sans mot de comparaison</td><td>La mer est un miroir.</td></tr>
+<tr><td>Personnification</td><td>donne à une chose des actions humaines</td><td>La mer chuchote.</td></tr></table>
+<div class="exemple">« Il pleure dans mon cœur<br>Comme il pleut sur la ville » (Paul Verlaine)<br>Le poète compare sa tristesse à la pluie. Il joue sur deux mots qui se ressemblent : pleure et pleut. « Il pleure » est construit comme « il pleut », ce qui est inhabituel.</div>
+<h4>S'écarter de la règle</h4>
+<p>Le poète peut changer l'ordre des mots, supprimer la ponctuation, inventer un mot, donner un sens nouveau à un mot connu. Cet <strong>écart</strong> est voulu. Pour l'expliquer, dis ce qu'on attendait, ce que le poète a écrit, et l'effet.</p>
+<div class="exemple">« Le silence grignote la nuit. » On attend « la souris grignote le pain ». Ici, le silence devient un petit animal : on sent le temps passer doucement.</div>
+<h4>Des poèmes de toutes les époques</h4>
+<p>La poésie traverse les siècles : Louise Labé au XVIe siècle, Jean de La Fontaine au XVIIe, Marceline Desbordes-Valmore, Victor Hugo et Paul Verlaine au XIXe, et les poètes d'aujourd'hui. Les sujets reviennent : l'amour, la nature, le temps, l'absence.</p>
+<h4>Parler d'un poème</h4>
+<ul><li>1. Ce que je ressens : <em>calme, tristesse, surprise, joie</em>.</li>
+<li>2. Les mots ou les sons qui me le font ressentir.</li>
+<li>3. L'image qui me plaît le plus, et pourquoi.</li></ul>
+<h4>Écrire à son tour</h4>
+<p>Choisis une contrainte : commencer chaque vers par le même mot, finir par une rime, ou transformer un objet en personne. Écris, lis à voix haute, puis améliore les sons.</p>
+<div class="regle">🔑 Pièges fréquents :<br>1. Une strophe n'est pas un paragraphe : ses lignes sont des vers.<br>2. « Comme » peut introduire une cause : <em>Comme il pleut, je rentre.</em> Ce n'est pas une comparaison.<br>3. Nommer une image ne suffit pas : explique son effet.</div>
+<h4>Ce que tu dois savoir faire</h4>
+<ul><li>Décrire la forme d'un poème.</li><li>Reconnaître comparaison, métaphore et personnification.</li><li>Dire ton émotion en t'appuyant sur les mots.</li><li>Écrire un court poème en jouant avec la langue.</li></ul>`},
+    {id: "vocabulaire-matieres", title: "Vocabulaire des matières", content: `
+<h4>Le mot précis</h4>
+<p>Chaque matière a son vocabulaire. Employer le mot juste rend tes réponses plus claires. Ces listes sont des exemples à compléter avec les mots de ta classe.</p>
+<table><tr><th>Matière</th><th>Mot</th><th>Sens</th></tr>
+<tr><td>Mathématiques</td><td>quotient</td><td>résultat d'une division</td></tr>
+<tr><td>Mathématiques</td><td>aire</td><td>mesure d'une surface</td></tr>
+<tr><td>Sciences</td><td>conducteur</td><td>qui laisse passer le courant électrique ou la chaleur</td></tr>
+<tr><td>Sciences</td><td>fermentation</td><td>transformation d'un aliment par des êtres microscopiques</td></tr>
+<tr><td>Histoire</td><td>république</td><td>État où le pouvoir n'appartient pas à un roi et où le chef de l'État ne l'est pas par héritage</td></tr>
+<tr><td>Histoire</td><td>armistice</td><td>accord qui arrête les combats</td></tr>
+<tr><td>Géographie</td><td>agglomération</td><td>ville et ses banlieues</td></tr>
+<tr><td>Enseignement moral et civique</td><td>laïcité</td><td>principe qui garantit la liberté de croire ou de ne pas croire, avec un État neutre envers les religions</td></tr>
+<tr><td>Arts</td><td>nature morte</td><td>image qui représente des objets, des fruits ou des fleurs</td></tr></table>
+<h4>Un mot, plusieurs matières</h4>
+<table><tr><th>Mot</th><th>Un sens</th><th>Un autre sens</th></tr>
+<tr><td>révolution</td><td>histoire : changement brutal de pouvoir</td><td>astronomie : tour complet d'un astre autour d'un autre</td></tr>
+<tr><td>solution</td><td>mathématiques : réponse d'un problème</td><td>sciences : liquide où une matière est dissoute</td></tr>
+<tr><td>cellule</td><td>sciences : très petit élément qui forme les êtres vivants</td><td>petite pièce d'une prison ; case d'un tableur</td></tr>
+<tr><td>base</td><td>géométrie : côté ou face choisis pour calculer</td><td>lieu où s'installent des soldats ou des savants</td></tr></table>
+<h4>Quand le mot ne désigne plus la chose</h4>
+<p>Dans une image, une expression ou un poème, le mot ne désigne plus l'objet concret. Il garde seulement une idée.</p>
+<div class="exemple">« Il a un cœur de pierre. » On ne parle ni d'un organe ni d'un caillou. Le cœur représente les sentiments, la pierre représente la dureté : il est insensible.<br>« Une pluie de critiques » : il n'y a pas d'eau, mais l'idée d'une grande quantité qui tombe.</div>
+<p>Les jeux de mots utilisent deux sens à la fois : <em>« Le boulanger est dans le pétrin. »</em> Le pétrin sert à pétrir la pâte, et « être dans le pétrin » veut dire avoir des ennuis.</p>
+<h4>Les expressions toutes faites</h4>
+<p>Certains groupes de mots forment une seule unité de sens : <em>une poule mouillée</em> (une personne peureuse), <em>sur un pied d'égalité</em> (à égalité), <em>donner son feu vert à</em> (autoriser). On les apprend en entier, avec leur préposition.</p>
+<h4>Organiser les mots en réseau</h4>
+<ul><li>Du général au particulier : <em>siège</em> est l'<strong>hyperonyme</strong> (mot générique) ; <em>tabouret, banc, chaise</em> sont ses <strong>hyponymes</strong> (mots particuliers).</li>
+<li>En emboîtant : <em>animal, mammifère, félin, chat</em>.</li>
+<li>Par degré : <em>murmurer, parler, crier, hurler</em>.</li>
+<li>Par opposition : <em>solide, fragile</em>.</li>
+<li>Par famille : <em>république, républicain</em>.</li></ul>
+<h4>Choisir son dictionnaire</h4>
+<table><tr><th>Dictionnaire</th><th>Ce que j'y trouve</th></tr>
+<tr><td>de langue</td><td>sens, orthographe, classe, exemples</td></tr>
+<tr><td>des synonymes</td><td>mots de sens proche, contraires</td></tr>
+<tr><td>encyclopédique</td><td>personnes, lieux, événements, explications</td></tr>
+<tr><td>bilingue</td><td>traduction dans une autre langue</td></tr></table>
+<p>Ils existent sur papier et en ligne. Avant de l'ouvrir, essaie de deviner le sens, puis vérifie.</p>
+<div class="regle">🔑 Pièges fréquents :<br>1. Un mot courant peut avoir un sens spécial dans une leçon.<br>2. Ne traduis pas une expression mot à mot.<br>3. Un synonyme trouvé dans le dictionnaire doit être essayé dans ta phrase.</div>
+<h4>Ce que tu dois savoir faire</h4>
+<ul><li>Employer le mot précis d'une matière.</li><li>Donner deux sens d'un mot et choisir le bon.</li><li>Expliquer une expression imagée ou un jeu de mots.</li><li>Choisir et utiliser un dictionnaire.</li></ul>`},
+    {id: "ecrire-apprendre", title: "Écrire pour comparer et apprendre", content: `
+<h4>Écrire pour comparer deux documents</h4>
+<p>Méthode : 1) je note la nature et la source de chaque document ; 2) je choisis des points de comparaison ; 3) je remplis un tableau ; 4) j'écris les ressemblances, puis les différences.</p>
+<div class="exemple">Document 1, témoignage inventé : « Dans mon village, en 1900, nous allions chercher l'eau au puits avant l'école. »<br>Document 2, texte documentaire : « Vers 1900, beaucoup de villages n'avaient pas l'eau courante. Les habitants utilisaient des puits et des fontaines. »</div>
+<table><tr><th>Point comparé</th><th>Document 1</th><th>Document 2</th></tr>
+<tr><td>Nature</td><td>témoignage</td><td>texte documentaire</td></tr>
+<tr><td>Sujet</td><td>l'eau dans un village</td><td>l'eau dans les villages</td></tr>
+<tr><td>Ce qu'il apporte</td><td>les enfants aidaient</td><td>c'était courant ; il y avait aussi des fontaines</td></tr></table>
+<div class="exemple">Texte obtenu : « Les deux documents parlent de l'eau vers 1900. <strong>Tous les deux</strong> disent qu'on utilisait des puits. Le premier raconte la vie d'un enfant, <strong>alors que</strong> le second donne une information générale. »</div>
+<p>Mots utiles : <em>tous les deux, de même, comme</em> (ressemblance) ; <em>alors que, tandis que, au contraire, en revanche</em> (différence).</p>
+<h4>Expliquer un point de vue avec plusieurs documents</h4>
+<ul><li>1. Je donne mon idée.</li><li>2. Je l'appuie sur le premier document : <em>D'après le document 1, …</em></li><li>3. Je complète avec le second : <em>Le document 2 confirme que …</em></li><li>4. Je nuance ou je conclus.</li></ul>
+<div class="exemple">« Je pense que la vie quotidienne demandait beaucoup d'efforts. D'après le document 1, les enfants portaient l'eau avant l'école. Le document 2 confirme que beaucoup de villages n'avaient pas l'eau courante. Cependant, ces documents ne parlent pas des grandes villes. »</div>
+<h4>Résumer une leçon en schéma</h4>
+<p>Un schéma montre les liens entre les idées. Je mets le mot principal au centre ou en haut, j'écris des mots-clés, et je trace des flèches qui ont un sens : cause, étape, partie.</p>
+<div class="exemple">Leçon sur les temps composés :<br>temps composé → auxiliaire + participe passé<br>auxiliaire au présent → passé composé<br>auxiliaire à l'imparfait → plus-que-parfait</div>
+<p>Vérification : en regardant seulement le schéma, suis-je capable de raconter la leçon ?</p>
+<h4>Écrire les étapes d'une expérience</h4>
+<div class="exemple"><strong>Question</strong> : le sel disparaît-il dans l'eau ?<br><strong>Matériel</strong> : un verre d'eau, du sel, une cuillère.<br><strong>Étapes</strong> : d'abord, nous avons versé une cuillère de sel ; ensuite, nous avons mélangé.<br><strong>Observation</strong> : on ne voit plus le sel, mais l'eau est salée.<br><strong>Conclusion</strong> : le sel n'a pas disparu, il s'est dissous.</div>
+<h4>Écrire pour appliquer une règle</h4>
+<p>Une ou deux phrases suffisent. <em>Consigne : emploie un plus-que-parfait et un sujet inversé.</em> Réponse possible : <em>Sur la table attendaient les gâteaux que Lina avait préparés.</em></p>
+<h4>Écouter, parler, débattre</h4>
+<ul><li>J'écoute avec un but : repérer qui parle, de quoi, et les idées principales.</li>
+<li>Je reconnais ce que fait celui qui parle : il <strong>raconte</strong>, <strong>décrit</strong>, <strong>explique</strong> ou <strong>argumente</strong> (cherche à convaincre).</li>
+<li>J'adapte mes mots à la personne : on ne parle pas pareil à un ami et à un public.</li>
+<li>Dans un débat, je demande la parole, je reprends l'idée de l'autre, puis je réponds : <em>Je suis d'accord avec … mais …</em></li></ul>
+<div class="regle">🔑 Pièges fréquents :<br>1. Comparer, ce n'est pas résumer un document puis l'autre : il faut les relier.<br>2. Un schéma ne contient pas de longues phrases.<br>3. Sépare ce que tu observes de ce que tu conclus.</div>
+<h4>Ce que tu dois savoir faire</h4>
+<ul><li>Comparer deux documents par écrit.</li><li>Défendre un point de vue avec plusieurs documents.</li><li>Résumer une leçon en phrases ou en schéma.</li><li>Raconter une expérience dans l'ordre.</li></ul>`},
     {id: "dictees", title: "Mots des dictées et conjugaison", content: `
 <h4>Mots à orthographier : liste complète de l'année</h4>
 <p>Ces mots sont extraits des <strong>35 semaines de préparation aux dictées</strong>. Ils sont à connaître par cœur.</p>
@@ -712,11 +876,11 @@ Avec ÊTRE (aller, venir, devenir, parvenir, sortir… et tous les verbes avec �
 <div class="regle">🔑 Pour les dictées : relire en vérifiant 1) les accords dans le groupe nominal 2) l'accord sujet-verbe 3) les homophones (a/à, son/sont…) 4) les lettres muettes et les doubles consonnes. Pour la conjugaison : identifier le groupe du verbe, puis appliquer les terminaisons du temps demandé.</div>`}
   ],
   periods: [
-    {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["phrases","groupes-phrase","classes-mots","temps-simples"]},
-    {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["objet-attribut","pronoms","temps-composes","orthographe-lexicale"]},
-    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["groupe-nominal","accord-sujet","passe-simple","formation-mots"]},
-    {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["participe-passe","phrase-complexe","sens-mots","homophones"]},
+    {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["phrases","groupes-phrase","classes-mots","temps-simples","culture-litteraire"]},
+    {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["objet-attribut","pronoms","temps-composes","orthographe-lexicale","vocabulaire-matieres"]},
+    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["groupe-nominal","accord-sujet","passe-simple","formation-mots","ecrire-apprendre"]},
+    {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["participe-passe","phrase-complexe","sens-mots","homophones","poesie"]},
     {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["valeurs-temps","lecture","ecriture","dictees"]},
-    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["phrases","groupes-phrase","objet-attribut","classes-mots","pronoms","groupe-nominal","phrase-complexe","temps-simples","temps-composes","passe-simple","valeurs-temps","accord-sujet","participe-passe","homophones","orthographe-lexicale","formation-mots","sens-mots","lecture","ecriture","dictees"]}
+    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["phrases","groupes-phrase","objet-attribut","classes-mots","pronoms","groupe-nominal","phrase-complexe","temps-simples","temps-composes","passe-simple","valeurs-temps","accord-sujet","participe-passe","homophones","orthographe-lexicale","formation-mots","sens-mots","vocabulaire-matieres","lecture","culture-litteraire","poesie","ecriture","ecrire-apprendre","dictees"]}
   ]
 };
