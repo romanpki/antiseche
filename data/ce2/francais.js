@@ -22,7 +22,8 @@ COURS["francais-ce2"] = {
       <p>On peut poser la même question de trois façons : <em>Tu viens ? Est-ce que tu viens ? Viens-tu ?</em></p>
       <h4>La forme négative</h4>
       <p>Une phrase peut être <strong>affirmative</strong> ou <strong>négative</strong>. La phrase négative dit « non ». On met <strong>deux mots</strong> autour du verbe : <strong>ne… pas</strong>, <strong>ne… plus</strong>, <strong>ne… jamais</strong>, <strong>ne… rien</strong>.</p>
-      <div class="exemple">Il mange. → Il <strong>ne</strong> mange <strong>pas</strong>.<br>Ferme la porte. → <strong>Ne</strong> ferme <strong>pas</strong> la porte.<br>Elle arrive. → Elle <strong>n'</strong>arrive <strong>jamais</strong>.</div>
+      <div class="exemple">Il mange. → Il <strong>ne</strong> mange <strong>pas</strong>.<br>Ferme la porte. → <strong>Ne</strong> ferme <strong>pas</strong> la porte.<br>Elle arrive. → Elle <strong>n'</strong>arrive <strong>jamais</strong>.<br>Est-ce que tu viens ? → Est-ce que tu <strong>ne</strong> viens <strong>pas</strong> ?</div>
+      <p>Les trois types de phrases peuvent donc être à la forme négative : la déclarative, l'interrogative et l'impérative.</p>
       <p>Devant une voyelle, <em>ne</em> devient <em>n'</em>. À l'oral, on oublie souvent le « ne ». À l'écrit, il est obligatoire.</p>
       <h4>La forme exclamative</h4>
       <p>La phrase exclamative montre une <strong>émotion</strong> : la joie, la surprise, la colère. Elle finit par « ! ».</p>
@@ -72,11 +73,11 @@ COURS["francais-ce2"] = {
         <li>un pronom personnel : <strong>Elle</strong> court.</li>
       </ul>
       <h4>Les compléments</h4>
-      <p>Les compléments apportent des informations. Ils disent par exemple <strong>quoi, qui, où, quand, comment</strong>. Au CE2, tu dois les repérer. Tu apprendras leurs noms plus tard.</p>
+      <p>Les compléments apportent des informations. Ils disent par exemple <strong>quoi, qui, où, quand, comment</strong>. Au CE2, tu dois les repérer. Tu n'as pas besoin de leur donner un nom précis. Tu l'apprendras plus tard.</p>
       <div class="exemple">Le facteur apporte <strong>une lettre</strong> <strong>le matin</strong>.</div>
       <h4>Jouer avec la phrase</h4>
       <ul>
-        <li><strong>Remplacer</strong> : La petite souris court. → Elle court.</li>
+        <li><strong>Remplacer</strong> : La petite souris court. → Elle court. Et dans l'autre sens : Ils jouent. → Les enfants jouent.</li>
         <li><strong>Déplacer</strong> : Je lis le soir. → Le soir, je lis.</li>
         <li><strong>Supprimer</strong> : Je lis le soir. → Je lis.</li>
         <li><strong>Ajouter</strong> : Je lis. → Je lis un livre.</li>
@@ -85,7 +86,6 @@ COURS["francais-ce2"] = {
       <h4>Pièges fréquents</h4>
       <ul>
         <li>Le sujet n'est pas toujours le premier mot : <em>Ce matin, <strong>les oiseaux</strong> chantent.</em></li>
-        <li>Dans une question, le sujet peut être après le verbe : <em>Viens-<strong>tu</strong> ?</em></li>
         <li>Le sujet n'est pas toujours une personne : <em><strong>La pluie</strong> tombe.</em></li>
       </ul>
       <h4>Ce que tu dois savoir faire</h4>
@@ -98,7 +98,7 @@ COURS["francais-ce2"] = {
       <h4>Ranger les mots par classe</h4>
       <p>On range les mots dans des familles appelées <strong>classes de mots</strong>.</p>
       <table><tr><th>Classe</th><th>À quoi sert le mot ?</th><th>Exemples</th></tr>
-        <tr><td><strong>Nom commun</strong></td><td>Il nomme une personne, un animal, une chose ou une idée.</td><td>fille, chien, table, peur</td></tr>
+        <tr><td><strong>Nom commun</strong></td><td>Il nomme une personne, un animal, une chose, une idée ou un sentiment.</td><td>fille, chien, table, peur</td></tr>
         <tr><td><strong>Nom propre</strong></td><td>Il nomme un être ou un lieu unique. Il a une majuscule.</td><td>Paris, la France, Médor</td></tr>
         <tr><td><strong>Déterminant</strong></td><td>Il se place devant le nom.</td><td>le, une, des, mon, cette, trois</td></tr>
         <tr><td><strong>Adjectif</strong></td><td>Il dit comment est le nom.</td><td>grand, rouge, joyeux</td></tr>
@@ -113,14 +113,15 @@ COURS["francais-ce2"] = {
         <li>Pour montrer : ce, cet, cette, ces.</li>
       </ul>
       <h4>Mots variables et mots invariables</h4>
-      <div class="regle">Un mot <strong>variable</strong> change d'écriture : nom, déterminant, adjectif, verbe. Un mot <strong>invariable</strong> s'écrit toujours pareil. L'<strong>adverbe</strong> est invariable.</div>
+      <div class="regle">Un mot <strong>variable</strong> peut changer d'écriture : nom, déterminant, adjectif, verbe, pronom personnel. Un mot <strong>invariable</strong> s'écrit toujours pareil. L'<strong>adverbe</strong> est invariable.</div>
       <div class="exemple">Je m'amuse <strong>bien</strong>. Nous nous amusons <strong>bien</strong>.<br>Le verbe change. « bien » ne change pas.</div>
       <h4>Les adverbes à connaître</h4>
       <p><em>très, si, bien, assez, trop, vite, toujours, jamais, souvent, hier, aujourd'hui, demain, ici, beaucoup, maintenant</em>.</p>
-      <p>Beaucoup d'adverbes finissent par <strong>-ment</strong>. Souvent, on part de l'adjectif au féminin : lente → lentement ; douce → doucement ; joyeuse → joyeusement.</p>
+      <p>Beaucoup d'adverbes finissent par <strong>-ment</strong>. Souvent, on part de l'adjectif au féminin : lente → lentement ; douce → doucement ; joyeuse → joyeusement. Quelques-uns sont différents : vrai → vraiment ; gentil → gentiment.</p>
+      <h4>Les classes aident à écrire</h4>
+      <div class="exemple">Les enfants jouent souvent.<br>« enfants » est un nom au pluriel : il prend un s. « jouent » est un verbe : il finit par -ent. « souvent » est un adverbe : il ne change jamais.</div>
       <h4>Pièges fréquents</h4>
       <ul>
-        <li><em>le, la, les</em> sont des déterminants devant un nom : <em>la porte</em>. Devant un verbe, ce sont des pronoms : <em>je la porte</em>.</li>
         <li>Un même mot peut changer de classe : <em>une <strong>ferme</strong></em> (nom), <em>il <strong>ferme</strong> la porte</em> (verbe).</li>
         <li>Un adverbe ne prend jamais de « s » du pluriel. Le « s » de <em>toujours</em> est toujours là.</li>
       </ul>
@@ -152,7 +153,8 @@ COURS["francais-ce2"] = {
         <tr><td>On ajoute un e</td><td>grand, grande ; joli, jolie ; un ami, une amie</td></tr>
         <tr><td>-er devient -ère</td><td>léger, légère ; un boulanger, une boulangère</td></tr>
         <tr><td>-eux devient -euse</td><td>joyeux, joyeuse</td></tr>
-        <tr><td>-teur devient souvent -trice</td><td>un lecteur, une lectrice</td></tr>
+        <tr><td>-eur devient souvent -euse</td><td>un danseur, une danseuse ; un coiffeur, une coiffeuse</td></tr>
+        <tr><td>-teur devient souvent -trice</td><td>un lecteur, une lectrice ; un acteur, une actrice</td></tr>
         <tr><td>-f devient -ve</td><td>neuf, neuve</td></tr>
         <tr><td>On double la consonne</td><td>gentil, gentille ; bon, bonne ; un chien, une chienne</td></tr>
         <tr><td>Le mot change</td><td>beau, belle ; nouveau, nouvelle ; blanc, blanche</td></tr></table>
@@ -173,16 +175,17 @@ COURS["francais-ce2"] = {
       <h4>L'infinitif</h4>
       <p>L'<strong>infinitif</strong> est le nom du verbe. C'est lui que l'on trouve dans le dictionnaire. Pour le trouver, dis « <strong>il faut…</strong> » ou « je vais… ».</p>
       <div class="exemple">Nous chantons. → Il faut <strong>chanter</strong>.<br>Tu prends. → Il faut <strong>prendre</strong>.<br>Ils font. → Il faut <strong>faire</strong>.</div>
+      <p>Le verbe peut être à n'importe quel temps. L'infinitif reste le même.</p>
+      <div class="exemple">il ira → <strong>aller</strong> · j'ai vu → <strong>voir</strong> · nous faisions → <strong>faire</strong> · ils veulent → <strong>vouloir</strong> · tu joueras → <strong>jouer</strong></div>
       <h4>Les groupes de verbes</h4>
       <ul>
         <li><strong>1er groupe</strong> : les verbes en <strong>-er</strong>, comme <em>jouer, parler, manger</em>. Attention : <em>aller</em> n'en fait pas partie.</li>
         <li><strong>3e groupe</strong> : des verbes irréguliers, comme <em>faire, aller, dire, venir, pouvoir, voir, vouloir, prendre</em>.</li>
         <li><strong>être</strong> et <strong>avoir</strong> sont à part.</li>
       </ul>
-      <p>Il existe aussi un 2e groupe, avec des verbes comme <em>finir</em> (nous finissons).</p>
       <h4>Le radical et la terminaison</h4>
       <div class="regle">Un verbe conjugué a un <strong>radical</strong> (le début) et une <strong>terminaison</strong> (la fin). La terminaison change avec la personne et le temps.</div>
-      <div class="exemple">nous chant<strong>ons</strong> : radical chant-, terminaison -ons<br>ils chant<strong>aient</strong> : radical chant-, terminaison -aient</div>
+      <div class="exemple">nous chant<strong>ons</strong> : radical chant-, terminaison -ons<br>ils chant<strong>aient</strong> : radical chant-, terminaison -aient<br>nous pren<strong>ons</strong> : radical pren-, terminaison -ons<br>ils voul<strong>aient</strong> : radical voul-, terminaison -aient</div>
       <p>Pour les verbes du 1er groupe, le radical reste presque toujours le même. Pour les verbes irréguliers, il peut changer : <em>je <strong>veu</strong>x, nous <strong>voul</strong>ons</em>.</p>
       <h4>Passé, présent, futur</h4>
       <table><tr><th>Passé</th><th>Présent</th><th>Futur</th></tr>
@@ -195,7 +198,10 @@ COURS["francais-ce2"] = {
       <h4>L'accord du verbe avec le sujet</h4>
       <div class="regle">Le verbe s'accorde avec son <strong>sujet</strong>.</div>
       <p>Méthode : 1. Je cherche le verbe. 2. Je cherche le sujet avec « C'est… qui ». 3. Je remplace le sujet par un pronom. 4. J'écris la bonne terminaison.</p>
-      <div class="exemple">Les enfants (jouer) au ballon. → Ils jouent. → Les enfants jou<strong>ent</strong> au ballon.<br>Le chien et le chat (dormir). → Ils dorment.</div>
+      <div class="exemple">Les enfants (jouer) au ballon. → Ils jouent. → Les enfants jou<strong>ent</strong> au ballon.<br>Le chien et le chat (venir). → Ils viennent. → Le chien et le chat vienn<strong>ent</strong>.</div>
+      <h4>Changer la personne ou le temps</h4>
+      <p>Quand la personne ou le temps change, le verbe change aussi.</p>
+      <div class="exemple">Je joue au ballon. → Les enfants <strong>jouent</strong> au ballon. → Nous <strong>avons joué</strong> au ballon. → Demain, tu <strong>joueras</strong> au ballon.</div>
       <h4>Pièges fréquents</h4>
       <ul>
         <li>Le pluriel du nom est souvent -s. Le pluriel du verbe est <strong>-nt</strong>.</li>
@@ -214,7 +220,7 @@ COURS["francais-ce2"] = {
       <h4>Les verbes du 1er groupe (-er)</h4>
       <div class="regle">Terminaisons : <strong>-e, -es, -e, -ons, -ez, -ent</strong>.</div>
       <div class="exemple">je joue · tu joues · il joue · nous jouons · vous jouez · elles jouent</div>
-      <p>Attention au son avec <em>nous</em> : manger → nous mang<strong>e</strong>ons ; lancer → nous lan<strong>ç</strong>ons.</p>
+      <p>Quelques verbes changent un peu avec <em>nous</em> : manger → nous mang<strong>e</strong>ons ; lancer → nous lan<strong>ç</strong>ons. Tu les étudieras au CM1.</p>
       <h4>Les verbes à savoir par cœur</h4>
       <table><tr><th></th><th>être</th><th>avoir</th><th>aller</th><th>faire</th><th>dire</th></tr>
         <tr><td>je, j'</td><td>suis</td><td>ai</td><td>vais</td><td>fais</td><td>dis</td></tr>
@@ -232,7 +238,7 @@ COURS["francais-ce2"] = {
         <tr><td>ils, elles</td><td>viennent</td><td>voient</td><td>prennent</td><td>peuvent</td><td>veulent</td></tr></table>
       <h4>Astuces pour retenir</h4>
       <ul>
-        <li>Avec <strong>tu</strong>, le verbe finit par <strong>-s</strong>. Seuls <em>tu peux</em> et <em>tu veux</em> finissent ici par <strong>-x</strong>.</li>
+        <li>Avec <strong>tu</strong>, le verbe finit par <strong>-s</strong>. Dans ces tableaux, seuls <em>pouvoir</em> et <em>vouloir</em> prennent un <strong>-x</strong> : <em>je peux, tu peux, je veux, tu veux</em>.</li>
         <li>Avec <strong>nous</strong>, il finit par <strong>-ons</strong>, sauf <em>nous sommes</em>.</li>
         <li>Avec <strong>vous</strong>, il finit par <strong>-ez</strong>, sauf <em>vous êtes, vous faites, vous dites</em>.</li>
         <li>Avec <strong>ils</strong> et <strong>elles</strong>, il finit par <strong>-nt</strong>.</li>
@@ -255,7 +261,7 @@ COURS["francais-ce2"] = {
       <h4>Les terminaisons</h4>
       <div class="regle">Au futur, tous les verbes ont les mêmes terminaisons : <strong>-ai, -as, -a, -ons, -ez, -ont</strong>. Juste avant, on trouve toujours la lettre <strong>r</strong>.</div>
       <h4>Les verbes du 1er groupe</h4>
-      <p>On écrit l'<strong>infinitif entier</strong>, puis la terminaison. Quelques verbes changent un peu : <em>envoyer, j'enverrai ; appeler, j'appellerai</em>.</p>
+      <p>On écrit l'<strong>infinitif entier</strong>, puis la terminaison.</p>
       <div class="exemple">jouer : je jouer<strong>ai</strong> · tu jouer<strong>as</strong> · il jouer<strong>a</strong> · nous jouer<strong>ons</strong> · vous jouer<strong>ez</strong> · elles jouer<strong>ont</strong></div>
       <p>On n'entend pas toujours le « e » de l'infinitif. Il faut quand même l'écrire : <em>je jou<strong>e</strong>rai, tu cri<strong>e</strong>ras, il oubli<strong>e</strong>ra</em>.</p>
       <h4>Les verbes à savoir par cœur</h4>
@@ -320,7 +326,6 @@ COURS["francais-ce2"] = {
       <h4>Pièges fréquents</h4>
       <ul>
         <li><em>-ais, -ait, -aient</em> font le même son. Cherche le sujet pour bien écrire.</li>
-        <li>manger : <em>je mang<strong>e</strong>ais</em>, mais <em>nous mangions</em>. lancer : <em>je lan<strong>ç</strong>ais</em>, mais <em>nous lancions</em>.</li>
         <li>Avec <em>nous</em> et <em>vous</em>, n'oublie pas le « i » : <em>nous jou<strong>i</strong>ons, nous voy<strong>i</strong>ons</em>.</li>
       </ul>
       <h4>Ce que tu dois savoir faire</h4>
@@ -353,12 +358,12 @@ COURS["francais-ce2"] = {
       <h4>Avoir ou être ?</h4>
       <p>La plupart des verbes se conjuguent avec <strong>avoir</strong>. Quelques verbes se conjuguent avec <strong>être</strong> : <em>aller, venir, arriver, partir, tomber, rester…</em></p>
       <h4>L'accord avec être</h4>
-      <p>Avec <strong>être</strong>, le participe passé s'accorde avec le <strong>sujet</strong>, comme un adjectif.</p>
+      <p>Avec <strong>être</strong>, le participe passé s'accorde avec le <strong>sujet</strong>, comme un adjectif. Tu t'entraîneras encore au CM1.</p>
       <div class="exemple">Il est venu. Elle est venu<strong>e</strong>. Ils sont venu<strong>s</strong>. Elles sont venu<strong>es</strong>.</div>
       <p>Avec <strong>avoir</strong>, il ne s'accorde pas avec le sujet : <em>Elles ont joué.</em></p>
       <h4>Pièges fréquents</h4>
       <ul>
-        <li>Le verbe est en <strong>deux mots</strong>. À la forme négative, <em>ne… pas</em> entoure l'auxiliaire : <em>Je n'ai pas joué.</em></li>
+        <li>Le verbe est en <strong>deux mots</strong>. Ne regarde pas seulement le premier : <em>j'ai joué</em>, c'est le verbe jouer.</li>
         <li><em>j'ai joué</em> finit par -é. <em>Il faut jouer</em> finit par -er. Astuce : remplace par <em>prendre</em>. « J'ai pris » → -é. « Il faut prendre » → -er.</li>
         <li><em>Il est grand</em> n'est pas un passé composé : <em>grand</em> est un adjectif.</li>
       </ul>
@@ -412,7 +417,9 @@ COURS["francais-ce2"] = {
         <tr><td>é</td><td>é (été), er (jouer), ez (nez), es (les)</td></tr>
         <tr><td>è</td><td>è (mère), ê (tête), ai (maison), ei (neige), et (jouet), e devant deux consonnes (terre)</td></tr>
         <tr><td>an</td><td>an (orange), en (vent), am (jambe), em (temps)</td></tr>
-        <tr><td>s</td><td>s (sac), ss (poisson), c (cinéma), ç (garçon), sc (piscine), t (attention)</td></tr></table>
+        <tr><td>s</td><td>s (sac), ss (poisson), c (cinéma), ç (garçon), sc (piscine), t (attention)</td></tr>
+        <tr><td>k</td><td>c (café), qu (quatre), k (kilo), ch (chorale)</td></tr>
+        <tr><td>in</td><td>in (lapin), ain (pain), ein (peinture), im (timbre)</td></tr></table>
       <h4>La règle de m, b, p</h4>
       <div class="regle">Devant <strong>m, b, p</strong>, on écrit <strong>m</strong> à la place de n.</div>
       <div class="exemple">la ja<strong>m</strong>be, le te<strong>m</strong>ps, e<strong>m</strong>mener, i<strong>m</strong>possible. Quelques exceptions : un bo<strong>n</strong>bon, une bo<strong>n</strong>bonne, l'embo<strong>n</strong>point, néa<strong>n</strong>moins.</div>
@@ -426,15 +433,18 @@ COURS["francais-ce2"] = {
       <ul>
         <li>accent <strong>aigu</strong> : é (école) ;</li>
         <li>accent <strong>grave</strong> : è, à, ù (père, là, où) ;</li>
-        <li>accent <strong>circonflexe</strong> : ê, â, ô… (forêt, château).</li>
+        <li>accent <strong>circonflexe</strong> : ê, â, ô… (forêt, château) ;</li>
+        <li>le <strong>tréma</strong> : ë, ï. Il sépare deux sons (Noël, maïs).</li>
       </ul>
       <p>On ne met pas d'accent sur un « e » placé devant une consonne double : <em>belle, lunettes</em>.</p>
       <h4>Les lettres muettes</h4>
       <p>Une lettre <strong>muette</strong> s'écrit mais ne s'entend pas. Pour la trouver à la fin d'un mot, cherche le <strong>féminin</strong> ou un mot de la <strong>même famille</strong>.</p>
       <div class="exemple">grand → grande · petit → petite · un chant → chanter · le bord → border · le dos → un dossier</div>
+      <p>À la fin d'un verbe, <strong>-ent</strong> est muet : <em>ils jouent</em>.</p>
       <h4>Pour mémoriser un mot</h4>
       <p>1. Je le lis. 2. Je repère sa difficulté. 3. Je ferme les yeux et je l'épelle. 4. Je l'écris. 5. Je vérifie.</p>
       <h4>Mots à savoir écrire</h4>
+      <p>Range ensemble les mots qui se ressemblent : <em>tôt, bientôt, aussitôt, plutôt</em>.</p>
       <p><em>toujours, beaucoup, longtemps, pendant, avant, après, dehors, dedans, parce que, comme, mais, donc, chez, sans, plusieurs, monsieur, femme, temps, corps</em>.</p>
       <h4>Ce que tu dois savoir faire</h4>
       <ul>
@@ -462,6 +472,7 @@ COURS["francais-ce2"] = {
         <li>Le <strong>sens propre</strong> est le sens premier, concret.</li>
         <li>Le <strong>sens figuré</strong> est un sens en image.</li>
       </ul>
+      <p>Il y a un <strong>lien</strong> entre les deux sens. L'eau qui inonde entre partout. Le soleil qui inonde la pièce entre partout aussi.</p>
       <table><tr><th>Sens propre</th><th>Sens figuré</th></tr>
         <tr><td>Je souffle mes bougies.</td><td>Je souffle une réponse. (Je la dis tout bas.)</td></tr>
         <tr><td>L'eau inonde la cave.</td><td>Le soleil inonde la pièce. (Il y a beaucoup de lumière.)</td></tr>
@@ -495,7 +506,10 @@ COURS["francais-ce2"] = {
         <tr><td>dé-, dés-</td><td>le contraire</td><td>décoller, désobéir</td></tr>
         <tr><td>in-, im-, il-, ir-</td><td>le contraire</td><td>invisible, immobile, illisible, irréel</td></tr>
         <tr><td>mal-</td><td>le contraire, mal</td><td>malheureux, malhabile</td></tr>
-        <tr><td>pré-</td><td>avant</td><td>prévoir, préhistoire</td></tr></table>
+        <tr><td>pré-</td><td>avant</td><td>prévoir, préhistoire</td></tr>
+        <tr><td>multi-</td><td>plusieurs</td><td>multicolore</td></tr>
+        <tr><td>anti-</td><td>contre</td><td>antivol</td></tr>
+        <tr><td>para-</td><td>qui protège de</td><td>parapluie, parasol</td></tr></table>
       <h4>Le suffixe</h4>
       <p>Un <strong>suffixe</strong> se place <strong>après</strong> le radical. Il change souvent la <strong>classe</strong> du mot.</p>
       <table><tr><th>Suffixe</th><th>Ce qu'il fabrique</th><th>Exemples</th></tr>
@@ -511,8 +525,9 @@ COURS["francais-ce2"] = {
         <tr><td>laver</td><td>un lavage</td><td>lavable</td></tr></table>
       <h4>Exemple résolu</h4>
       <div class="exemple">déforestation = dé- + forest + -ation.<br>« forest » rappelle la forêt. « dé- » dit ici que l'on enlève.<br>La déforestation, c'est le fait de détruire la forêt.</div>
+      <div class="exemple">Cette chauve-souris est <strong>frugivore</strong> : elle mange des mangues et des bananes.<br>« frugi- » ressemble à fruit. « -vore » veut dire « qui mange ». La phrase parle de fruits.<br>Un animal frugivore mange des fruits. Un animal carnivore mange de la viande.</div>
       <h4>Écrire grâce à la famille</h4>
-      <p>Un mot connu t'aide à en écrire un autre : <em>beau</em> aide à écrire <em>beauté</em> ; <em>lait</em> aide à écrire <em>laitage</em> ; <em>dent</em> aide à écrire <em>dentiste</em>.</p>
+      <p>Un mot connu t'aide à en écrire un autre : <em>beau</em> aide à écrire <em>beauté</em> ; <em>lait</em> aide à écrire <em>laitage</em> ; <em>dent</em> aide à écrire <em>dentiste</em>. Les préfixes et les suffixes s'écrivent toujours de la même façon : <em>fillette, maisonnette</em> finissent par <strong>-ette</strong>.</p>
       <h4>Pièges fréquents</h4>
       <ul>
         <li>Il faut un lien de sens. <em>Merci</em> n'est pas de la famille de <em>mer</em>.</li>
@@ -542,16 +557,16 @@ COURS["francais-ce2"] = {
         <tr><td>aliment</td><td>fruit</td><td>pomme, poire, cerise</td></tr>
         <tr><td>objet</td><td>outil</td><td>marteau, scie, tournevis</td></tr></table>
       <h4>Éviter les répétitions</h4>
-      <div class="exemple">Le lion avance. <strong>Le félin</strong> a faim. <strong>Il</strong> guette une gazelle. <strong>Le roi de la savane</strong> bondit.<br>Le félin, il, le roi de la savane : on parle toujours du lion.</div>
+      <div class="exemple">Le lion avance. <strong>Le félin</strong> a faim. <strong>Il</strong> guette une gazelle. <strong>Le roi de la savane</strong> bondit. <strong>Le carnivore</strong> attrape sa proie.<br>Le félin, il, le roi de la savane, le carnivore : on parle toujours du lion.</div>
+      <p>On peut aussi changer de formule : <em>poser une question, demander, interroger quelqu'un</em>.</p>
       <h4>Les niveaux de langue</h4>
       <p>On ne parle pas pareil à tout le monde. On choisit ses mots selon la situation.</p>
       <table><tr><th>Familier (avec ses copains)</th><th>Courant (en classe)</th><th>Soutenu (dans certains livres)</th></tr>
         <tr><td>un bouquin</td><td>un livre</td><td>un ouvrage</td></tr>
         <tr><td>une bagnole</td><td>une voiture</td><td>une automobile</td></tr>
         <tr><td>bouffer</td><td>manger</td><td>se restaurer</td></tr></table>
-      <p>À l'école, à l'écrit, on utilise le niveau <strong>courant</strong>.</p>
-      <h4>Des mots pour un thème</h4>
-      <p>Apprends les mots par <strong>thème</strong>. Exemple pour la forêt : <em>une forêt dense, épaisse, impénétrable ; la lisière</em> (le bord de la forêt) ; <em>défricher</em> (enlever les arbres pour cultiver). Exemple pour un caractère : <em>irritable</em> (qui se fâche vite), <em>placide</em> (calme), <em>débonnaire</em> (gentil et doux).</p>
+      <p>À l'école, à l'écrit, on utilise le niveau <strong>courant</strong>. Avec un adulte que tu ne connais pas, évite les mots familiers.</p>
+      <div class="exemple">La même idée, trois façons de la dire :<br>familier : T'as vu ma bagnole ?<br>courant : Est-ce que tu as vu ma voiture ?<br>soutenu : Avez-vous vu mon automobile ?</div>
       <h4>Pièges fréquents</h4>
       <ul>
         <li>Un synonyme ou un contraire dépend du sens de la phrase : une lumière <em>douce</em> est le contraire d'une lumière <em>vive</em>, mais une peau <em>douce</em> est le contraire d'une peau <em>rugueuse</em>.</li>
@@ -564,16 +579,9 @@ COURS["francais-ce2"] = {
         <li>Reconnaître le niveau de langue d'un mot.</li>
       </ul>`},
     {id: "comprendre-texte-ce2", title: "La compréhension d'un texte", content: `
-      <h4>Quel genre de texte ?</h4>
-      <table><tr><th>Texte</th><th>À quoi sert-il ?</th><th>Comment le reconnaître ?</th></tr>
-        <tr><td>Récit (conte, roman)</td><td>Il raconte une histoire.</td><td>Des personnages, des lieux, des événements</td></tr>
-        <tr><td>Documentaire</td><td>Il informe.</td><td>Un titre, des sous-titres, des images légendées</td></tr>
-        <tr><td>Recette, règle du jeu, notice</td><td>Il dit ce qu'il faut faire.</td><td>Des étapes, des verbes comme « mélangez »</td></tr>
-        <tr><td>Poème</td><td>Il joue avec les mots et les images.</td><td>Des vers (les lignes), des strophes (les paquets de vers), souvent des rimes</td></tr>
-        <tr><td>Théâtre</td><td>Il est écrit pour être joué.</td><td>Le nom du personnage avant chaque réplique</td></tr></table>
       <h4>Comprendre une histoire</h4>
       <p>Pose-toi ces questions : <strong>Qui ? Où ? Quand ? Que se passe-t-il ? Pourquoi ? Comment cela finit-il ?</strong></p>
-      <p>Cherche aussi ce que les personnages <strong>ressentent</strong> et ce qu'ils <strong>veulent</strong>.</p>
+      <p>Cherche aussi ce que les personnages <strong>ressentent</strong>, ce qu'ils <strong>veulent</strong> et <strong>pourquoi</strong> ils agissent ainsi.</p>
       <h4>De qui parle-t-on ?</h4>
       <p>Un personnage peut être nommé de plusieurs façons. Ce sont des <strong>reprises</strong>.</p>
       <div class="exemple">Un renard arrive. <strong>Il</strong> a faim. <strong>L'animal</strong> voit une poule et <strong>la</strong> suit.<br>Il, l'animal = le renard. la = la poule.</div>
@@ -582,22 +590,29 @@ COURS["francais-ce2"] = {
       <div class="exemple">« L'enfant enfila ses bottes et prit son parapluie. »<br>Question : Quel temps fait-il ?<br>Indices : bottes, parapluie. Je sais qu'ils servent quand il pleut.<br>Réponse : Il pleut sûrement.</div>
       <h4>Quand tu ne comprends pas</h4>
       <ul>
-        <li>Relis la phrase, puis continue un peu.</li>
-        <li>Cherche le sens du mot avec le contexte ou le dictionnaire.</li>
-        <li>Vérifie qui est « il », « elle », « lui ».</li>
+        <li>Relis la phrase, puis le paragraphe. Continue un peu : la suite aide parfois.</li>
+        <li>Cherche le sens du mot avec le contexte, avec ses morceaux (préfixe, suffixe) ou dans le dictionnaire.</li>
+        <li>Vérifie qui est « il », « elle », « lui ». Choisis la réponse qui a du sens.</li>
+        <li>Cherche des informations sur le sujet du texte.</li>
       </ul>
       <h4>Répondre à une question</h4>
       <p>1. Je lis la question. 2. Je retourne dans le texte. 3. Je souligne la preuve. 4. J'écris une phrase complète.</p>
+      <h4>Exemple résolu</h4>
+      <div class="exemple">Ce matin-là, le petit mousse se leva avant tout le monde. Il enfila son bonnet et ses gants. Sur le pont, il trouva le vieux capitaine. L'homme ne dormait plus depuis trois jours. Il regardait la mer sans parler. Soudain, un oiseau se posa sur le mât. « La terre est proche ! » cria le marin. Il dansait presque.</div>
+      <ul>
+        <li>Qui est « l'homme » et « le marin » ? C'est le capitaine.</li>
+        <li>Quel temps fait-il ? Il fait froid. Indices : le bonnet, les gants.</li>
+        <li>Que ressent le capitaine ? D'abord, il est inquiet : il ne dort plus. Ensuite, il est joyeux : il danse presque.</li>
+        <li>Pourquoi l'oiseau est-il important ? Il montre que la terre n'est pas loin.</li>
+        <li>Quel titre ? « L'oiseau sur le mât ».</li>
+      </ul>
       <h4>Résumer et donner un titre</h4>
       <p>Pour résumer, garde seulement les événements importants, dans l'ordre. Un bon titre dit de quoi parle le texte, sans tout raconter. Dans un texte long, les <strong>paragraphes</strong> et les titres de <strong>chapitres</strong> t'aident.</p>
-      <h4>Pièges fréquents</h4>
-      <ul>
-        <li>Réponds avec le texte, pas avec ton avis.</li>
-        <li>Le narrateur raconte l'histoire. Ce n'est pas toujours l'auteur.</li>
-      </ul>
+      <h4>Piège fréquent</h4>
+      <p>Réponds avec le texte, pas avec ton avis.</p>
       <h4>Ce que tu dois savoir faire</h4>
       <ul>
-        <li>Reconnaître le genre d'un texte.</li>
+        <li>Lire seul et comprendre un texte d'une vingtaine de lignes.</li>
         <li>Dire qui fait quoi, où, quand et pourquoi.</li>
         <li>Trouver une information cachée et donner tes indices.</li>
       </ul>`},
@@ -616,7 +631,7 @@ COURS["francais-ce2"] = {
       <table><tr><th>Pour dire…</th><th>Mots utiles</th></tr>
         <tr><td>l'ordre, le temps</td><td>d'abord, ensuite, puis, soudain, pendant, enfin</td></tr>
         <tr><td>la cause</td><td>parce que, car</td></tr>
-        <tr><td>la conséquence</td><td>donc, alors</td></tr>
+        <tr><td>la conséquence</td><td>donc, alors, par conséquent</td></tr>
         <tr><td>l'opposition</td><td>mais, pourtant</td></tr></table>
       <div class="exemple">Un matin, une petite tortue sort de sa maison. <strong>D'abord</strong>, elle mange une salade. <strong>Soudain</strong>, il pleut très fort. Elle a peur, <strong>mais</strong> elle porte son abri sur son dos. <strong>Alors</strong>, elle rentre la tête et elle attend. <strong>Enfin</strong>, le soleil revient.</div>
       <h4>Écrire un dialogue</h4>
@@ -628,16 +643,15 @@ COURS["francais-ce2"] = {
         <li>Un <strong>texte documentaire</strong> : des informations vraies, rangées par idée.</li>
         <li>Un <strong>poème</strong> : des vers, des images, parfois des rimes.</li>
       </ul>
-      <h4>Se relire : un contrôle à la fois</h4>
+      <h4>Écrire un message ou une émotion</h4>
+      <div class="exemple">Samedi 5 juin<br>Chère mamie,<br>Je suis très heureux. J'ai appris à nager ! Au début, j'avais peur de l'eau. Maintenant, je plonge.<br>À bientôt.<br>Ton petit-fils</div>
+      <p>La lettre dit à qui on écrit, ce qui se passe et ce que l'on ressent.</p>
+      <h4>Écrire en sciences ou en maths</h4>
       <ul>
-        <li>Le sens : rien ne manque, tout est dans l'ordre.</li>
-        <li>Les phrases : majuscules et points.</li>
-        <li>Les verbes : je cherche le sujet de chaque verbe.</li>
-        <li>Les groupes nominaux : je vérifie le genre et le nombre.</li>
-        <li>Les mots : je vérifie les homophones et les mots difficiles.</li>
+        <li>Une <strong>question</strong> : Pourquoi le glaçon fond-il ?</li>
+        <li>Une <strong>hypothèse</strong> est une réponse possible. On doit la vérifier : Je pense que le glaçon fond parce qu'il fait chaud.</li>
+        <li>Une <strong>réponse</strong> est une phrase complète : Il reste 12 billes.</li>
       </ul>
-      <h4>Bien copier</h4>
-      <p>Copie par <strong>groupes de mots</strong>, pas lettre par lettre. Lis le groupe, garde-le en tête, écris-le, puis vérifie. N'oublie ni la ponctuation ni les accents. Respecte la mise en page.</p>
       <h4>Pièges fréquents</h4>
       <ul>
         <li>Trop de « et puis » : change de connecteur ou fais une nouvelle phrase.</li>
@@ -648,15 +662,172 @@ COURS["francais-ce2"] = {
       <ul>
         <li>Écrire un texte d'une dizaine de lignes qui a du sens.</li>
         <li>Utiliser des connecteurs et éviter les répétitions.</li>
+        <li>Écrire un récit, un dialogue, un poème, un message, une question ou une hypothèse.</li>
+      </ul>`},
+    {id: "types-textes-ce2", title: "Les types et les genres de textes", content: `
+      <h4>À quoi sert ce texte ?</h4>
+      <div class="regle">Un texte <strong>narratif</strong> raconte une histoire. Un texte <strong>informatif</strong> donne des informations vraies. Un texte <strong>prescriptif</strong> dit ce qu'il faut faire.</div>
+      <table><tr><th>Type</th><th>Exemples</th><th>Comment le reconnaître ?</th></tr>
+        <tr><td>Narratif</td><td>conte, roman, fable</td><td>Des personnages, des lieux, des événements</td></tr>
+        <tr><td>Informatif</td><td>documentaire, article</td><td>Un titre, des sous-titres, des photos avec une légende</td></tr>
+        <tr><td>Prescriptif</td><td>recette, règle du jeu, notice</td><td>Une liste de matériel, des étapes, des verbes comme « mélangez »</td></tr></table>
+      <h4>Un sujet, trois textes</h4>
+      <div class="exemple">Narratif : Un soir, un petit hérisson perdit son chemin dans le jardin.<br>Informatif : Le hérisson est un mammifère. Son dos est couvert de piquants.<br>Prescriptif : Pour aider un hérisson, posez un tas de feuilles au fond du jardin.</div>
+      <h4>Les genres de récits</h4>
+      <ul>
+        <li>Le <strong>conte</strong> : il commence souvent par « Il était une fois ». On y trouve de la magie.</li>
+        <li>La <strong>fable</strong> : une petite histoire, souvent avec des animaux. Elle donne une leçon, la <strong>morale</strong>.</li>
+        <li>Le récit <strong>policier</strong> : il y a un mystère, des indices et un enquêteur.</li>
+        <li>Le récit d'<strong>aventure</strong> : le héros affronte des dangers, souvent pendant un voyage.</li>
+      </ul>
+      <h4>Le poème</h4>
+      <p>Une ligne d'un poème est un <strong>vers</strong>. Un groupe de vers est une <strong>strophe</strong>. Deux vers <strong>riment</strong> quand ils finissent par le même son. Un poème n'a pas toujours de rimes.</p>
+      <div class="exemple">La pluie danse sur le toit,<br>Elle chante rien que pour moi.<br>Le vent frappe à la fenêtre,<br>Il veut entrer, peut-être.<br>Cette strophe a quatre vers. « toit » rime avec « moi ». « fenêtre » rime avec « peut-être ».</div>
+      <h4>Le théâtre</h4>
+      <p>Une pièce de théâtre est écrite pour être <strong>jouée</strong>. Le nom du personnage est écrit avant ses paroles. Ses paroles sont une <strong>réplique</strong>. Les indications entre parenthèses ne se disent pas : elles aident à jouer.</p>
+      <div class="exemple">LE ROI (en colère) : Qui a mangé mon gâteau ?<br>LA REINE : Ce n'est pas moi !</div>
+      <h4>Lire un documentaire</h4>
+      <p>1. Je lis le titre : il donne le sujet. 2. Je regarde les sous-titres : ils annoncent chaque partie. 3. Je regarde les images et les légendes. 4. Je lis le bon paragraphe. 5. Je dis ce que j'ai appris.</p>
+      <h4>Pièges fréquents</h4>
+      <ul>
+        <li>Un animal qui parle n'est pas dans un documentaire : c'est un récit.</li>
+        <li>Une recette donne des informations, mais elle sert surtout à faire : elle est prescriptive.</li>
+      </ul>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul>
+        <li>Dire si un texte est narratif, informatif ou prescriptif.</li>
+        <li>Reconnaître un conte, une fable, un récit policier, un récit d'aventure, un poème, une pièce de théâtre.</li>
+        <li>Utiliser les titres, les sous-titres et les paragraphes.</li>
+      </ul>`},
+    {id: "culture-litteraire-ce2", title: "Les personnages et les grands auteurs", content: `
+      <h4>Les personnages-types</h4>
+      <div class="regle">Un <strong>personnage-type</strong> revient dans beaucoup d'histoires. Il a presque toujours le même caractère.</div>
+      <table><tr><th>Personnage</th><th>Son caractère ou son rôle</th></tr>
+        <tr><td>Le loup</td><td>Il est méchant et il a faim.</td></tr>
+        <tr><td>Le renard</td><td>Il est rusé.</td></tr>
+        <tr><td>L'ogre</td><td>Il est très grand et il mange les enfants.</td></tr>
+        <tr><td>La fée</td><td>Elle aide souvent le héros avec sa magie.</td></tr>
+        <tr><td>La sorcière</td><td>Elle jette de mauvais sorts.</td></tr>
+        <tr><td>Le détective</td><td>Il cherche des indices et il trouve le coupable.</td></tr></table>
+      <p>Parfois, un auteur s'amuse à tout changer : un loup gentil, une princesse courageuse qui sauve le prince.</p>
+      <h4>Des auteurs et des histoires à connaître</h4>
+      <table><tr><th>Auteur</th><th>Histoires</th></tr>
+        <tr><td>Charles Perrault</td><td>Le Petit Chaperon rouge, Le Chat botté, Cendrillon</td></tr>
+        <tr><td>Les frères Grimm</td><td>Blanche-Neige, Hansel et Gretel</td></tr>
+        <tr><td>Hans Christian Andersen</td><td>La Petite Sirène, Le Vilain Petit Canard</td></tr>
+        <tr><td>Marie-Catherine d'Aulnoy</td><td>L'Oiseau bleu, La Chatte blanche</td></tr>
+        <tr><td>Jeanne-Marie Leprince de Beaumont</td><td>La Belle et la Bête</td></tr>
+        <tr><td>Jean de La Fontaine</td><td>Des fables : Le Corbeau et le Renard, Le Lièvre et la Tortue</td></tr>
+        <tr><td>Charles Dickens</td><td>Un chant de Noël</td></tr>
+        <tr><td>Lewis Carroll</td><td>Alice au pays des merveilles</td></tr></table>
+      <h4>La mythologie</h4>
+      <p>La <strong>mythologie</strong> raconte des histoires très anciennes de dieux, de héros et de monstres. Chez les Grecs, <strong>Thésée</strong> combat le Minotaure dans le labyrinthe. <strong>Ulysse</strong> échappe au Cyclope grâce à une ruse.</p>
+      <h4>Relier deux lectures</h4>
+      <p>Compare les personnages, les lieux, les problèmes et les fins.</p>
+      <div class="exemple">Le Petit Chaperon rouge existe chez Perrault et chez les frères Grimm. Chez Perrault, le loup mange la petite fille et l'histoire s'arrête. Chez les Grimm, un chasseur la sauve.<br>Même personnage, deux fins différentes.</div>
+      <h4>Le carnet de lecteur</h4>
+      <p>Après une lecture, note : le titre, l'auteur, les personnages, un court résumé, ton avis avec « parce que ».</p>
+      <div class="exemple">J'ai aimé Le Lièvre et la Tortue parce que la tortue est lente, mais elle gagne la course.</div>
+      <h4>Pièges fréquents</h4>
+      <ul>
+        <li>L'<strong>auteur</strong> écrit le livre. Le <strong>personnage</strong> vit dans l'histoire.</li>
+        <li>« J'ai aimé » ne suffit pas : explique pourquoi.</li>
+      </ul>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul>
+        <li>Décrire un personnage-type et donner un exemple.</li>
+        <li>Citer des histoires et leurs auteurs.</li>
+        <li>Comparer deux histoires et donner ton avis.</li>
+      </ul>`},
+    {id: "mots-themes-ce2", title: "Les mots par thème", content: `
+      <h4>Le champ lexical</h4>
+      <div class="regle">Les mots qui parlent du même thème forment un <strong>champ lexical</strong>. On y trouve des noms, des verbes, des adjectifs et des expressions.</div>
+      <h4>La forêt</h4>
+      <ul>
+        <li>une forêt <strong>dense</strong> ou <strong>épaisse</strong> : les arbres sont très serrés ;</li>
+        <li>une forêt <strong>impénétrable</strong> : on ne peut pas y entrer ;</li>
+        <li>la <strong>lisière</strong> : le bord de la forêt ;</li>
+        <li><strong>défricher</strong> : enlever les arbres et les buissons pour cultiver ;</li>
+        <li><strong>s'enfoncer</strong> dans la forêt : aller loin à l'intérieur.</li>
+      </ul>
+      <h4>Le caractère d'un personnage</h4>
+      <table><tr><th>Mot</th><th>Sens</th></tr>
+        <tr><td>irritable</td><td>qui se fâche vite</td></tr>
+        <tr><td>placide</td><td>calme, qui ne s'énerve pas</td></tr>
+        <tr><td>débonnaire</td><td>gentil, trop gentil parfois</td></tr>
+        <tr><td>ambitieux</td><td>qui veut beaucoup réussir</td></tr>
+        <tr><td>rusé</td><td>malin, habile pour tromper</td></tr></table>
+      <h4>Les émotions</h4>
+      <ul>
+        <li>La peur : <em>avoir une peur bleue</em> (avoir très peur), <em>prendre ses jambes à son cou</em> (s'enfuir), <em>être pétrifié</em> (ne plus pouvoir bouger).</li>
+        <li>La joie : <em>être ravi, sauter de joie, être aux anges</em> (être très heureux).</li>
+        <li>La colère : <em>être furieux, voir rouge</em> (se mettre en colère).</li>
+      </ul>
+      <h4>La cuisine</h4>
+      <p>Noms : <em>un ingrédient, une pincée de sel, un saladier</em>. Verbes : <em>éplucher</em> (enlever la peau), <em>mélanger, verser, mijoter</em> (cuire doucement).</p>
+      <h4>Les mots des matières</h4>
+      <p>En maths : <em>la somme</em> (résultat d'une addition), <em>la différence</em> (résultat d'une soustraction). En sciences : <em>observer, une expérience, une hypothèse</em>. En géographie : <em>un plan, une légende, un quartier</em>.</p>
+      <h4>Le jeu des dix mots</h4>
+      <p>Pars d'un mot. Trouve vite dix mots du même thème, de plusieurs classes.</p>
+      <div class="exemple">forêt → arbre, lisière, sentier (noms) ; planter, défricher, s'enfoncer (verbes) ; dense, sombre, profond (adjectifs) ; silencieusement (adverbe)</div>
+      <h4>Ton répertoire</h4>
+      <p>Note chaque mot nouveau dans un carnet, par thème. Écris son sens et une phrase. Réutilise-le ensuite dans un texte.</p>
+      <h4>Pièges fréquents</h4>
+      <ul>
+        <li>Un champ lexical n'est pas une famille de mots. <em>forêt</em> et <em>arbre</em> ont le même thème, mais pas le même radical.</li>
+        <li><em>Avoir une peur bleue</em> ne parle pas de la couleur : c'est le sens figuré.</li>
+      </ul>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul>
+        <li>Ranger des mots par thème ou par classe.</li>
+        <li>Décrire un personnage avec des mots précis.</li>
+        <li>Utiliser les mots appris dans tes phrases.</li>
+      </ul>`},
+    {id: "relire-copier-ce2", title: "La copie, la dictée et la relecture", content: `
+      <h4>Bien copier</h4>
+      <div class="regle">Copie par <strong>groupes de mots</strong>, pas lettre par lettre. Tu vas plus vite et tu fais moins d'erreurs.</div>
+      <p>1. Je lis tout le texte. 2. Je lis un groupe de mots. 3. Je repère les difficultés : accents, lettres doubles, lettres muettes. 4. Je garde le groupe en tête et je l'écris. 5. Je vérifie avec le modèle.</p>
+      <div class="exemple">Le petit renard / traverse la forêt / avant la nuit.<br>Je copie en trois fois.</div>
+      <p>Respecte la <strong>mise en page</strong> : le titre, les retours à la ligne, les tirets, les lignes sautées. À la fin, cherche les mots oubliés. À la fin de l'année, tu dois copier une dizaine de lignes sans erreur.</p>
+      <h4>Réussir une dictée</h4>
+      <p>Écoute toute la phrase et pense à son sens. Écris. Puis réfléchis à chaque mot : est-ce un nom, un verbe, un adjectif, un adverbe ?</p>
+      <div class="exemple">Les petites filles joyeuses chantent toujours.<br>filles : nom féminin pluriel, donc -s.<br>petites, joyeuses : adjectifs accordés avec « filles », donc féminin pluriel, -es.<br>chantent : verbe. Le sujet est « les petites filles joyeuses », donc « elles », donc -ent.<br>toujours : adverbe invariable. Son s est toujours là.</div>
+      <h4>Écrire un mot inconnu</h4>
+      <ul>
+        <li>Cherche un mot de la même famille : <em>beau</em> aide à écrire <em>beauté</em>.</li>
+        <li>Cherche un mot qui se ressemble : <em>maison, raison, saison</em>.</li>
+        <li>Découpe le mot : <em>in + visible, re + faire</em>.</li>
+        <li>Vérifie dans le dictionnaire, ton cahier ou les affichages.</li>
+      </ul>
+      <h4>Relire son texte : un contrôle à la fois</h4>
+      <ul>
+        <li><strong>Le sens</strong> : rien ne manque, tout est dans l'ordre.</li>
+        <li><strong>Les phrases</strong> : majuscules et points.</li>
+        <li><strong>Les verbes</strong> : je cherche le sujet de chaque verbe, puis j'accorde.</li>
+        <li><strong>Les groupes nominaux</strong> : je vérifie le genre et le nombre.</li>
+        <li><strong>Les mots</strong> : je vérifie les accents, les homophones et les mots difficiles.</li>
+      </ul>
+      <h4>Transformer une phrase</h4>
+      <p>Change un seul élément. Puis corrige tout ce qui doit changer avec lui.</p>
+      <div class="exemple">La petite fille veut boire un chocolat.<br>Au masculin pluriel : Les petits garçons veulent boire un chocolat.<br>Avec « je », au passé composé : J'ai voulu boire un chocolat.</div>
+      <h4>Pièges fréquents</h4>
+      <ul>
+        <li>Tout relire en une seule fois : on oublie des erreurs.</li>
+        <li>Mettre -ent à un nom ou -s à un verbe avec « ils » : <em>les amis arrivent</em>.</li>
+      </ul>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul>
+        <li>Copier sans erreur et respecter la mise en page.</li>
+        <li>Expliquer pourquoi tu écris un mot ainsi.</li>
         <li>Relire et corriger ton texte avec méthode.</li>
       </ul>`}
   ],
   periods: [
-    {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["phrase-ce2","sujet-verbe-ce2","classes-mots-ce2"]},
+    {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["phrase-ce2","sujet-verbe-ce2","classes-mots-ce2","types-textes-ce2"]},
     {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["verbe-accord-ce2","present-ce2","groupe-nominal-ce2","sens-mots-ce2"]},
-    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["futur-ce2","homophones-ce2","familles-mots-ce2"]},
-    {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["imparfait-ce2","sons-lettres-ce2","comprendre-texte-ce2"]},
-    {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["passe-compose-ce2","relations-mots-ce2","ecrire-texte-ce2"]},
-    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["phrase-ce2","sujet-verbe-ce2","classes-mots-ce2","verbe-accord-ce2","present-ce2","groupe-nominal-ce2","sens-mots-ce2","futur-ce2","homophones-ce2","familles-mots-ce2","imparfait-ce2","sons-lettres-ce2","comprendre-texte-ce2","passe-compose-ce2","relations-mots-ce2","ecrire-texte-ce2"]}
+    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["futur-ce2","homophones-ce2","familles-mots-ce2","mots-themes-ce2"]},
+    {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["imparfait-ce2","sons-lettres-ce2","comprendre-texte-ce2","culture-litteraire-ce2"]},
+    {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["passe-compose-ce2","relations-mots-ce2","ecrire-texte-ce2","relire-copier-ce2"]},
+    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["phrase-ce2","sujet-verbe-ce2","classes-mots-ce2","types-textes-ce2","verbe-accord-ce2","present-ce2","groupe-nominal-ce2","sens-mots-ce2","futur-ce2","homophones-ce2","familles-mots-ce2","mots-themes-ce2","imparfait-ce2","sons-lettres-ce2","comprendre-texte-ce2","culture-litteraire-ce2","passe-compose-ce2","relations-mots-ce2","ecrire-texte-ce2","relire-copier-ce2"]}
   ]
 };

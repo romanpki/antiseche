@@ -8,7 +8,7 @@ COURS["francais-cm1"] = {
   cardClass: "francais-cm1",
   themeClass: "francais-theme",
   badgeClass: "badge-cm1",
-  desc: "Grammaire · Conjugaison · Orthographe · Vocabulaire · Lecture et écriture",
+  desc: "Grammaire · Conjugaison · Orthographe et vocabulaire · Littérature · Écriture",
   themes: [
     {id: "phrases-cm1", title: "Types et formes de phrases", content: `
       <h4>La phrase</h4>
@@ -27,6 +27,13 @@ COURS["francais-cm1"] = {
         <li><strong>Forme exclamative</strong> : elle montre une émotion (joie, surprise, colère). Elle finit par un point d'exclamation. <em>Comme ce gâteau est bon ! Quelle belle journée !</em></li>
       </ul>
       <div class="exemple">« Ne cours pas dans le couloir ! » : type impératif, formes négative et exclamative.</div>
+      <h4>L'effet dans un texte</h4>
+      <ul>
+        <li>Une <strong>déclarative</strong> informe ou fait avancer l'histoire.</li>
+        <li>Une <strong>interrogative</strong> fait réfléchir le lecteur ou crée du suspense : <em>Qui a ouvert la porte ?</em></li>
+        <li>Une <strong>impérative</strong> guide le lecteur (recette, règle du jeu) ou montre qu'un personnage commande.</li>
+        <li>La forme <strong>exclamative</strong> fait sentir l'émotion d'un personnage. La forme <strong>négative</strong> refuse, interdit ou dit ce qui manque.</li>
+      </ul>
       <h4>Quatre façons de poser une question</h4>
       <ul>
         <li><strong>Inversion du sujet</strong> : Comprenez-vous ? Le verbe et le pronom sont reliés par un trait d'union.</li>
@@ -139,6 +146,9 @@ COURS["francais-cm1"] = {
         <tr><td>… et moi</td><td>nous</td><td>Nina et moi jouons.</td></tr>
         <tr><td>… et toi</td><td>vous</td><td>Nina et toi jouez.</td></tr>
       </table>
+      <h4>Transformer une phrase : toute la chaîne change</h4>
+      <p>Quand tu changes le sujet, vérifie le verbe, puis les mots qui s'accordent avec le sujet. Avec l'auxiliaire être, le participe passé s'accorde aussi.</p>
+      <div class="exemple">La petite fille joue. Les petite<strong>s</strong> fille<strong>s</strong> joue<strong>nt</strong>.<br>Mon voisin est arrivé. Me<strong>s</strong> voisine<strong>s</strong> <strong>sont</strong> arrivé<strong>es</strong>.<br>Je change le temps : Les petites filles <strong>jouaient</strong>. Les petites filles <strong>joueront</strong>. Le sujet ne change pas, la personne non plus.</div>
       <h4>Les marques de personne</h4>
       <p>Elles se répètent à presque tous les temps : <strong>-s</strong> avec tu, <strong>-ons</strong> avec nous, <strong>-ez</strong> avec vous, <strong>-nt</strong> avec ils et elles. Attention à tu peux, tu veux (-x) et à vous êtes, vous faites, vous dites.</p>
       <h4>Pièges fréquents</h4>
@@ -234,6 +244,10 @@ COURS["francais-cm1"] = {
         <tr><td>ce, cet</td><td>cette</td><td>ces</td></tr>
         <tr><td>notre, votre, leur</td><td>notre, votre, leur</td><td>nos, vos, leurs</td></tr>
       </table>
+      <h4>Transformer un groupe dans une phrase</h4>
+      <p>Si le groupe est sujet, le verbe change aussi.</p>
+      <div class="exemple">Du singulier au pluriel : Un cheval noir galope. De<strong>s</strong> chev<strong>aux</strong> noir<strong>s</strong> galope<strong>nt</strong>.<br>Du masculin au féminin : Le nouveau directeur parle. L<strong>a</strong> nouve<strong>lle</strong> direct<strong>rice</strong> parle.</div>
+      <p>Je justifie : « noirs » prend un -s, car il s'accorde avec « chevaux », nom masculin pluriel.</p>
       <h4>Exemple résolu</h4>
       <div class="exemple">Accorde : (ce) (vieux) maisons (blanc).<br>Nom noyau : « maisons », féminin pluriel. Réponse : <strong>ces vieilles maisons blanches</strong>.</div>
       <h4>Pièges fréquents</h4>
@@ -269,12 +283,13 @@ COURS["francais-cm1"] = {
       <div class="exemple">Le maître parle aux élèves. Il parle à qui ? « aux élèves » : COI du verbe « parler ». Il <strong>leur</strong> parle.<br>Je me souviens de ce voyage. Je me souviens de quoi ? « de ce voyage » : COI.</div>
       <h4>Les cinq manipulations</h4>
       <ul>
-        <li><strong>Supprimer</strong> : la phrase reste-t-elle correcte ?</li>
-        <li><strong>Déplacer</strong> : le groupe peut-il changer de place ?</li>
-        <li><strong>Remplacer</strong> (substitution) : par quel pronom ?</li>
-        <li><strong>Ajouter</strong> (addition) : je complète la phrase avec un groupe circonstanciel.</li>
-        <li><strong>Encadrer</strong> : « c'est … qui » montre le sujet ; « c'est … que » montre un complément.</li>
+        <li><strong>Supprimer</strong> (suppression ou effacement) : la phrase reste-t-elle correcte ?</li>
+        <li><strong>Déplacer</strong> (déplacement) : le groupe peut-il changer de place ?</li>
+        <li><strong>Remplacer</strong> (remplacement ou substitution) : par quel pronom ?</li>
+        <li><strong>Ajouter</strong> (ajout ou addition) : je complète la phrase avec un groupe circonstanciel.</li>
+        <li><strong>Encadrer</strong> (encadrement) : « c'est … qui » montre le sujet ; « c'est … que » montre un complément.</li>
       </ul>
+      <p>Ces manipulations servent aussi à améliorer un texte : <em>Le lion rugit. La nuit, le vieux lion rugit dans la savane.</em></p>
       <h4>Analyser une phrase : méthode</h4>
       <p>1) Je souligne le verbe conjugué. 2) Je cherche le sujet avec « c'est … qui ». 3) J'essaie de déplacer et de supprimer les autres groupes : ceux qui bougent sont circonstanciels. 4) Je regarde ce qui reste : sans petit mot, c'est un COD ; avec à ou de, c'est un COI.</p>
       <div class="exemple">Dans le parc, les enfants lancent un ballon.<br>Verbe : lancent. Sujet : les enfants. Groupe circonstanciel : dans le parc. COD : un ballon.</div>
@@ -388,13 +403,19 @@ COURS["francais-cm1"] = {
         <tr><td>vous</td><td>pouvez</td><td>voyez</td><td>voulez</td><td>prenez</td></tr>
         <tr><td>ils, elles</td><td>peuvent</td><td>voient</td><td>veulent</td><td>prennent</td></tr>
       </table>
+      <h4>Les marques de personne au présent</h4>
+      <table><tr><th></th><th>je</th><th>tu</th><th>il, elle, on</th><th>nous</th><th>vous</th><th>ils, elles</th></tr>
+        <tr><td>1er groupe</td><td>-e</td><td>-es</td><td>-e</td><td>-ons</td><td>-ez</td><td>-ent</td></tr>
+        <tr><td>2e groupe et souvent 3e groupe</td><td>-s</td><td>-s</td><td>-t</td><td>-ons</td><td>-ez</td><td>-ent</td></tr>
+      </table>
+      <p>À part : je peux, je veux (-x) ; il prend (rien après le d) ; il va ; ils font, ils vont. Le présent n'a pas de marque de temps, alors que l'imparfait a -ai- ou -i- et le futur a -r-.</p>
       <h4>Les verbes en -er dont le radical change</h4>
       <ul>
         <li><strong>-cer</strong> : ç devant o, pour garder le son [s]. <em>nous lançons</em>.</li>
         <li><strong>-ger</strong> : on ajoute e devant o. <em>nous mangeons</em>.</li>
         <li><strong>-yer</strong> : y devient i devant un e muet. <em>j'envoie, ils nettoient, nous nettoyons</em>. Avec -ayer, deux écritures sont permises : je paie ou je paye.</li>
         <li><strong>-eler, -eter</strong> : appeler, jeter et leur famille doublent la consonne : <em>j'appelle, il jette, nous appelons</em>. Les autres prennent le plus souvent un accent grave : <em>je gèle, elle achète</em>.</li>
-        <li><strong>e ou é avant la dernière syllabe</strong> : il devient è. <em>lever : je lève, nous levons ; espérer : j'espère, nous espérons</em>.</li>
+        <li><strong>e ou é dans l'avant-dernière syllabe de l'infinitif</strong> : il devient è quand la syllabe suivante est muette. <em>lever : je lève, nous levons ; espérer : j'espère, nous espérons</em>.</li>
       </ul>
       <h4>Pièges fréquents</h4>
       <ul>
@@ -498,6 +519,7 @@ COURS["francais-cm1"] = {
       <ul>
         <li><strong>-yer</strong> : y devient i. <em>nettoyer : je nettoierai ; essuyer : tu essuieras</em>. Attention : envoyer donne j'<strong>enverrai</strong>.</li>
         <li><strong>appeler, jeter</strong> : la consonne est doublée partout. <em>j'appellerai, nous jetterons</em>.</li>
+        <li><strong>espérer</strong> : deux écritures sont admises, <em>j'espérerai</em> ou <em>j'espèrerai</em>.</li>
         <li><strong>geler, acheter, lever</strong> : accent grave. <em>il gèlera, nous achèterons, je lèverai</em>.</li>
         <li><strong>-cer et -ger</strong> : rien ne change. <em>je lancerai, nous mangerons</em>.</li>
       </ul>
@@ -758,6 +780,8 @@ COURS["francais-cm1"] = {
         <li><strong>Implicite</strong> : ce n'est pas écrit, mais des indices permettent de le deviner. J'ajoute ce que je sais déjà.</li>
       </ul>
       <div class="exemple">« Nour secoua son parapluie et posa ses bottes trempées dans l'entrée. »<br>Explicite : Nour pose ses bottes dans l'entrée.<br>Implicite : il pleut dehors. Indices : le parapluie, les bottes trempées.</div>
+      <h4>Quand je ne comprends plus</h4>
+      <p>1) Je m'arrête et je relis la phrase. 2) Je cherche qui fait quoi. 3) J'imagine la scène dans ma tête. 4) Je devine le mot inconnu avec le contexte. 5) Je redis le passage avec mes mots. 6) Je vérifie mon hypothèse de départ et j'en fais une autre pour la suite.</p>
       <h4>Suivre les personnages</h4>
       <p>Un personnage peut être désigné de plusieurs façons : <em>le renard, il, l'animal, ce rusé voleur</em>. Je cherche toujours de qui on parle.</p>
       <h4>Répondre à une question</h4>
@@ -787,7 +811,7 @@ COURS["francais-cm1"] = {
       <h4>Plusieurs sortes d'écrits</h4>
       <ul>
         <li><strong>Raconter</strong> : qui, où, quand, puis un problème, des actions et une fin.</li>
-        <li><strong>Imaginer la suite</strong> : je garde les mêmes personnages, le même temps et le même narrateur.</li>
+        <li><strong>Imaginer la suite</strong> : je garde les mêmes personnages, les mêmes temps et le même narrateur.</li>
         <li><strong>Expliquer</strong> : je donne les étapes ou les causes, avec des mots précis.</li>
         <li><strong>Donner son avis</strong> : je dis ce que je pense, puis pourquoi. <em>Je pense que … parce que …</em></li>
         <li><strong>Résumer une leçon</strong> : je garde l'essentiel, avec mes mots.</li>
@@ -836,14 +860,207 @@ COURS["francais-cm1"] = {
         <li>Écrire un texte court et cohérent à partir d'un brouillon.</li>
         <li>Choisir la bonne ponctuation.</li>
         <li>Améliorer ton texte à partir de conseils.</li>
+      </ul>`},
+    {id: "culture-litteraire-cm1", title: "Héros, merveilleux et morale", content: `
+      <h4>Pourquoi lire des histoires ?</h4>
+      <p>Au CM1 et au CM2, tes lectures tournent autour de grands thèmes : les héros, le merveilleux et l'étrange, les autres vies, la morale, la poésie, et la découverte de soi. Chaque livre te pose une question.</p>
+      <h4>Héroïnes et héros</h4>
+      <p>Le <strong>héros</strong> ou l'<strong>héroïne</strong> est le personnage principal. Ce n'est pas toujours quelqu'un de très fort. Il peut être petit, rusé, peureux ou se tromper.</p>
+      <ul>
+        <li>Ses <strong>qualités</strong> : courage, ruse, générosité, patience.</li>
+        <li>Ses <strong>faiblesses</strong> : peur, orgueil, colère.</li>
+        <li>Ses <strong>motivations</strong> : ce qui le pousse à agir (sauver quelqu'un, rentrer chez lui, être libre).</li>
+      </ul>
+      <div class="exemple">Dans le conte de Charles Perrault, le Petit Poucet est le plus petit de ses frères et on ne l'écoute pas. Pourtant, c'est lui qui les sauve, grâce à sa ruse. Sa faiblesse : il est petit. Sa motivation : sauver sa famille.</div>
+      <h4>Le merveilleux et l'étrange</h4>
+      <table><tr><th></th><th>Merveilleux</th><th>Étrange</th></tr>
+        <tr><td>Ce qui se passe</td><td>de la magie : fées, ogres, animaux qui parlent</td><td>un fait bizarre, difficile à expliquer</td></tr>
+        <tr><td>Réaction</td><td>les personnages trouvent cela normal</td><td>les personnages sont inquiets ou doutent</td></tr>
+        <tr><td>Exemple</td><td>La fée changea la citrouille en carrosse.</td><td>Chaque nuit, l'horloge cassée sonnait treize coups.</td></tr>
+      </table>
+      <p>Ces histoires parlent de la peur, du rêve et de la curiosité. Demande-toi : qu'est-ce que je ressens, et quels mots me font ressentir cela ?</p>
+      <h4>Vivre d'autres vies</h4>
+      <p>Un récit te met à la place d'un enfant d'un autre pays ou d'une autre époque. <strong>S'identifier</strong> à un personnage, c'est se sentir proche de lui. On peut aussi ne pas être d'accord avec lui. Comprendre ce qu'un autre ressent s'appelle l'<strong>empathie</strong>.</p>
+      <h4>La morale</h4>
+      <p>La <strong>morale</strong> est la leçon que l'on tire d'une histoire. Dans une fable, elle est parfois écrite au début ou à la fin, et parfois à deviner.</p>
+      <div class="exemple">Dans « Le Lièvre et la Tortue », Jean de La Fontaine écrit : « Rien ne sert de courir ; il faut partir à point. » Le lièvre, trop sûr de lui, part trop tard et perd la course. Leçon : mieux vaut s'y prendre à temps que compter sur sa facilité.</div>
+      <p>Tu as le droit de discuter une morale : le personnage a-t-il été juste ? Quelles sont les conséquences de son acte pour les autres ? Les histoires parlent souvent de justice, de liberté, de tolérance, de respect des différences et de protection de la nature.</p>
+      <h4>Se découvrir avec les autres</h4>
+      <p>Au fil du récit, un personnage <strong>change</strong> grâce à ses rencontres et à ses épreuves. Compare-le au début et à la fin.</p>
+      <div class="exemple">Début : Malo n'ose parler à personne. Milieu : il aide une voisine à retrouver son chien. Fin : il invite ses voisins à une fête. Ce qui a changé : il a pris confiance en lui.</div>
+      <h4>Méthode : présenter un personnage</h4>
+      <p>1) Je dis qui il est. 2) Je donne une qualité et une faiblesse. 3) Je dis ce qu'il veut. 4) Je prouve avec une action du texte. 5) Je donne mon avis.</p>
+      <h4>Pièges fréquents</h4>
+      <ul>
+        <li>Le héros n'est pas toujours parfait ni toujours gentil.</li>
+        <li>La morale n'est pas le résumé : c'est la leçon.</li>
+      </ul>
+      <div class="regle">🔑 Devant un personnage, demande-toi : que veut-il ? que fait-il ? a-t-il raison ? a-t-il changé ?</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul>
+        <li>Décrire un héros avec ses qualités, ses faiblesses et ses motivations.</li>
+        <li>Reconnaître le merveilleux et l'étrange.</li>
+        <li>Expliquer une morale et donner ton avis.</li>
+        <li>Relier un livre à un autre livre ou à ta vie.</li>
+      </ul>`},
+    {id: "poesie-cm1", title: "La poésie", content: `
+      <h4>À quoi reconnaît-on un poème ?</h4>
+      <ul>
+        <li>Un <strong>vers</strong> est une ligne du poème.</li>
+        <li>Une <strong>strophe</strong> est un groupe de vers, séparé des autres par une ligne blanche. Une strophe de quatre vers est un <strong>quatrain</strong>.</li>
+        <li>Une <strong>rime</strong> est le même son à la fin de deux vers.</li>
+        <li>Un <strong>recueil</strong> est un livre qui réunit des poèmes.</li>
+      </ul>
+      <p>Attention : certains poèmes n'ont pas de rimes. Ce qui compte surtout, ce sont les images, les sons et l'émotion.</p>
+      <h4>Un exemple</h4>
+      <div class="exemple">Le vent se promène au jardin,<br>Il feuillette un livre d'images,<br>Il ébouriffe le vieux pin<br>Et fait danser tous les feuillages.</div>
+      <p>C'est un quatrain. « Jardin » rime avec « pin », et « images » rime avec « feuillages ». Les rimes alternent : on dit qu'elles sont <strong>croisées</strong>. Le vent agit comme une personne : il se promène et feuillette un livre.</p>
+      <h4>Les sortes de rimes</h4>
+      <table><tr><th>Rimes</th><th>Ordre des sons</th></tr>
+        <tr><td>suivies</td><td>A A B B</td></tr>
+        <tr><td>croisées</td><td>A B A B</td></tr>
+        <tr><td>embrassées</td><td>A B B A</td></tr>
+      </table>
+      <h4>Le poète joue avec les mots</h4>
+      <ul>
+        <li><strong>Avec les images</strong> : il compare deux choses. <em>La lune ronde comme une assiette.</em></li>
+        <li><strong>Avec les sons</strong> : il répète un son. <em>Le serpent siffle sous les saules.</em></li>
+        <li><strong>Avec la forme</strong> : il dessine avec les lignes du texte. C'est un <strong>calligramme</strong>.</li>
+        <li><strong>Avec les règles</strong> : il invente des mots, change l'ordre des mots ou supprime la ponctuation. Ce n'est pas une faute, c'est un choix.</li>
+      </ul>
+      <div class="exemple">« Il neigeotte des plumettes. » Les mots « neigeotte » et « plumettes » sont inventés. On les comprend grâce à neige et à plume, et au suffixe -ette, qui veut dire « petit ».</div>
+      <h4>Dire ce que l'on ressent</h4>
+      <p>Il n'y a pas une seule bonne réponse, mais il faut s'appuyer sur les mots du poème.</p>
+      <div class="exemple">« Ce poème me paraît joyeux, parce que le vent <em>se promène</em> et <em>fait danser</em> les feuilles. »</div>
+      <h4>Écrire un poème : méthode</h4>
+      <ul>
+        <li>1. Je choisis un sujet simple : la pluie, un objet, une couleur.</li>
+        <li>2. Je note des mots : ce que je vois, entends, sens, ressens.</li>
+        <li>3. Je fais des images avec « comme ».</li>
+        <li>4. J'écris un vers par ligne. Je peux répéter le même début : <em>J'aime … J'aime …</em></li>
+        <li>5. Je lis à voix haute et je change les mots qui sonnent mal.</li>
+      </ul>
+      <h4>Apprendre et réciter</h4>
+      <p>J'apprends strophe par strophe. Je cherche d'abord le sens, puis je répète. Quand je récite, je fais des pauses et je mets le ton.</p>
+      <h4>Pièges fréquents</h4>
+      <ul>
+        <li>Un vers n'est pas forcément une phrase : la phrase peut continuer à la ligne suivante.</li>
+        <li>Une rime s'entend. Deux mots peuvent rimer sans s'écrire pareil : <em>pain, matin</em>.</li>
+        <li>Une fable est souvent en vers, mais elle raconte aussi une histoire.</li>
+      </ul>
+      <div class="regle">🔑 Vers = ligne. Strophe = groupe de vers. Rime = même son en fin de vers. Un poème se reconnaît aussi à ses images et à ses jeux sur les mots.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul>
+        <li>Compter les vers et les strophes, trouver les rimes.</li>
+        <li>Repérer une image ou un mot inventé, et dire l'effet produit.</li>
+        <li>Écrire quelques vers sur un sujet simple.</li>
+      </ul>`},
+    {id: "vocabulaire-matieres-cm1", title: "Les mots des matières", content: `
+      <h4>Chaque matière a ses mots</h4>
+      <p>Pour bien comprendre une leçon, il faut connaître ses mots précis. Les listes ci-dessous sont des exemples : complète-les avec les mots de ta classe.</p>
+      <table><tr><th>Matière</th><th>Mot</th><th>Sens</th></tr>
+        <tr><td>Mathématiques</td><td>dénominateur</td><td>nombre du bas d'une fraction</td></tr>
+        <tr><td>Mathématiques</td><td>perpendiculaires</td><td>se dit de deux droites qui se coupent à angle droit</td></tr>
+        <tr><td>Sciences</td><td>espèce</td><td>groupe d'êtres vivants qui se ressemblent et peuvent avoir ensemble des petits, eux-mêmes capables d'en avoir</td></tr>
+        <tr><td>Sciences</td><td>hypothèse</td><td>réponse possible, que l'on va vérifier</td></tr>
+        <tr><td>Histoire</td><td>siècle</td><td>durée de cent ans</td></tr>
+        <tr><td>Histoire</td><td>vestige</td><td>reste d'une construction ou d'un objet ancien</td></tr>
+        <tr><td>Géographie</td><td>relief</td><td>formes du terrain : plaines, plateaux, montagnes</td></tr>
+        <tr><td>Géographie</td><td>littoral</td><td>zone où la terre rencontre la mer</td></tr>
+        <tr><td>Enseignement moral et civique</td><td>droit</td><td>ce que la loi permet ou garantit à chacun</td></tr>
+        <tr><td>Arts</td><td>portrait</td><td>image qui représente une personne</td></tr>
+      </table>
+      <h4>Le même mot dans deux matières</h4>
+      <p>Un mot <strong>polysémique</strong> a plusieurs sens. Cherche toujours dans quelle matière tu es.</p>
+      <table><tr><th>Mot</th><th>Un sens</th><th>Un autre sens</th></tr>
+        <tr><td>échelle</td><td>géographie : rapport entre une distance sur la carte et la distance réelle</td><td>objet pour grimper</td></tr>
+        <tr><td>volume</td><td>mathématiques : place occupée dans l'espace</td><td>musique : force du son</td></tr>
+        <tr><td>bouche</td><td>corps : on mange avec</td><td>géographie, au pluriel : endroit où un fleuve se jette dans la mer</td></tr>
+        <tr><td>courant</td><td>sciences : courant électrique</td><td>eau qui avance dans une rivière</td></tr>
+        <tr><td>sujet</td><td>grammaire : il commande le verbe</td><td>thème dont on parle</td></tr>
+      </table>
+      <h4>Ranger les mots pour les retenir</h4>
+      <p>Un mot se retient mieux avec d'autres mots. On peut faire des <strong>boîtes</strong> : un mot <strong>générique</strong> sur l'étiquette, des mots <strong>particuliers</strong> dedans. Le mot générique s'appelle aussi un <strong>hyperonyme</strong>, et les mots particuliers des <strong>hyponymes</strong>.</p>
+      <div class="exemple">siège : tabouret, banc, chaise, fauteuil.<br>cours d'eau : ruisseau, rivière, fleuve, torrent.</div>
+      <p>On peut aussi ranger du plus faible au plus fort, c'est une <strong>gradation</strong> : <em>tiède, chaud, brûlant</em>.</p>
+      <h4>Des expressions qui forment un tout</h4>
+      <p>Plusieurs mots ensemble ont parfois un seul sens. Il ne faut pas les comprendre mot à mot.</p>
+      <ul>
+        <li><em>une poule mouillée</em> : une personne peureuse ;</li>
+        <li><em>sur un pied d'égalité</em> : de façon égale, sans avantage ;</li>
+        <li><em>donner son feu vert</em> : donner l'autorisation.</li>
+      </ul>
+      <h4>Méthode : apprendre un mot nouveau</h4>
+      <p>1) Je note la phrase où je l'ai rencontré. 2) J'écris son sens avec mes mots. 3) J'ajoute sa classe, sa famille, un synonyme ou un contraire. 4) Je l'emploie dans une phrase à moi. 5) Je le relis une semaine plus tard.</p>
+      <div class="exemple">vestige, nom masculin. Phrase lue : « On a trouvé des vestiges romains. » Synonyme : reste. Ma phrase : « Ce mur est le vestige d'un château. »</div>
+      <h4>Pièges fréquents</h4>
+      <ul>
+        <li>Connaître un sens d'un mot ne suffit pas : vérifie qu'il va avec la phrase.</li>
+        <li>Évite « truc », « chose » et « machin » : cherche le mot précis.</li>
+      </ul>
+      <div class="regle">🔑 Un mot nouveau : je le comprends dans sa phrase, je le range avec d'autres, je le réemploie.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul>
+        <li>Expliquer un mot d'une leçon avec tes mots.</li>
+        <li>Choisir le bon sens d'un mot selon la matière.</li>
+        <li>Trouver le mot générique d'une liste.</li>
+        <li>Réemployer les mots appris, à l'oral et à l'écrit.</li>
+      </ul>`},
+    {id: "ecrire-apprendre-cm1", title: "Écrire pour apprendre", content: `
+      <h4>À quoi sert d'écrire en classe ?</h4>
+      <p>On n'écrit pas seulement des histoires. On écrit aussi pour <strong>trier</strong>, <strong>réfléchir</strong>, <strong>comprendre</strong> et <strong>retenir</strong>, dans toutes les matières.</p>
+      <h4>Repérer et trier des informations</h4>
+      <p>Méthode : 1) je lis la question ; 2) je souligne seulement ce qui y répond ; 3) je range dans une liste ou un tableau ; 4) j'écris des mots-clés, pas des phrases entières.</p>
+      <div class="exemple">Texte : « Le hérisson vit dans les haies et les jardins. Tout le monde le trouve mignon. Il mange des insectes et des vers de terre. Il dort pendant l'hiver. »<br>Question : Comment vit le hérisson ?<br>Lieu : haies, jardins. Nourriture : insectes, vers de terre. Hiver : il dort.<br>« Tout le monde le trouve mignon » ne répond pas à la question : je ne le garde pas.</div>
+      <h4>Écrire une hypothèse</h4>
+      <p>Une <strong>hypothèse</strong> est une réponse possible, avant de vérifier. <em>Je pense que le glaçon fondra plus vite au soleil, parce qu'il y fait plus chaud.</em> Après l'expérience ou la lecture, j'écris si elle était juste.</p>
+      <h4>Expliquer un point de vue</h4>
+      <p>Un <strong>point de vue</strong> est ce que l'on pense. Il faut l'expliquer, en trois temps :</p>
+      <ul>
+        <li>1. mon idée : <em>Je pense que …</em></li>
+        <li>2. ma raison : <em>parce que …</em></li>
+        <li>3. un exemple : <em>Par exemple, …</em></li>
+      </ul>
+      <div class="exemple">Je pense que la cour a besoin d'arbres, parce qu'ils donnent de l'ombre. Par exemple, en juin, il n'y a aucun coin frais pour jouer.</div>
+      <h4>Redire l'essentiel d'une leçon</h4>
+      <p><strong>Reformuler</strong>, c'est redire avec ses mots, sans changer le sens.</p>
+      <ul>
+        <li>1. Je relis la leçon et je cache la feuille.</li>
+        <li>2. Je dis à voix haute ce que j'ai compris.</li>
+        <li>3. J'écris deux ou trois phrases avec les mots importants.</li>
+        <li>4. Je compare avec la leçon et avec un camarade : ai-je oublié quelque chose ?</li>
+      </ul>
+      <div class="exemple">Leçon : « Le nom noyau donne son genre et son nombre au déterminant et à l'adjectif. »<br>Reformulation : « Dans un groupe nominal, c'est le nom qui commande. Les autres mots s'accordent avec lui. »</div>
+      <h4>Écrire pour s'entraîner</h4>
+      <p>Une ou deux phrases suffisent pour utiliser une règle ou un mot nouveau.</p>
+      <ul>
+        <li>Avec une règle : <em>J'écris une phrase avec un sujet au pluriel et un adjectif épithète.</em> Les vieux volets claquent.</li>
+        <li>Avec un mot : <em>J'emploie « vestige ».</em> Ce mur est un vestige du château.</li>
+        <li>En transformant : je réécris la phrase à la forme négative ou au futur.</li>
+      </ul>
+      <h4>Améliorer une phrase avec les manipulations</h4>
+      <div class="exemple">Départ : Le chien aboie.<br>J'ajoute : Le <strong>gros</strong> chien aboie <strong>dans la cour</strong>.<br>Je déplace : <strong>Dans la cour</strong>, le gros chien aboie.<br>Je remplace : Dans la cour, le gros chien <strong>grogne</strong>.</div>
+      <h4>Pièges fréquents</h4>
+      <ul>
+        <li>Tout souligner, c'est ne rien trier.</li>
+        <li>Recopier n'est pas reformuler.</li>
+        <li>« C'est bien » ou « c'est nul » ne suffit pas : dis pourquoi.</li>
+      </ul>
+      <div class="regle">🔑 J'écris pour trier (mots-clés), pour expliquer (idée, raison, exemple), pour retenir (avec mes mots).</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul>
+        <li>Choisir et ranger les informations utiles d'un texte.</li>
+        <li>Écrire une hypothèse et un point de vue expliqué.</li>
+        <li>Redire l'essentiel d'une leçon avec tes mots.</li>
+        <li>Écrire une phrase qui applique une règle.</li>
       </ul>`}
   ],
   periods: [
     {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["phrases-cm1","classes-cm1","present-cm1","lecture-cm1"]},
     {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["sujet-verbe-cm1","groupe-nominal-cm1","imparfait-cm1","formation-mots-cm1"]},
-    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["accord-gn-cm1","futur-cm1","sens-mots-cm1"]},
-    {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["complements-cm1","passe-compose-cm1","ecriture-cm1"]},
-    {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["pronoms-cm1","orthographe-mots-cm1"]},
-    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["phrases-cm1","classes-cm1","sujet-verbe-cm1","groupe-nominal-cm1","accord-gn-cm1","complements-cm1","pronoms-cm1","present-cm1","imparfait-cm1","futur-cm1","passe-compose-cm1","formation-mots-cm1","sens-mots-cm1","orthographe-mots-cm1","lecture-cm1","ecriture-cm1"]}
+    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["accord-gn-cm1","futur-cm1","sens-mots-cm1","culture-litteraire-cm1"]},
+    {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["complements-cm1","passe-compose-cm1","ecriture-cm1","ecrire-apprendre-cm1"]},
+    {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["pronoms-cm1","orthographe-mots-cm1","vocabulaire-matieres-cm1","poesie-cm1"]},
+    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["phrases-cm1","classes-cm1","sujet-verbe-cm1","groupe-nominal-cm1","accord-gn-cm1","complements-cm1","pronoms-cm1","present-cm1","imparfait-cm1","futur-cm1","passe-compose-cm1","formation-mots-cm1","sens-mots-cm1","vocabulaire-matieres-cm1","orthographe-mots-cm1","lecture-cm1","culture-litteraire-cm1","poesie-cm1","ecriture-cm1","ecrire-apprendre-cm1"]}
   ]
 };

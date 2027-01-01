@@ -12,12 +12,12 @@ COURS["geo-ce2"] = {
   themes: [
     {id: "reperer-ce2", title: "Se repérer dans l'espace", content: `
       <h4>Dire où se trouve quelque chose</h4>
-      <p>Pour situer un objet ou une personne, on utilise des mots de <strong>position</strong> : devant, derrière, à gauche, à droite, au-dessus, au-dessous, entre, à côté, près, loin, en face.</p>
+      <p>Pour situer un objet ou une personne, on utilise des mots de <strong>position</strong> : devant, derrière, à gauche, à droite, au-dessus, en dessous, sur, sous, entre, à côté, près, loin, en face.</p>
       <div class="exemple">La bibliothèque est en face de la mairie, entre la poste et l'école.</div>
       <h4>Le piège de la gauche et de la droite</h4>
       <p>La gauche et la droite dépendent de la personne. Si quelqu'un est en face de toi, sa droite est du côté de ta gauche.</p>
       <h4>Décrire un trajet</h4>
-      <p>On utilise des mots de <strong>déplacement</strong> : avancer, reculer, tourner à droite, aller tout droit, traverser, longer, faire demi-tour.</p>
+      <p>On utilise des mots de <strong>déplacement</strong> : avancer, reculer, tourner à droite, tourner à gauche, monter, descendre, aller tout droit, traverser, longer, faire demi-tour.</p>
       <p>On donne aussi des <strong>repères</strong> : un feu, une place, une statue.</p>
       <div class="exemple">Sors de l'école. Tourne à gauche. Va tout droit jusqu'au feu. Traverse la rue. La boulangerie est à droite.</div>
       <h4>Les points cardinaux</h4>
@@ -32,7 +32,7 @@ COURS["geo-ce2"] = {
       <ul><li>Situer un objet avec le bon mot.</li><li>Décrire un trajet étape par étape.</li><li>Retrouver les 4 points cardinaux.</li><li>Nommer les plans d'une photo.</li></ul>`},
     {id: "plans-ce2", title: "La maquette, le plan et la carte", content: `
       <h4>Plusieurs façons de représenter un lieu</h4>
-      <ul><li>La <strong>maquette</strong> est un modèle réduit, en volume.</li><li>La <strong>photo oblique</strong> est prise d'en haut, mais de biais. On voit les toits et les façades.</li><li>La <strong>photo verticale</strong> est prise juste au-dessus. On voit surtout les toits.</li><li>Le <strong>plan</strong> est un dessin vu de dessus d'un petit espace : une classe, un quartier.</li><li>La <strong>carte</strong> montre un espace plus grand : une région, un pays, le monde.</li></ul>
+      <ul><li>La <strong>maquette</strong> est un modèle réduit, en volume.</li><li>La <strong>photo oblique</strong> est prise d'en haut, mais de biais. On voit les toits et les façades.</li><li>La <strong>photo verticale</strong> est prise juste au-dessus. On voit surtout les toits.</li><li>Le <strong>plan</strong> est un dessin vu de dessus d'un petit espace : une classe, un quartier.</li><li>La <strong>carte</strong> montre un espace plus grand : une région, un pays, le monde.</li><li>La <strong>carte topographique</strong> montre en détail un lieu et son relief : collines, rivières, routes, villages.</li></ul>
       <h4>Les 4 éléments à chercher</h4>
       <table><tr><th>Élément</th><th>À quoi il sert</th></tr>
         <tr><td>Le titre</td><td>dire ce qui est représenté</td></tr>
@@ -47,6 +47,7 @@ COURS["geo-ce2"] = {
       <div class="exemple">La mairie est en C3 : je cherche la colonne C, puis la ligne 3. La mairie est dans la case où elles se croisent.</div>
       <h4>Dessiner un plan</h4>
       <p><strong>1.</strong> J'imagine le lieu vu du dessus.<br><strong>2.</strong> Je dessine le contour.<br><strong>3.</strong> Je place les éléments fixes : portes, murs, bâtiments.<br><strong>4.</strong> Je choisis des couleurs et des symboles simples.<br><strong>5.</strong> J'écris la légende et le titre.</p>
+      <p>Pour le plan de l'école, je place par exemple la cour, les classes, la cantine, le préau et le portail. Je peux ensuite dessiner mon quartier, puis un lieu découvert pendant une sortie.</p>
       <h4>Le piège</h4>
       <p>Sur un plan, on ne dessine pas une table avec ses quatre pieds. Vue de dessus, on voit seulement un rectangle.</p>
       <h4>Ce que tu dois savoir faire</h4>
@@ -60,13 +61,22 @@ COURS["geo-ce2"] = {
       <h4>Les 6 continents</h4>
       <p>Un <strong>continent</strong> est une très grande étendue de terre : l'<strong>Afrique</strong>, l'<strong>Amérique</strong>, l'<strong>Antarctique</strong>, l'<strong>Asie</strong>, l'<strong>Europe</strong> et l'<strong>Océanie</strong>. L'Asie est le plus grand. Certains livres comptent deux Amériques : ils trouvent alors 7 continents.</p>
       <h4>Les 5 océans</h4>
-      <p>Un <strong>océan</strong> est une immense étendue d'eau salée : l'océan <strong>Pacifique</strong> (le plus grand), <strong>Atlantique</strong>, <strong>Indien</strong>, <strong>Austral</strong> et <strong>Arctique</strong>. Une <strong>mer</strong> est plus petite, comme la mer Méditerranée.</p>
+      <p>Un <strong>océan</strong> est une immense étendue d'eau salée : l'océan <strong>Pacifique</strong> (le plus grand), <strong>Atlantique</strong>, <strong>Indien</strong>, <strong>Austral</strong> et <strong>Arctique</strong>. Une <strong>mer</strong> est plus petite, comme la mer Méditerranée, la mer du Nord ou la mer Rouge.</p>
       <p>L'eau couvre environ 7 dixièmes de la Terre. Vue de l'espace, la Terre paraît bleue.</p>
+      <h4>Des pays sur chaque continent</h4>
+      <table><tr><th>Continent</th><th>Exemples de pays</th></tr>
+        <tr><td>Europe</td><td>France, Espagne, Allemagne</td></tr>
+        <tr><td>Afrique</td><td>Sénégal, Égypte, Kenya</td></tr>
+        <tr><td>Amérique</td><td>Canada, États-Unis, Brésil</td></tr>
+        <tr><td>Asie</td><td>Chine, Inde, Japon</td></tr>
+        <tr><td>Océanie</td><td>Australie, Nouvelle-Zélande</td></tr>
+        <tr><td>Antarctique</td><td>aucun pays, mais des bases scientifiques</td></tr></table>
       <h4>Du plus petit au plus grand espace</h4>
       <div class="exemple">Mon quartier, ma commune, ma région, la France, l'Europe, le monde.</div>
       <h4>Situer un lieu</h4>
       <p><strong>1.</strong> Je cherche son continent.<br><strong>2.</strong> Je regarde l'océan ou la mer la plus proche.<br><strong>3.</strong> Je dis s'il est au nord ou au sud de l'équateur.</p>
       <div class="exemple">La France métropolitaine est en Europe, dans l'hémisphère Nord, au bord de l'océan Atlantique.</div>
+      <p>Sur un écran, je tape le nom du lieu. Puis je <strong>dézoome</strong> : je vois la région, le pays, enfin le continent.</p>
       <h4>Les pièges</h4>
       <p>L'<strong>Arctique</strong> est un océan autour du pôle Nord. L'<strong>Antarctique</strong> est un continent autour du pôle Sud. L'Afrique est un continent et non un pays : elle compte 54 pays.</p>
       <h4>Ce que tu dois savoir faire</h4>
@@ -85,8 +95,10 @@ COURS["geo-ce2"] = {
       <p>Quand c'est l'été en France, c'est l'hiver en Australie.</p>
       <h4>Les formes de la Lune</h4>
       <p>La Lune ne fabrique pas de lumière. Le Soleil l'éclaire. Nous voyons une partie éclairée qui change : <strong>nouvelle lune</strong>, croissant, <strong>premier quartier</strong>, <strong>pleine lune</strong>, dernier quartier. Tout recommence au bout d'environ 29 jours et demi : c'est une <strong>lunaison</strong>.</p>
-      <h4>Refaire le jour et la nuit</h4>
+      <h4>Refaire le jour, la nuit et la lunaison</h4>
       <p>Prends une lampe : c'est le Soleil. Prends une balle avec une gommette : c'est la Terre. Éclaire la balle et fais-la tourner sur elle-même. La gommette passe du jour à la nuit.</p>
+      <p>Pour la Lune, tiens une petite balle blanche à bout de bras, un peu plus haut que ta tête, et tourne lentement sur toi-même. La lampe reste à la même place. Ta tête est la Terre, la balle est la Lune. Tu vois un croissant, une moitié, puis toute la face éclairée. Pour les saisons, garde la balle penchée toujours du même côté et fais-lui faire le tour de la lampe.</p>
+      <p>Ne regarde jamais le Soleil en face : il peut brûler tes yeux.</p>
       <h4>Les pièges</h4>
       <ul><li>Le Soleil semble bouger dans le ciel. En fait, c'est la Terre qui tourne.</li><li>On croit parfois qu'en été la Terre est plus près du Soleil. C'est faux. S'il fait plus chaud, c'est parce que la Terre est penchée.</li></ul>
       <h4>Ce que tu dois savoir faire</h4>
@@ -111,11 +123,18 @@ COURS["geo-ce2"] = {
         <tr><td>le Rhône</td><td>la mer Méditerranée</td></tr>
         <tr><td>le Rhin (frontière avec l'Allemagne)</td><td>la mer du Nord, aux Pays-Bas</td></tr></table>
       <h4>Les grandes villes</h4>
-      <p>Les communes les plus peuplées sont <strong>Paris</strong> (environ 2 millions d'habitants), <strong>Marseille</strong>, <strong>Lyon</strong>, <strong>Toulouse</strong> et <strong>Nice</strong>. Sur une carte des villes, plus le rond est gros, plus la ville est peuplée.</p>
+      <table><tr><th>Commune</th><th>Habitants (environ, en 2022)</th></tr>
+        <tr><td>Paris</td><td>2 100 000</td></tr>
+        <tr><td>Marseille</td><td>880 000</td></tr>
+        <tr><td>Lyon</td><td>520 000</td></tr>
+        <tr><td>Toulouse</td><td>510 000</td></tr>
+        <tr><td>Nice</td><td>350 000</td></tr></table>
+      <p>Une <strong>carte thématique</strong> parle d'un seul sujet, par exemple les villes. Chaque ville est un rond. Plus le rond est gros, plus la ville est peuplée. La légende donne la taille des ronds.</p>
+      <div class="exemple">Sur cette carte, le rond de Paris est bien plus gros que celui de Nice. Marseille est au sud-est, au bord de la mer Méditerranée.</div>
       <h4>Le piège</h4>
       <p>Un <strong>fleuve</strong> se jette dans la mer. Une <strong>rivière</strong> se jette dans un autre cours d'eau.</p>
       <h4>Ce que tu dois savoir faire</h4>
-      <ul><li>Montrer la France sur une carte d'Europe et du monde.</li><li>Placer Paris, les mers et les montagnes.</li><li>Nommer ta commune et ta région.</li><li>Lire une carte des villes.</li></ul>`},
+      <ul><li>Montrer la France sur une carte d'Europe et du monde.</li><li>Placer Paris, les mers et les montagnes.</li><li>Nommer ta commune et ta région.</li><li>Lire une carte des villes.</li><li>Comparer la population de grandes villes dans un tableau.</li></ul>`},
     {id: "paysages-ce2", title: "Les paysages de France", content: `
       <h4>Qu'est-ce qu'un paysage ?</h4>
       <p>Un <strong>paysage</strong> est ce que l'on voit d'un lieu. On y trouve des éléments <strong>naturels</strong> (relief, eau, plantes) et des éléments <strong>construits par les humains</strong> (maisons, routes, ponts).</p>
@@ -125,6 +144,9 @@ COURS["geo-ce2"] = {
         <tr><td>La campagne (paysage rural)</td><td>champs, prés, villages, fermes</td><td>cultiver, élever des animaux, habiter</td></tr>
         <tr><td>La montagne</td><td>sommets, pentes, vallées, forêts</td><td>élever des animaux, skier, marcher</td></tr>
         <tr><td>Le littoral (bord de mer)</td><td>plages, falaises, ports</td><td>pêcher, se baigner, transporter</td></tr></table>
+      <h4>Des lieux de vie en France</h4>
+      <ul><li><strong>Lyon</strong> est une grande ville, au bord du Rhône et de la Saône.</li><li>La <strong>Beauce</strong>, au sud-ouest de Paris, est une campagne plate avec d'immenses champs de céréales.</li><li><strong>Chamonix</strong> est une ville des Alpes, au pied du mont Blanc.</li><li><strong>Étretat</strong>, sur la Manche, est connu pour ses hautes falaises blanches.</li><li>Outre-mer, la <strong>Guyane</strong> est presque toute couverte par la forêt tropicale. <strong>La Réunion</strong> est une île avec un volcan actif.</li></ul>
+      <p>Un <strong>massif montagneux</strong> est un ensemble de montagnes.</p>
       <h4>Les mots du relief</h4>
       <ul><li><strong>Plaine</strong> : grande étendue plate et basse.</li><li><strong>Plateau</strong> : étendue plate en hauteur, coupée par des vallées.</li><li><strong>Colline</strong> : petite hauteur arrondie.</li><li><strong>Montagne</strong> : relief élevé aux pentes fortes.</li><li><strong>Vallée</strong> : creux où coule un cours d'eau.</li></ul>
       <p>Un fleuve naît à sa <strong>source</strong> et finit à son <strong>embouchure</strong>.</p>
@@ -149,10 +171,11 @@ COURS["geo-ce2"] = {
       <table><tr><th>Paysage</th><th>Climat</th><th>Ce que l'on voit</th><th>Exemple</th></tr>
         <tr><td>Désert chaud</td><td>très sec, chaud le jour</td><td>sable, cailloux, rares oasis</td><td>Sahara, en Afrique</td></tr>
         <tr><td>Forêt tropicale humide</td><td>chaud, pluies toute l'année</td><td>arbres immenses, lianes, grands fleuves</td><td>Amazonie, en Amérique du Sud</td></tr>
-        <tr><td>Savane</td><td>chaud, une saison sèche et une saison des pluies</td><td>hautes herbes, arbres isolés</td><td>Kenya, en Afrique</td></tr>
+        <tr><td>Savane</td><td>chaud, des mois secs et des mois de pluie</td><td>hautes herbes, arbres isolés</td><td>Kenya, en Afrique</td></tr>
         <tr><td>Région polaire</td><td>très froid</td><td>glace, neige, presque pas d'arbres</td><td>Groenland, Antarctique</td></tr>
         <tr><td>Très haute montagne</td><td>froid, neige</td><td>rochers, glaciers</td><td>Himalaya, en Asie</td></tr></table>
       <p>Une <strong>oasis</strong> est un endroit du désert où il y a de l'eau. On peut y cultiver et y habiter. La <strong>banquise</strong> est de l'eau de mer gelée qui flotte.</p>
+      <p>Les très grandes villes sont aussi des paysages de la planète. À <strong>Tokyo</strong>, au Japon, ou à <strong>New York</strong>, aux États-Unis, on voit de hautes tours, des ponts et de larges avenues, tout près de la mer.</p>
       <h4>Et les humains ?</h4>
       <p>Les humains sont très nombreux dans les plaines et près des côtes. Ils sont peu nombreux dans les déserts, les régions polaires et les hautes montagnes.</p>
       <h4>Le piège</h4>
@@ -160,6 +183,9 @@ COURS["geo-ce2"] = {
       <h4>Ce que tu dois savoir faire</h4>
       <ul><li>Distinguer météo et climat.</li><li>Reconnaître un désert, une forêt tropicale, une savane et une région polaire.</li><li>Situer ces paysages sur un planisphère.</li><li>Expliquer oasis et banquise.</li></ul>`},
     {id: "ville-ce2", title: "L'organisation de la ville", content: `
+      <h4>Partir de l'école</h4>
+      <p>Ton école est déjà un espace organisé. On apprend dans la classe, on joue dans la cour, on mange à la cantine. Dans un parc, il y a des allées pour marcher, des jeux et des pelouses. Chaque endroit a son rôle.</p>
+      <div class="exemple">Sur le chemin de l'école, je note : des maisons (habiter), une boulangerie (acheter), la mairie (organiser la vie publique), un square (se détendre). Je choisis une couleur pour chaque rôle. Cela fait ma légende.</div>
       <h4>Un espace organisé</h4>
       <p>Dans une ville, les bâtiments ne sont pas placés au hasard. Chaque quartier a une ou plusieurs <strong>fonctions</strong>. Une fonction, c'est ce à quoi il sert.</p>
       <table><tr><th>Fonction</th><th>À quoi elle sert</th><th>Exemples</th></tr>
@@ -169,7 +195,7 @@ COURS["geo-ce2"] = {
         <tr><td>Administrative</td><td>organiser la vie publique</td><td>mairie, préfecture, tribunal</td></tr>
         <tr><td>Loisirs et culture</td><td>se détendre, apprendre</td><td>stade, parc, cinéma, musée</td></tr></table>
       <h4>Du centre aux environs</h4>
-      <ul><li>Le <strong>centre-ville</strong> est souvent la partie la plus ancienne. Il a des rues étroites, des monuments et beaucoup de commerces.</li><li>La <strong>banlieue</strong> entoure la grande ville. On y trouve des immeubles, des maisons et des entreprises.</li><li>La <strong>zone industrielle</strong> ou commerciale est souvent au bord de la ville, près des grandes routes. Il y a plus de place pour les camions.</li></ul>
+      <ul><li>Le <strong>centre-ville</strong> est souvent la partie la plus ancienne. Il a des rues étroites, des monuments et beaucoup de commerces.</li><li>La <strong>banlieue</strong> entoure la grande ville. On y trouve des immeubles, des maisons et des entreprises.</li><li>La <strong>zone industrielle</strong> ou commerciale est souvent au bord de la ville, près des grandes routes. Il y a plus de place pour les camions.</li><li>Le <strong>centre commercial</strong> regroupe beaucoup de magasins et un grand parking.</li></ul>
       <h4>Se déplacer</h4>
       <p>Les rues, les avenues, les boulevards, les voies ferrées et les pistes cyclables relient les quartiers. Ce sont des <strong>axes de circulation</strong>. Les <strong>transports en commun</strong> sont le bus, le tramway, le métro et le train.</p>
       <h4>Et au village ?</h4>
@@ -196,6 +222,9 @@ COURS["geo-ce2"] = {
         <li><strong>Les déplacements</strong> : on construit des pistes cyclables et des lignes de tramway.</li>
         <li><strong>La qualité de l'air</strong> : les voitures, le chauffage et certaines usines polluent l'air. Marcher, rouler à vélo et prendre le bus polluent moins.</li>
       </ul>
+      <h4>Que deviennent les déchets ?</h4>
+      <p><strong>1.</strong> Les habitants et les commerçants trient.<br><strong>2.</strong> Les agents de collecte ramassent les bacs avec un camion.<br><strong>3.</strong> Les emballages et les papiers vont dans un <strong>centre de tri</strong>.<br><strong>4.</strong> Des usines en font de nouveaux objets : c'est le <strong>recyclage</strong>.<br><strong>5.</strong> Ce qui n'est pas trié est souvent brûlé ou enterré.</p>
+      <p>Les gros objets et les produits dangereux vont à la <strong>déchetterie</strong>.</p>
       <h4>Un projet, pas à pas</h4>
       <div class="exemple">Une place est remplie de voitures. Les habitants demandent des arbres. Les commerçants veulent que les clients puissent venir. Le conseil municipal écoute, puis vote. On garde quelques places de stationnement et on plante vingt arbres.</div>
       <p>Tout le monde n'a pas le même avis. Il faut discuter et trouver une solution utile au plus grand nombre.</p>
@@ -204,7 +233,7 @@ COURS["geo-ce2"] = {
       <h4>Le piège</h4>
       <p>Le maire ne décide pas de tout tout seul. Les grandes décisions sont votées par le <strong>conseil municipal</strong>.</p>
       <h4>Ce que tu dois savoir faire</h4>
-      <ul><li>Citer trois acteurs et leur rôle.</li><li>Donner deux exemples d'actions pour l'environnement.</li><li>Expliquer pourquoi le bus ou le vélo protège l'air.</li></ul>`},
+      <ul><li>Citer trois acteurs et leur rôle.</li><li>Donner deux exemples d'actions pour l'environnement.</li><li>Expliquer pourquoi le bus ou le vélo protège l'air.</li><li>Raconter le trajet d'un déchet trié.</li></ul>`},
     {id: "vivre-monde-ce2", title: "Vivre ailleurs dans le monde", content: `
       <h4>S'adapter à son milieu</h4>
       <p>Tous les humains ont les mêmes besoins : manger, boire, se loger, s'habiller, se déplacer, apprendre. Mais ils y répondent de façons différentes. Cela dépend du climat, du relief, des richesses et des habitudes de chacun.</p>
@@ -214,10 +243,12 @@ COURS["geo-ce2"] = {
         <tr><td>Maison</td><td>murs épais en terre, petites fenêtres</td><td>maison en bois colorée, bien isolée</td><td>immeuble ou petite maison</td></tr>
         <tr><td>Nourriture</td><td>dattes, céréales, légumes, lait</td><td>poisson, phoque, aliments du magasin</td><td>riz, poisson, légumes, nouilles</td></tr>
         <tr><td>Vêtements</td><td>amples, pour se protéger du soleil</td><td>très chauds et imperméables</td><td>comme en France</td></tr>
-        <tr><td>Déplacements</td><td>voiture, camion, parfois dromadaire</td><td>motoneige, bateau, parfois traîneau</td><td>métro et train</td></tr></table>
+        <tr><td>Déplacements</td><td>voiture, camion, parfois dromadaire</td><td>motoneige, bateau, parfois traîneau</td><td>métro et train</td></tr>
+        <tr><td>Coutume</td><td>offrir le thé aux invités</td><td>inviter ses proches autour d'un café et de gâteaux pour un anniversaire</td><td>enlever ses chaussures en entrant dans la maison</td></tr></table>
+      <p>Une <strong>coutume</strong> est une habitude partagée par un groupe de personnes.</p>
       <h4>Expliquer un lien avec le milieu</h4>
       <p>Cherche toujours <strong>pourquoi</strong>. Utilise le mot « parce que ».</p>
-      <div class="exemple">Dans l'oasis, les murs sont épais parce qu'ils gardent la fraîcheur.<br>Dans les régions où il pleut beaucoup, des maisons sont sur <strong>pilotis</strong> (de grands poteaux) parce que l'eau peut monter.<br>En montagne, les toits sont souvent en pente parce que la neige et la pluie doivent glisser.</div>
+      <div class="exemple">Dans l'oasis, les murs sont épais parce qu'ils gardent la fraîcheur.<br>Dans les régions où il pleut beaucoup, des maisons sont sur <strong>pilotis</strong> (de grands poteaux) parce que l'eau peut monter.<br>En montagne, les toits sont souvent en pente parce que la neige et la pluie doivent glisser.<br>Dans certaines montagnes d'Asie, on cultive le riz sur des <strong>terrasses</strong>, comme de grandes marches, parce que la pente est trop forte.<br>Au bord de la mer, on mange souvent du poisson parce qu'on peut le pêcher tout près.</div>
       <h4>Les humains agissent sur leur milieu</h4>
       <p>Ils arrosent des champs, construisent des routes et coupent parfois trop d'arbres. Leur façon de vivre change l'environnement. Le réchauffement du climat change aussi leur vie : au Groenland, la banquise fond davantage.</p>
       <h4>Aller à l'école dans le monde</h4>

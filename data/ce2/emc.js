@@ -55,13 +55,14 @@ COURS["emc-ce2"] = {
     {id: "respect-ce2", title: "La fraternité, le respect et la laïcité", content: `
       <h4>La fraternité à l'école</h4>
       <p>La <strong>fraternité</strong>, c'est se soucier des autres et les aider, même s'ils ne sont pas nos amis. Nous faisons tous partie de la même école.</p>
-      <div class="exemple">J'accueille un nouvel élève. J'explique un exercice. Je propose à un enfant seul de jouer. La classe organise une collecte pour une épicerie solidaire.</div>
+      <div class="exemple">J'accueille un nouvel élève. J'explique un exercice. Je propose à un enfant seul de jouer. La classe organise une collecte.</div>
+      <p>Une <strong>collecte</strong> rassemble des dons : du riz, des pâtes, du savon ou des cahiers. Ce sont des produits de <strong>première nécessité</strong>, dont on a vraiment besoin. On les donne à une association ou à une <strong>épicerie solidaire</strong>, qui aide les familles ayant peu d'argent.</p>
       <h4>Tous différents, tous égaux</h4>
       <p>Nous sommes différents par notre apparence, notre origine, nos goûts, notre religion ou un handicap. Mais nous avons les mêmes droits. Les filles et les garçons sont <strong>égaux</strong> : aucun jeu, aucun sport et aucun métier n'est réservé aux uns ou aux autres.</p>
-      <h4>La laïcité</h4>
+      <h4>La laïcité (rappel du CE1)</h4>
       <p>En France, chacun est libre de croire ou de ne pas croire. L'État et l'école publique ne favorisent aucune religion. C'est la <strong>laïcité</strong>. Elle permet à tous d'apprendre ensemble.</p>
       <p>La <strong>Charte de la laïcité</strong> est affichée à l'école. Son article 4 relie la liberté de chacun, l'égalité et la fraternité de tous. Il demande de penser à l'<strong>intérêt général</strong>.</p>
-      <h4>Dire non au harcèlement</h4>
+      <h4>Dire non au harcèlement (rappel du CE1)</h4>
       <p>Le <strong>harcèlement</strong>, ce sont des moqueries, des insultes, des coups ou des mises à l'écart qui se <strong>répètent</strong>. Il peut aussi passer par un téléphone ou Internet. Il est interdit par la loi.</p>
       <ul><li><strong>Je suis victime</strong> : ce n'est pas ma faute. J'en parle à un adulte de confiance.</li><li><strong>Je suis témoin</strong> : je ne ris pas, je reste avec la victime et je préviens un adulte.</li><li><strong>J'ai fait du mal</strong> : j'arrête et j'en parle.</li></ul>
       <p>On peut appeler le <strong>3018</strong> contre le harcèlement. Le <strong>119</strong> aide les enfants en danger, jour et nuit. Ces numéros sont gratuits.</p>
@@ -69,6 +70,29 @@ COURS["emc-ce2"] = {
       <p>« C'était pour rire » n'est pas une excuse. Si l'autre souffre, ce n'est pas un jeu. Et prévenir un adulte pour protéger quelqu'un, ce n'est pas « rapporter ».</p>
       <h4>Ce que tu dois savoir faire</h4>
       <ul><li>Donner un exemple de fraternité.</li><li>Expliquer la laïcité avec des mots simples.</li><li>Reconnaître un harcèlement.</li><li>Dire à qui demander de l'aide.</li></ul>`},
+    {id: "accord-ce2", title: "Demander l'accord de l'autre", content: `
+      <h4>Qu'est-ce que le consentement ?</h4>
+      <p>Donner son <strong>consentement</strong>, c'est donner son <strong>accord</strong> librement. Personne ne me force. Personne ne me fait peur.</p>
+      <p>Vivre ensemble, c'est penser à l'autre avant d'agir. Je lui demande donc s'il est d'accord.</p>
+      <h4>Comment demander ?</h4>
+      <p><strong>1.</strong> Je pose une question claire : « Est-ce que je peux te prendre la main ? »<br><strong>2.</strong> J'attends la réponse.<br><strong>3.</strong> Je regarde aussi le visage et les gestes.<br><strong>4.</strong> Je respecte la réponse, même si elle ne me plaît pas.</p>
+      <h4>Comment répondre ?</h4>
+      <table><tr><th>Réponse</th><th>Ce que je comprends</th></tr>
+        <tr><td>« Oui, je veux bien. »</td><td>L'autre est d'accord.</td></tr>
+        <tr><td>« Non », « Arrête »</td><td>L'autre n'est pas d'accord : j'arrête tout de suite.</td></tr>
+        <tr><td>« Je ne sais pas », « Bof »</td><td>Ce n'est pas un oui.</td></tr>
+        <tr><td>L'autre se tait, recule ou baisse la tête</td><td>Ce n'est pas un oui. Je n'insiste pas.</td></tr></table>
+      <h4>On peut changer d'avis</h4>
+      <div class="exemple">Deux élèves jouent à se chatouiller. Au début, ils rient tous les deux. Puis l'un dit : « Stop ! » Le jeu s'arrête aussitôt. Il a dit oui avant, mais il a le droit de dire non maintenant.</div>
+      <h4>Des situations à l'école</h4>
+      <ul><li>Je demande avant d'emprunter un stylo.</li><li>Je demande avant de faire un câlin ou un bisou.</li><li>Je demande avant de prendre quelqu'un en photo.</li><li>Je n'oblige personne à entrer dans un jeu.</li></ul>
+      <h4>Mon corps est à moi</h4>
+      <p>Personne n'a le droit de toucher mon corps si je ne veux pas. Un adulte peut parfois devoir me soigner. Il doit m'expliquer ce qu'il fait.</p>
+      <p>Si quelqu'un me met mal à l'aise ou me demande de garder un secret qui me fait peur, j'en parle à un adulte de confiance. Je peux aussi appeler le <strong>119</strong>. Ce n'est jamais ma faute.</p>
+      <h4>Le piège</h4>
+      <p>« Il n'a pas dit non » ne veut pas dire « il est d'accord ». Il faut un vrai oui. Mais attention : on ne demande pas l'accord de chacun pour tout. Les règles de l'école et la loi s'appliquent à tous.</p>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Expliquer le mot consentement.</li><li>Demander un accord avec une phrase claire.</li><li>Dire non et respecter un non.</li><li>Savoir à qui parler si quelque chose me gêne.</li></ul>`},
     {id: "services-publics-ce2", title: "Les services publics et les associations", content: `
       <h4>Qu'est-ce qu'un service public ?</h4>
       <p>Un <strong>service public</strong> est une activité utile à tous. Il est organisé par l'État, la commune ou une autre collectivité, ou sous leur contrôle. Son but est l'<strong>intérêt général</strong>. Il doit traiter tout le monde de la même façon.</p>
@@ -121,8 +145,10 @@ COURS["emc-ce2"] = {
         <tr><td>À la maison</td><td>feu, prise électrique, médicaments, produits ménagers</td><td>je ne touche pas et je préviens un adulte</td></tr>
         <tr><td>À l'école</td><td>bousculade dans l'escalier, jeux violents</td><td>je marche, je refuse le jeu</td></tr>
         <tr><td>Dehors</td><td>route, eau profonde, chien inconnu</td><td>je reste prudent, je ne me baigne jamais sans un adulte</td></tr></table>
+      <p>D'autres dangers touchent la <strong>santé</strong> ou la <strong>nature</strong>. Un microbe passe par les mains : je me lave les mains. Il fait très chaud : je bois et je reste à l'ombre. L'eau d'une rivière peut être polluée : je ne la bois pas. Un feu de forêt peut partir d'une petite flamme : je ne joue jamais avec le feu.</p>
       <p>Ne joue jamais à arrêter de respirer ou à serrer le cou. Ces « jeux » peuvent tuer.</p>
       <h4>Être un bon piéton</h4>
+      <p>À l'école, tu peux passer le <strong>permis piéton</strong>. Il montre que tu sais marcher dans la rue avec prudence.</p>
       <ul><li>Je marche sur le <strong>trottoir</strong>, loin du bord.</li><li>Je traverse sur le <strong>passage piéton</strong>.</li><li>J'attends le bonhomme vert. Je vérifie que les voitures s'arrêtent.</li><li>Je regarde à gauche, à droite, puis encore à gauche. Je traverse sans courir.</li><li>Je fais attention aux sorties de garage et aux voitures garées.</li><li>La nuit, je porte des vêtements clairs ou réfléchissants.</li></ul>
       <p>Les panneaux aident. Un triangle à bord rouge signale un <strong>danger</strong>. Un rond à bord rouge signale une <strong>interdiction</strong>. Un rond bleu indique une <strong>obligation</strong>. Un carré donne une <strong>information</strong>.</p>
       <h4>Porter secours</h4>
@@ -159,6 +185,9 @@ COURS["emc-ce2"] = {
       <h4>Ce que tu dois savoir faire</h4>
       <ul><li>Donner ton avis avec un argument.</li><li>Expliquer les étapes d'un vote.</li><li>Trouver le résultat d'un vote.</li><li>Dire à quoi sert un délégué.</li></ul>`},
     {id: "images-ce2", title: "Lire une image et s'informer", content: `
+      <h4>L'information sert à tous</h4>
+      <p>Pour bien choisir, il faut savoir ce qui se passe. Une information vraie aide donc tout le monde : elle relève de l'<strong>intérêt général</strong>.</p>
+      <div class="exemple">La mairie annonce : « L'eau du robinet n'est pas potable aujourd'hui. » Cette information protège tous les habitants. Si elle est fausse, tout le monde s'inquiète pour rien.</div>
       <h4>Une image parle</h4>
       <p>Une photo, un dessin, une affiche ou une vidéo transmet un <strong>message</strong>. Il faut apprendre à la lire, comme un texte.</p>
       <ul><li>L'<strong>émetteur</strong> est celui qui envoie le message : photographe, journal, marque.</li><li>Le <strong>récepteur</strong> est celui qui le reçoit : toi, par exemple.</li></ul>
@@ -175,7 +204,7 @@ COURS["emc-ce2"] = {
       <h4>Le piège</h4>
       <p>Une image peut être modifiée ou créée par un ordinateur. Elle peut aussi être ancienne ou venir d'un autre lieu. Si tu as un doute, ne la partage pas. Demande à un adulte et compare avec d'autres sources.</p>
       <h4>Ce que tu dois savoir faire</h4>
-      <ul><li>Dire qui est l'émetteur et qui est le récepteur.</li><li>Distinguer ce que je vois et ce que j'imagine.</li><li>Expliquer le rôle de la légende.</li><li>Distinguer information, publicité et opinion.</li></ul>`},
+      <ul><li>Dire qui est l'émetteur et qui est le récepteur.</li><li>Distinguer ce que je vois et ce que j'imagine.</li><li>Expliquer le rôle de la légende.</li><li>Distinguer information, publicité et opinion.</li><li>Dire pourquoi une information vraie est utile à tous.</li></ul>`},
     {id: "republique-ce2", title: "La République, sa devise et ses symboles", content: `
       <h4>La France est une République</h4>
       <p>Dans une <strong>république</strong>, il n'y a pas de roi. En France, les citoyens choisissent leurs représentants en votant. La France est aussi une <strong>démocratie</strong> : le pouvoir vient du peuple.</p>
@@ -189,7 +218,7 @@ COURS["emc-ce2"] = {
         <tr><td>la liberté</td><td>on n'a plus le droit d'être différent</td><td>tout le monde est obligé de jouer au même jeu</td></tr>
         <tr><td>la fraternité</td><td>chacun pense seulement à soi</td><td>un enfant reste seul et personne ne l'aide</td></tr></table>
       <div class="exemple">Avec les trois : chacun choisit son jeu, tout le monde a son tour, et on invite celui qui est seul.</div>
-      <h4>Les symboles de la République</h4>
+      <h4>Les symboles de la République (rappel du CE1)</h4>
       <ul><li>Le <strong>drapeau</strong> bleu, blanc, rouge.</li><li>L'hymne national, <em>La Marseillaise</em>, écrit en 1792 par Rouget de Lisle.</li><li><strong>Marianne</strong>, une femme qui porte souvent un bonnet phrygien. Son buste est dans beaucoup de mairies.</li><li>La fête nationale, le <strong>14 juillet</strong>.</li></ul>
       <p>On les voit sur les écoles, les mairies, les timbres et les documents officiels.</p>
       <h4>Le piège</h4>
@@ -243,10 +272,10 @@ COURS["emc-ce2"] = {
   ],
   periods: [
     {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["regles-ce2","citoyen-ce2"]},
-    {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["bien-commun-ce2","respect-ce2"]},
+    {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["bien-commun-ce2","respect-ce2","accord-ce2"]},
     {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["services-publics-ce2","securite-ce2"]},
     {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["republique-ce2","president-ce2","maire-ce2"]},
     {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["environnement-ce2","images-ce2"]},
-    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["bien-commun-ce2","regles-ce2","respect-ce2","services-publics-ce2","environnement-ce2","securite-ce2","citoyen-ce2","images-ce2","republique-ce2","president-ce2","maire-ce2"]}
+    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["bien-commun-ce2","regles-ce2","respect-ce2","accord-ce2","services-publics-ce2","environnement-ce2","securite-ce2","citoyen-ce2","images-ce2","republique-ce2","president-ce2","maire-ce2"]}
   ]
 };

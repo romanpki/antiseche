@@ -11,6 +11,7 @@ COURS["maths"] = {
   desc: "Nombres · Calcul et problèmes · Mesures · Géométrie · Données et probabilités",
   themes: [
     {id: "grands-nombres", title: "Nombres entiers jusqu'à 999 999 999", content: `
+<p>En début d'année, tu revois les nombres jusqu'à 999 999. Ensuite, tu découvres trois nouveaux rangs : les millions, les dizaines de millions et les centaines de millions.</p>
 <h4>Classes et rangs</h4>
 <p>On écrit tous les nombres avec dix <strong>chiffres</strong>, de 0 à 9. Les rangs sont regroupés par trois dans des <strong>classes</strong>.</p>
 <table><tr><th colspan="3">Millions</th><th colspan="3">Mille</th><th colspan="3">Unités simples</th></tr>
@@ -21,7 +22,8 @@ COURS["maths"] = {
 <p>Chaque unité vaut <strong>10 fois</strong> celle qui est juste à sa droite.</p>
 <ul><li>1 millier = 10 centaines = 1 000 unités.</li>
 <li>1 centaine de mille = 10 dizaines de mille = 100 000.</li>
-<li>1 million = 10 centaines de mille = 1 000 milliers = 1 000 000.</li></ul>
+<li>1 million = 10 centaines de mille = 1 000 milliers = 1 000 000.</li>
+<li>1 dizaine de millions = 10 millions. 1 centaine de millions = 100 millions.</li></ul>
 <h4>Chiffre ou nombre ?</h4>
 <p>Dans 845 210, le <strong>chiffre</strong> des milliers est 5. Mais le <strong>nombre</strong> de milliers est 845, car 845 210 = 845 × 1 000 + 210.</p>
 <p>La valeur d'un chiffre dépend de son rang : dans 3 421, le 4 vaut 400. Dans 4 321 000, le 4 vaut 4 000 000.</p>
@@ -78,6 +80,7 @@ COURS["maths"] = {
     {id: "fractions-sens", title: "Comprendre les fractions", content: `
 <h4>Lire une fraction</h4>
 <p>Dans 5/8, le nombre du bas, le <strong>dénominateur</strong>, dit en combien de parts égales on partage l'unité. Le nombre du haut, le <strong>numérateur</strong>, dit combien de parts on prend.</p>
+<p>En CM2, les dénominateurs vont jusqu'à 60, et on utilise aussi 100 et 1 000 pour les fractions décimales.</p>
 <p>5/8 se lit « cinq huitièmes ». C'est 5 fois 1/8. On dit un demi (1/2), un tiers (1/3), un quart (1/4), un cinquième (1/5).</p>
 <h4>Plusieurs façons de voir 3/4</h4>
 <ul><li><strong>Une partie d'un tout</strong> : je partage une tarte en 4 parts égales et j'en prends 3.</li>
@@ -100,7 +103,7 @@ COURS["maths"] = {
 <li>2. J'écris la fraction avec un entier et une fraction plus petite que 1.</li>
 <li>3. Je pars de l'entier et je compte les parts.</li></ul>
 <div class="exemple">9/4 = 2 + 1/4. Chaque unité est partagée en 4. Je me place sur 2, puis j'avance d'une part. 9/4 est entre 2 et 3.</div>
-<p>Pour lire l'abscisse d'un point, je fais l'inverse : je compte le nombre de parts dans une unité, puis le nombre de parts depuis 0.</p>
+<p>Pour repérer un point par une fraction, je fais l'inverse : je compte le nombre de parts dans une unité, puis le nombre de parts depuis 0.</p>
 <h4>Des fractions égales</h4>
 <p>Deux fractions différentes peuvent désigner le même nombre. Si on coupe chaque part en 2, il y a deux fois plus de parts, mais elles sont deux fois plus petites.</p>
 <div class="exemple">1/2 = 2/4 = 4/8 = 5/10. 1/3 = 2/6. 3/4 = 6/8. 2/5 = 4/10.</div>
@@ -117,7 +120,7 @@ COURS["maths"] = {
 <div class="exemple">Comparer 5/6 et 2/3.<br>6 est un multiple de 3 : 2/3 = 4/6. Or 5/6 &gt; 4/6. Donc <strong>5/6 &gt; 2/3</strong>.<br><br>Comparer 7/4 et 5/6 : 7/4 &gt; 1 et 5/6 &lt; 1. Donc <strong>7/4 &gt; 5/6</strong>.</div>
 <h4>Additionner et soustraire : même dénominateur</h4>
 <p>On additionne ou on soustrait les <strong>numérateurs</strong>. Le dénominateur ne change pas, car c'est la taille des parts.</p>
-<div class="exemple">2/7 + 3/7 = 5/7 (2 septièmes + 3 septièmes = 5 septièmes)<br>9/5 − 2/5 = 7/5</div>
+<div class="exemple">2/7 + 3/7 = 5/7 (2 septièmes + 3 septièmes = 5 septièmes)<br>9/5 − 2/5 = 7/5<br>17/60 + 20/60 = 37/60</div>
 <h4>Additionner et soustraire : dénominateurs différents</h4>
 <ul><li>1. Je regarde si un dénominateur est multiple de l'autre.</li>
 <li>2. J'écris les deux fractions avec le même dénominateur.</li>
@@ -150,7 +153,7 @@ COURS["maths"] = {
 <h4>Passer de la fraction à la virgule</h4>
 <div class="exemple">7/10 = 0,7. 7/100 = 0,07. 7/1 000 = 0,007.<br>37/1 000 = 0,037.<br>35 + 7/10 + 8/100 = 35,78.</div>
 <h4>Décomposer une fraction décimale</h4>
-<div class="exemple">2 046/1 000 = 2 000/1 000 + 46/1 000 = <strong>2 + 46/1 000</strong> = 2,046.<br>3 407/1 000 = <strong>3 + 4/10 + 7/1 000</strong> = 3,407. Il n'y a pas de centième seul : on écrit 0 au rang des centièmes.</div>
+<div class="exemple">2 046/1 000 = 2 000/1 000 + 46/1 000 = <strong>2 + 46/1 000</strong> = 2,046.<br>2 375/1 000 = <strong>2 + 3/10 + 7/100 + 5/1 000</strong> = 2,375.<br>3 407/1 000 = <strong>3 + 4/10 + 7/1 000</strong> = 3,407. Il n'y a pas de centième seul : on écrit 0 au rang des centièmes.</div>
 <h4>De la virgule à la fraction</h4>
 <p>Je regarde le rang du dernier chiffre. C'est lui qui donne le dénominateur.</p>
 <div class="exemple">5,2 : dernier chiffre aux dixièmes. 5,2 = 52/10.<br>1,35 : dernier chiffre aux centièmes. 1,35 = 135/100.<br>0,048 : dernier chiffre aux millièmes. 0,048 = 48/1 000.</div>
@@ -176,9 +179,9 @@ COURS["maths"] = {
 <p>Autre méthode : écrire autant de chiffres après la virgule. 5,47 = 5,470, et 470 millièmes &gt; 463 millièmes.</p>
 <h4>Comparer des fractions décimales</h4>
 <p>On les écrit avec le même dénominateur, ou avec une virgule.</p>
-<div class="exemple">7/10 et 65/100 : 7/10 = 70/100. Donc <strong>7/10 &gt; 65/100</strong>.<br>123/100 et 1 231/1 000 : 1,23 et 1,231. Donc <strong>123/100 &lt; 1 231/1 000</strong>.</div>
+<div class="exemple">7/10 et 65/100 : 7/10 = 70/100. Donc <strong>7/10 &gt; 65/100</strong>.<br>123/100 et 1 231/1 000 : 1,23 et 1,231. Donc <strong>123/100 &lt; 1 231/1 000</strong>.<br>Encadrer 2 046/1 000 entre deux entiers : 2 &lt; 2 046/1 000 &lt; 3, car 2 046/1 000 = 2 + 46/1 000.<br>Intercaler entre 7/10 et 8/10 : 75/100 convient, car 70/100 &lt; 75/100 &lt; 80/100.</div>
 <h4>Ranger</h4>
-<div class="exemple">Ranger dans l'ordre croissant 2,5 ; 2,05 ; 2,15 ; 2,501.<br>J'écris : 2,500 ; 2,050 ; 2,150 ; 2,501.<br>Réponse : <strong>2,05 &lt; 2,15 &lt; 2,5 &lt; 2,501</strong>.</div>
+<div class="exemple">Ranger dans l'ordre croissant 2,5 ; 2,05 ; 2,15 ; 2,501.<br>J'écris : 2,500 ; 2,050 ; 2,150 ; 2,501.<br>Réponse : <strong>2,05 &lt; 2,15 &lt; 2,5 &lt; 2,501</strong>.<br><br>Ranger dans l'ordre décroissant 7/10 ; 65/100 ; 1 205/1 000 ; 12/10.<br>En millièmes : 700 ; 650 ; 1 205 ; 1 200.<br>Réponse : <strong>1 205/1 000 &gt; 12/10 &gt; 7/10 &gt; 65/100</strong>.</div>
 <h4>Encadrer</h4>
 <ul><li>À l'unité : 7 &lt; 7,68 &lt; 8.</li>
 <li>Au dixième : 7,6 &lt; 7,68 &lt; 7,7.</li>
@@ -188,7 +191,7 @@ COURS["maths"] = {
 <div class="exemple">Entre 3,4 et 3,5 : j'écris 3,40 et 3,50. Je peux choisir 3,41 ; 3,45 ; 3,49…<br>Entre 3,41 et 3,42 : j'écris 3,410 et 3,420. Je peux choisir 3,415.</div>
 <h4>Placer sur une demi-droite graduée</h4>
 <p>Entre 1 et 2, 10 intervalles égaux sont des dixièmes. Si on partage chaque dixième en 10, on obtient des centièmes, puis des millièmes.</p>
-<div class="exemple">4,125 est entre 4,1 et 4,2. Plus précisément, entre 4,12 et 4,13, juste au milieu.<br>1 231/1 000 = 1,231 : ce point est entre 1,2 et 1,3, un peu après 1,23.</div>
+<div class="exemple">4,125 est entre 4,1 et 4,2. Plus précisément, entre 4,12 et 4,13, juste au milieu.<br>Une fraction décimale se place de la même façon : 1 231/1 000 = 1 + 231/1 000 = 1,231. Ce point est entre 1,2 et 1,3, un peu après 1,23.</div>
 <h4>Partie entière et arrondi à l'unité</h4>
 <p>La <strong>partie entière</strong> est le nombre d'unités complètes : celle de 7,6 est 7. L'<strong>arrondi à l'unité</strong> est le nombre entier le plus proche.</p>
 <ul><li>Si le chiffre des dixièmes est 0, 1, 2, 3 ou 4 : on garde la partie entière. 12,38 s'arrondit à 12.</li>
@@ -204,7 +207,8 @@ COURS["maths"] = {
 <ul><li>Les tables d'addition et de multiplication, dans les deux sens : 7 × 8 = 56, donc 56 ÷ 8 = 7.</li>
 <li>Des produits utiles : 2 × 50 = 100 ; 4 × 25 = 100 ; 2 × 25 = 50 ; 3 × 25 = 75 ; 4 × 15 = 60.</li>
 <li>La moitié des nombres impairs : 1 → 0,5 ; 3 → 1,5 ; 5 → 2,5 ; 7 → 3,5 ; 9 → 4,5 ; 11 → 5,5 ; 13 → 6,5 ; 15 → 7,5.</li>
-<li>1/2 = 0,5 ; 1/4 = 0,25 ; 3/4 = 0,75. Deux quarts font un demi. Un demi et un quart font trois quarts.</li></ul>
+<li>1/2 = 0,5 ; 1/4 = 0,25 ; 3/4 = 0,75 ; 1/5 = 0,2 ; 1/10 = 0,1 ; 1/100 = 0,01 ; 1/1 000 = 0,001.</li>
+<li>1/4 + 1/4 = 1/2 ; 1/2 + 1/4 = 3/4 ; 1 − 1/4 = 3/4 ; 1/10 = 10/100 ; 1/100 = 10/1 000.</li></ul>
 <h4>Ajouter ou soustraire 8, 9, 18, 19… 98, 99</h4>
 <p>On passe par la dizaine ou la centaine juste au-dessus, puis on corrige.</p>
 <div class="exemple">346 + 29 = 346 + 30 − 1 = <strong>375</strong><br>512 − 98 = 512 − 100 + 2 = <strong>414</strong><br>673 − 19 = 673 − 20 + 1 = <strong>654</strong></div>
@@ -246,7 +250,7 @@ COURS["maths"] = {
 <p>Le résultat est un <strong>produit</strong>. Les nombres multipliés sont des <strong>facteurs</strong>.</p>
 <div class="exemple">347 × 25 :<br>347 × 5 = 1 735<br>347 × 20 = 6 940<br>1 735 + 6 940 = <strong>8 675</strong></div>
 <p>Pour multiplier un <strong>décimal par un entier</strong> : je calcule sans la virgule, puis je replace la virgule.</p>
-<div class="exemple">4,37 × 6 : c'est 437 centièmes × 6 = 2 622 centièmes = <strong>26,22</strong>.<br>Contrôle : 4 × 6 = 24, le résultat est possible.</div>
+<div class="exemple">4,37 × 6 : c'est 437 centièmes × 6 = 2 622 centièmes = <strong>26,22</strong>.<br>Contrôle : 4 × 6 = 24, le résultat est possible.<br><br>3,25 × 14 : 325 × 4 = 1 300 et 325 × 10 = 3 250. En tout, 4 550 centièmes = <strong>45,50</strong>, soit 45,5.<br>Contrôle : 3 × 14 = 42, le résultat est possible.</div>
 <h4>Diviser avec un reste</h4>
 <p>527 ÷ 4 : le <strong>dividende</strong> est 527, le <strong>diviseur</strong> est 4, le <strong>quotient</strong> est 131 et le <strong>reste</strong> est 3.</p>
 <p>527 = (4 × 131) + 3. Le reste est toujours <strong>plus petit que le diviseur</strong>.</p>
@@ -257,11 +261,12 @@ COURS["maths"] = {
 <li>3. Je change le reste en dixièmes (j'abaisse un zéro), puis en centièmes.</li></ul>
 <div class="exemple">527 ÷ 4 :<br>527 unités : quotient 131, reste 3 unités.<br>3 unités = 30 dixièmes. 30 ÷ 4 : 7 dixièmes, reste 2 dixièmes.<br>2 dixièmes = 20 centièmes. 20 ÷ 4 : 5 centièmes, reste 0.<br>527 ÷ 4 = <strong>131,75</strong></div>
 <p>Si le <strong>dividende est décimal</strong>, j'écris la virgule au quotient au moment où j'abaisse le chiffre des dixièmes.</p>
-<div class="exemple">17,4 ÷ 3 :<br>17 unités : quotient 5, reste 2 unités.<br>2 unités et 4 dixièmes = 24 dixièmes. 24 ÷ 3 = 8 dixièmes.<br>17,4 ÷ 3 = <strong>5,8</strong>. Vérification : 5,8 × 3 = 17,4.</div>
+<div class="exemple">17,4 ÷ 3 :<br>17 unités : quotient 5, reste 2 unités.<br>2 unités et 4 dixièmes = 24 dixièmes. 24 ÷ 3 = 8 dixièmes.<br>17,4 ÷ 3 = <strong>5,8</strong>. Vérification : 5,8 × 3 = 17,4.<br><br>2,7 ÷ 6 :<br>2 unités : 0 fois 6, j'écris 0, puis la virgule.<br>27 dixièmes : 4 dixièmes, reste 3 dixièmes.<br>30 centièmes : 5 centièmes, reste 0.<br>2,7 ÷ 6 = <strong>0,45</strong>.</div>
 <p>Parfois la division ne s'arrête jamais : 10 ÷ 3 = 3,333… On donne alors un résultat approché.</p>
 <h4>Les parenthèses</h4>
 <p>On calcule d'abord ce qui est entre <strong>parenthèses</strong>.</p>
-<div class="exemple">(3 + 2) × 4 = 5 × 4 = <strong>20</strong><br>3 + (2 × 4) = 3 + 8 = <strong>11</strong><br>(15 − 7) × (2 + 4) = 8 × 6 = <strong>48</strong></div>
+<div class="exemple">(3 + 2) × 4 = 5 × 4 = <strong>20</strong><br>3 + (2 × 4) = 3 + 8 = <strong>11</strong><br>(15 − 7) × (2 + 4) = 8 × 6 = <strong>48</strong><br>20 − (3 × (2 + 4)) = 20 − (3 × 6) = 20 − 18 = <strong>2</strong></div>
+<p>S'il y a des parenthèses dans des parenthèses, je commence par celles de l'intérieur.</p>
 <div class="regle">🔑 Pièges fréquents :<br>1. N'aligne pas les nombres par la droite mais par la virgule : 12,5 + 3,25 = 12,50 + 3,25 = 15,75.<br>2. Dans une multiplication par des dizaines, n'oublie pas le zéro de la deuxième ligne.<br>3. Dans une division, n'oublie pas d'écrire 0 au quotient quand il le faut : 824 ÷ 8 = 103, pas 13.</div>
 <h4>Ce que tu dois savoir faire</h4>
 <ul><li>Estimer un résultat.</li><li>Poser les additions, soustractions et multiplications, avec des entiers et un décimal.</li><li>Poser une division avec un quotient décimal (diviseur à un chiffre).</li><li>Calculer avec des parenthèses.</li></ul>`},
@@ -270,7 +275,7 @@ COURS["maths"] = {
 <ul><li>1. <strong>Comprendre</strong> : je lis, je redis l'histoire avec mes mots, je cherche la question et les données utiles.</li>
 <li>2. <strong>Modéliser</strong> : je fais un schéma et je choisis les opérations.</li>
 <li>3. <strong>Calculer</strong>.</li>
-<li>4. <strong>Répondre</strong> : j'écris une phrase avec l'unité et je vérifie que le résultat est possible.</li></ul>
+<li>4. <strong>Répondre</strong> : j'écris une phrase avec l'unité et je vérifie que le résultat est possible. « 800 km entre Paris et New York ? » Impossible : il y a un océan entre les deux villes.</li></ul>
 <h4>Le schéma en barres</h4>
 <p>On dessine une grande barre pour le <strong>tout</strong> et des petites barres dessous pour les <strong>parties</strong>.</p>
 <ul><li>Je cherche le tout, avec des parties différentes : addition.</li>
@@ -321,6 +326,34 @@ COURS["maths"] = {
 <div class="regle">🔑 Pièges fréquents :<br>1. Écrire des possibilités au hasard : on en oublie presque toujours.<br>2. Additionner au lieu de multiplier : 3 tee-shirts et 2 shorts font 6 tenues, pas 5.<br>3. Choisir la première solution trouvée sans comparer avec les autres.<br>4. Oublier une règle de l'énoncé, par exemple « exactement 20 » ou « sans répéter un chiffre ».</div>
 <h4>Ce que tu dois savoir faire</h4>
 <ul><li>Trouver toutes les possibilités avec une liste, un tableau ou un arbre.</li><li>Utiliser la multiplication pour compter.</li><li>Comparer plusieurs solutions et choisir la meilleure en l'expliquant.</li></ul>`},
+    {id: "problemes-algorithmes", title: "Problèmes d'algorithmes", content: `
+<h4>Qu'est-ce qu'un algorithme ?</h4>
+<p>Un <strong>algorithme</strong> est une suite d'étapes précises, à suivre dans l'ordre, qui permet d'arriver à coup sûr au résultat. Une recette ressemble à un algorithme. Tu en connais déjà : poser une addition, poser une division.</p>
+<p>Dans ces problèmes, on ne cherche pas seulement une réponse. On cherche une <strong>méthode</strong> que l'on peut expliquer, et qui marcherait encore avec d'autres nombres.</p>
+<h4>Trouver le chemin le plus court</h4>
+<p>Voici les routes entre quatre villages A, B, C et D.</p>
+<table><tr><th>Route</th><th>Longueur</th></tr>
+<tr><td>A à B</td><td>4 km</td></tr><tr><td>A à C</td><td>2 km</td></tr><tr><td>C à B</td><td>1 km</td></tr><tr><td>B à D</td><td>5 km</td></tr><tr><td>C à D</td><td>8 km</td></tr></table>
+<div class="exemple">Quel est le plus court chemin de A à D ? Je liste tous les chemins sans repasser par un village.<br>A, B, D : 4 + 5 = 9 km.<br>A, C, D : 2 + 8 = 10 km.<br>A, C, B, D : 2 + 1 + 5 = 8 km.<br>A, B, C, D : 4 + 1 + 8 = 13 km.<br>Le plus court est <strong>A, C, B, D : 8 km</strong>.</div>
+<p>Surprise : le chemin qui traverse le plus de villages peut être le plus court. Il faut calculer, pas deviner.</p>
+<h4>Payer avec le moins de pièces possible</h4>
+<div class="exemple">Je dois rendre 68 centimes avec des pièces de 50, 20, 10, 5, 2 et 1 centime.<br>Méthode : à chaque étape, je prends la plus grosse pièce qui ne dépasse pas ce qui reste.<br>68 : je prends 50, il reste 18. Je prends 10, il reste 8. Je prends 5, il reste 3. Je prends 2, il reste 1. Je prends 1, il reste 0.<br>Il faut <strong>5 pièces</strong>.</div>
+<p>Cette méthode s'écrit en trois instructions : 1) prendre la plus grosse pièce possible ; 2) calculer le reste ; 3) recommencer jusqu'à 0.</p>
+<h4>Trouver un nombre caché</h4>
+<div class="exemple">Je pense à un nombre de 1 à 15. Tu proposes, je réponds « plus grand », « plus petit » ou « gagné ».<br>Méthode : proposer chaque fois le nombre du <strong>milieu</strong>.<br>Je propose 8. « Plus grand » : il reste de 9 à 15. Je propose 12. « Plus petit » : il reste 9, 10, 11. Je propose 10. « Plus grand » : c'est <strong>11</strong>.</div>
+<p>Avec cette méthode, 4 propositions suffisent toujours pour un nombre de 1 à 15. Si je propose 1, puis 2, puis 3, cela peut en demander 15.</p>
+<h4>Traverser une rivière</h4>
+<div class="exemple">Une fermière doit faire passer un loup, une chèvre et un chou. Sa barque ne porte qu'elle et un seul des trois. Sans elle, le loup mange la chèvre, et la chèvre mange le chou.<br>1. Elle passe la chèvre. 2. Elle revient seule. 3. Elle passe le loup. 4. Elle revient <strong>avec la chèvre</strong>. 5. Elle passe le chou. 6. Elle revient seule. 7. Elle passe la chèvre.<br>Il faut <strong>7 traversées</strong>.</div>
+<p>À chaque étape, je vérifie la règle sur les deux rives. Parfois, il faut revenir en arrière pour avancer.</p>
+<h4>Ma façon de faire</h4>
+<ul><li>1. Je note les règles à respecter.</li>
+<li>2. J'essaie avec un exemple simple, un dessin ou des jetons.</li>
+<li>3. J'écris les étapes numérotées.</li>
+<li>4. Je teste mes étapes, puis je les fais suivre par quelqu'un d'autre.</li>
+<li>5. Je cherche si on peut faire mieux, avec moins d'étapes.</li></ul>
+<div class="regle">🔑 Pièges fréquents :<br>1. S'arrêter à la première solution : elle n'est pas toujours la meilleure.<br>2. Écrire une étape trop vague, comme « faire passer tout le monde ».<br>3. Oublier de vérifier une règle au milieu de la méthode.</div>
+<h4>Ce que tu dois savoir faire</h4>
+<ul><li>Chercher une solution étape par étape, en respectant des règles.</li><li>Écrire une méthode claire que quelqu'un d'autre peut suivre.</li><li>Comparer deux méthodes et dire laquelle est la plus rapide ou la plus courte.</li></ul>`},
     {id: "algebre", title: "Nombres inconnus, suites et programmes", content: `
 <h4>Le signe égal</h4>
 <p>Le signe <strong>=</strong> veut dire que les deux côtés ont la même valeur. C'est comme une balance en équilibre. Il ne veut pas seulement dire « voici le résultat ». 6 × 8 = 50 − 2 est une égalité juste : chaque côté vaut 48.</p>
@@ -342,10 +375,14 @@ COURS["maths"] = {
 <li>7 ; 15 ; 31 ; 63… Règle : × 2 puis + 1. Le suivant est 127.</li></ul>
 <h4>Les suites de motifs</h4>
 <div class="exemple">On construit une rangée de carrés avec des allumettes. Deux carrés voisins ont un côté en commun.<br>1 carré : 4 allumettes. 2 carrés : 7. 3 carrés : 10.<br>Chaque nouveau carré ajoute 3 allumettes. La première allumette est toute seule.<br>Nombre d'allumettes = 1 + (3 × nombre de carrés).<br>Pour 20 carrés : 1 + (3 × 20) = <strong>61 allumettes</strong>.</div>
-<p>Cette formule évite de dessiner les 20 carrés !</p>
+<p>Cette règle évite de dessiner les 20 carrés !</p>
+<div class="exemple">Autre motif, avec des petits carrés rangés en lignes :<br>étape 1 : 1 ; étape 2 : 1 + 2 + 1 = 4 ; étape 3 : 1 + 2 + 3 + 2 + 1 = 9 ; étape 4 : 16.<br>Je remarque : 4 = 2 × 2, 9 = 3 × 3, 16 = 4 × 4. Le nombre de carrés est <strong>étape × étape</strong>. À l'étape 10 : 10 × 10 = <strong>100 carrés</strong>.</div>
 <h4>Les programmes de calcul</h4>
 <p>Un <strong>programme de calcul</strong> est une liste d'instructions à suivre dans l'ordre.</p>
 <div class="exemple">Choisir un nombre. Ajouter 2. Multiplier par 4. Retirer 3.<br>Avec 5 : 5 + 2 = 7 ; 7 × 4 = 28 ; 28 − 3 = <strong>25</strong>.<br><br>Quel nombre de départ donne 37 ? Je remonte avec les opérations inverses :<br>37 + 3 = 40 ; 40 ÷ 4 = 10 ; 10 − 2 = <strong>8</strong>.</div>
+<p>Je peux aussi <strong>écrire</strong> un programme de calcul à partir d'un calcul.</p>
+<div class="exemple">Calcul : (6 + 5) × 3. Programme : Choisir un nombre. Ajouter 5. Multiplier le résultat par 3. Écrire le nombre obtenu.<br>Avec 6, j'obtiens 33. Avec 10, j'obtiens 45.</div>
+<p>On peut coder un programme avec des blocs (comme dans Scratch) ou dans un <strong>tableur</strong>, pour vérifier ou pour aller loin dans une suite.</p>
 <div class="regle">🔑 Pièges fréquents :<br>1. N'écris pas « 5 + 2 = 7 × 4 = 28 » : c'est faux, car 5 + 2 n'est pas égal à 28. Écris un calcul par ligne.<br>2. Vérifie une règle sur <strong>tous</strong> les nombres de la suite : 2 ; 4 ; 8 ne fait pas + 2 à chaque fois.<br>3. Dans un motif, multiplier l'étape par deux ne double pas toujours le nombre d'éléments : 2 carrés demandent 7 allumettes, mais 4 carrés en demandent 13.</div>
 <h4>Ce que tu dois savoir faire</h4>
 <ul><li>Compléter une égalité à trous.</li><li>Résoudre un problème avec un ou deux nombres inconnus.</li><li>Trouver la règle d'une suite et la continuer.</li><li>Calculer le nombre d'éléments d'un motif à une étape éloignée.</li><li>Exécuter et écrire un programme de calcul.</li></ul>`},
@@ -386,17 +423,18 @@ COURS["maths"] = {
 <table><tr><th>Grandeur</th><th>Égalités à savoir</th></tr>
 <tr><td>Longueur</td><td>1 km = 1 000 m ; 1 m = 10 dm = 100 cm = 1 000 mm ; 1 cm = 10 mm</td></tr>
 <tr><td>Masse</td><td>1 t = 1 000 kg ; 1 kg = 1 000 g ; 1 g = 1 000 mg</td></tr>
-<tr><td>Contenance</td><td>1 L = 10 dL = 100 cL = 1 000 mL</td></tr></table>
+<tr><td>Contenance</td><td>1 hL = 100 L ; 1 L = 10 dL = 100 cL = 1 000 mL</td></tr></table>
 <p>Les préfixes aident : kilo = 1 000 ; déci = 1/10 ; centi = 1/100 ; milli = 1/1 000.</p>
 <h4>Convertir</h4>
 <p>Je pars d'une égalité connue. Vers une unité plus petite, je multiplie. Vers une unité plus grande, je divise.</p>
 <div class="exemple">3,5 m : 1 m = 100 cm, donc 3,5 × 100 = <strong>350 cm</strong>.<br>2,4 kg : 2,4 × 1 000 = <strong>2 400 g</strong>.<br>75 cL : 75 ÷ 100 = <strong>0,75 L</strong>.</div>
 <h4>Estimer</h4>
-<p>Retiens des repères : une porte mesure environ 2 m de haut, un litre d'eau pèse environ 1 kg, un grain de riz fait moins d'un gramme. Un résultat de 15 kg pour une pomme est impossible.</p>
+<p>Retiens des repères : une porte mesure environ 2 m de haut, un litre d'eau pèse environ 1 kg, un grain de riz pèse moins d'un gramme. Un long film dure environ 2 h. De Paris à Marseille, il y a environ 660 km en ligne droite. Une piscine de 25 m contient plusieurs centaines de milliers de litres d'eau. Un résultat de 15 kg pour une pomme est impossible.</p>
 <h4>Lire l'heure</h4>
 <p>La petite aiguille indique les heures, la grande les minutes, la trotteuse les <strong>secondes</strong>. Entre deux nombres du cadran, la grande aiguille met 5 minutes et la trotteuse 5 secondes. L'après-midi, on ajoute 12 : 4 h devient 16 h.</p>
 <div class="exemple">Petite aiguille un peu après le 9, grande aiguille juste après le 4, trotteuse sur le 6 : il est <strong>9 h 20 min 30 s</strong>. Le soir, il est 21 h 20 min 30 s.</div>
 <p>À 9 h 30, la petite aiguille est au milieu, entre le 9 et le 10.</p>
+<p>Pour <strong>placer</strong> les aiguilles sur 2 h 35 min 10 s : la trotteuse sur le 2 (10 s), la grande aiguille juste après le 7 (35 min), la petite entre le 2 et le 3, un peu après le milieu.</p>
 <h4>Les unités de durée</h4>
 <ul><li>1 min = 60 s ; 1 h = 60 min = 3 600 s ; 1 jour = 24 h ; 1 semaine = 7 jours.</li>
 <li>1 année = 12 mois = 365 jours, ou 366 si elle est bissextile. 1 siècle = 100 ans. 1 millénaire = 1 000 ans.</li>
@@ -405,13 +443,15 @@ COURS["maths"] = {
 <h4>Calculer une durée</h4>
 <p>J'avance par étapes, jusqu'à l'heure ronde.</p>
 <div class="exemple">De 8 h 40 à 11 h 15 :<br>8 h 40 → 9 h : 20 min. 9 h → 11 h : 2 h. 11 h → 11 h 15 : 15 min.<br>Total : <strong>2 h 35 min</strong>.</div>
+<div class="exemple">Avec des secondes, de 10 h 12 min 45 s à 10 h 15 min 20 s :<br>jusqu'à 10 h 13 min : 15 s. Jusqu'à 10 h 15 min : 2 min. Puis 20 s.<br>Total : <strong>2 min 35 s</strong>.</div>
+<p>Pour <strong>comparer</strong> des durées, j'utilise la même unité : 2 min 35 s = 155 s, donc c'est plus long que 150 s.</p>
 <h4>Ajouter des durées</h4>
 <div class="exemple">Un film commence à 14 h 50 et dure 1 h 35 min.<br>14 h 50 + 1 h 35 min = 15 h 85 min. Or 85 min = 1 h 25 min.<br>Il finit à <strong>16 h 25</strong>.</div>
 <h4>Trouver l'heure de départ</h4>
 <div class="exemple">Un trajet de 45 min se termine à 10 h 20. Je recule de 20 min : 10 h. Puis de 25 min : <strong>9 h 35</strong>.</div>
 <div class="regle">🔑 Pièges fréquents :<br>1. Les durées ne vont pas de 100 en 100 mais de <strong>60 en 60</strong>.<br>2. 1,5 h n'est pas 1 h 50 min ni 1 h 5 min : c'est une heure et demie, soit 1 h 30 min.<br>3. Additionne toujours des mesures qui ont la même unité : 2 m + 35 cm = 2,35 m.</div>
 <h4>Ce que tu dois savoir faire</h4>
-<ul><li>Choisir la bonne unité et convertir.</li><li>Lire et placer les aiguilles, avec les secondes.</li><li>Calculer une durée, une heure de début ou de fin.</li><li>Résoudre un problème de durées en plusieurs étapes.</li></ul>`},
+<ul><li>Choisir la bonne unité et convertir.</li><li>Lire et placer les aiguilles, avec les secondes.</li><li>Comparer des durées, calculer une durée, une heure de début ou de fin.</li><li>Résoudre un problème de durées en plusieurs étapes.</li></ul>`},
     {id: "angles", title: "Angles", content: `
 <h4>Qu'est-ce qu'un angle ?</h4>
 <p>Un <strong>angle</strong> est l'ouverture entre deux demi-droites qui partent du même point. Ce point est le <strong>sommet</strong> de l'angle. Les deux demi-droites sont les <strong>côtés</strong>.</p>
@@ -422,8 +462,7 @@ COURS["maths"] = {
 <table><tr><th>Angle</th><th>Description</th><th>Mesure</th></tr>
 <tr><td>aigu</td><td>plus petit qu'un angle droit</td><td>moins de 90°</td></tr>
 <tr><td>droit</td><td>comme le coin d'une équerre</td><td>90°</td></tr>
-<tr><td>obtus</td><td>plus grand qu'un angle droit, mais pas encore plat</td><td>entre 90° et 180°</td></tr>
-<tr><td>plat</td><td>les deux côtés forment une droite : deux angles droits</td><td>180°</td></tr></table>
+<tr><td>obtus</td><td>plus grand qu'un angle droit</td><td>plus de 90°</td></tr></table>
 <p>Sur une figure, un angle droit se marque avec un petit carré. On le vérifie avec l'<strong>équerre</strong>.</p>
 <h4>Comparer deux angles</h4>
 <ul><li>À l'œil, quand la différence est grande.</li>
@@ -434,12 +473,12 @@ COURS["maths"] = {
 <li>2. Avec le gabarit du premier angle, je trace le deuxième côté.</li>
 <li>3. Je pose le gabarit du second angle contre ce côté, avec le même sommet O, à l'extérieur du premier.</li>
 <li>4. L'angle formé par les deux côtés extérieurs est la <strong>somme</strong>.</li></ul>
-<p>Pour construire le <strong>double</strong> ou le <strong>triple</strong> d'un angle, je reporte deux ou trois fois le même gabarit, côte à côte.</p>
+<p>Pour construire le <strong>double</strong> ou le <strong>triple</strong> d'un angle, je reporte deux ou trois fois le même gabarit, côte à côte. Le triple d'un angle de 30° est un angle droit, car 3 × 30 = 90.</p>
 <h4>Construire la moitié d'un angle</h4>
 <p>Je découpe l'angle, puis je le <strong>plie</strong> pour que ses deux côtés se superposent. Le pli passe par le sommet et partage l'angle en deux angles égaux.</p>
 <h4>Calculer des mesures</h4>
 <div class="exemple">La moitié d'un angle droit : 90 ÷ 2 = <strong>45°</strong>.<br>Le tiers d'un angle droit : 90 ÷ 3 = <strong>30°</strong>.<br>Les deux tiers d'un angle droit : 2 × 30 = <strong>60°</strong>.<br>Un angle droit et un angle de 45° côte à côte : 90 + 45 = <strong>135°</strong>, c'est un angle obtus.<br>On partage un angle droit en deux angles. L'un mesure 35°. L'autre mesure 90 − 35 = <strong>55°</strong>.</div>
-<p>Avec les aiguilles d'une horloge : à 3 h, l'angle est droit. À 6 h, il est plat. À 1 h, il mesure 30°, car trois angles comme lui forment un angle droit.</p>
+<p>Avec les aiguilles d'une horloge : à 3 h, l'angle est droit. À 1 h, il mesure 30°, car trois angles comme lui forment un angle droit.</p>
 <div class="regle">🔑 Pièges fréquents :<br>1. La <strong>longueur des côtés ne compte pas</strong>. Si je prolonge les traits, l'angle ne change pas. Seule l'ouverture compte.<br>2. Un angle droit peut être penché : vérifie avec l'équerre, pas à l'œil.<br>3. Dans le nom de l'angle, la lettre du milieu est le sommet.<br>4. Tu apprendras au collège à te servir du rapporteur. En CM2, tu utilises l'équerre, les gabarits et les pliages.</div>
 <h4>Ce que tu dois savoir faire</h4>
 <ul><li>Nommer un angle, son sommet et ses côtés.</li><li>Dire si un angle est aigu, droit ou obtus.</li><li>Comparer deux angles avec un gabarit.</li><li>Construire la somme de deux angles, un multiple d'un angle et la moitié d'un angle.</li><li>Savoir qu'un angle droit mesure 90°.</li></ul>`},
@@ -450,10 +489,11 @@ COURS["maths"] = {
 <tr><td>segment</td><td>[AB]</td><td>partie de la droite entre A et B</td></tr>
 <tr><td>demi-droite</td><td>[AB)</td><td>part de A, passe par B, sans fin</td></tr>
 <tr><td>longueur</td><td>AB</td><td>un nombre avec une unité : AB = 5 cm</td></tr></table>
-<p>Des points <strong>alignés</strong> sont sur une même droite. Le <strong>milieu</strong> d'un segment le partage en deux segments de même longueur. Le signe ∈ veut dire « appartient à ».</p>
+<p>Des points <strong>alignés</strong> sont sur une même droite. Le <strong>milieu</strong> d'un segment le partage en deux segments de même longueur.</p>
+<p>Tu n'as pas à retenir ces notations par cœur : l'énoncé dira toujours « le segment [AB] » ou « la droite (AB) ».</p>
 <h4>Perpendiculaires et parallèles</h4>
-<ul><li>Deux droites <strong>perpendiculaires</strong> se coupent en formant un angle droit. On écrit ⊥. On vérifie avec l'équerre.</li>
-<li>Deux droites <strong>parallèles</strong> ne se coupent jamais, même si on les prolonge. Leur écart reste le même partout. On écrit //.</li></ul>
+<ul><li>Deux droites <strong>perpendiculaires</strong> se coupent en formant un angle droit. On vérifie avec l'équerre.</li>
+<li>Deux droites <strong>parallèles</strong> ne se coupent jamais, même si on les prolonge. Leur écart reste le même partout.</li></ul>
 <h4>Les polygones</h4>
 <p>Un <strong>polygone</strong> est une figure fermée tracée avec des segments. On le nomme en suivant ses sommets dans l'ordre. Triangle : 3 côtés. Quadrilatère : 4. Pentagone : 5. Hexagone : 6. Une <strong>diagonale</strong> relie deux sommets qui ne se suivent pas.</p>
 <h4>Les triangles</h4>
@@ -463,8 +503,8 @@ COURS["maths"] = {
 <p>Un triangle peut être à la fois rectangle et isocèle : c'est la moitié d'un carré coupé par une diagonale.</p>
 <h4>Les quadrilatères</h4>
 <table><tr><th>Figure</th><th>Côtés</th><th>Angles</th></tr>
-<tr><td>Trapèze</td><td>deux côtés opposés parallèles</td><td>trapèze rectangle : il a deux angles droits</td></tr>
-<tr><td>Parallélogramme</td><td>côtés opposés parallèles et de même longueur</td><td>angles opposés égaux</td></tr>
+<tr><td>Trapèze</td><td>deux côtés opposés parallèles, appelés bases</td><td>pas toujours d'angle droit</td></tr>
+<tr><td>Trapèze rectangle</td><td>deux côtés opposés parallèles, et un côté perpendiculaire à ces deux côtés</td><td>au moins deux angles droits</td></tr>
 <tr><td>Losange</td><td>4 côtés de même longueur, côtés opposés parallèles</td><td>angles opposés égaux</td></tr>
 <tr><td>Rectangle</td><td>côtés opposés parallèles et de même longueur</td><td>4 angles droits</td></tr>
 <tr><td>Carré</td><td>4 côtés de même longueur, côtés opposés parallèles</td><td>4 angles droits</td></tr></table>
@@ -472,8 +512,7 @@ COURS["maths"] = {
 <h4>Le cercle et le disque</h4>
 <p>Le <strong>cercle</strong> de centre O et de rayon 3 cm est formé de tous les points situés <strong>exactement à 3 cm</strong> de O. Le <strong>disque</strong> est formé de tous les points situés à <strong>3 cm ou moins</strong> de O : c'est la surface remplie.</p>
 <ul><li><strong>Rayon</strong> : segment du centre au cercle.</li>
-<li><strong>Diamètre</strong> : segment qui relie deux points du cercle en passant par le centre. Il vaut 2 fois le rayon.</li>
-<li><strong>Corde</strong> : segment qui relie deux points du cercle.</li></ul>
+<li><strong>Diamètre</strong> : segment qui relie deux points du cercle en passant par le centre. Il vaut 2 fois le rayon.</li></ul>
 <div class="exemple">Une chèvre est attachée à un piquet par une laisse de 4 m. Elle peut brouter tout le disque de rayon 4 m. Son diamètre est 2 × 4 = 8 m.</div>
 <div class="regle">🔑 Pièges fréquents :<br>1. Un carré posé sur la pointe reste un carré : ses propriétés ne changent pas quand on le tourne.<br>2. Ne te fie pas à tes yeux. Utilise la règle, l'équerre, le compas, ou les codages (petits traits pour les longueurs égales, petit carré pour l'angle droit).<br>3. Le compas s'écarte du <strong>rayon</strong>, pas du diamètre.</div>
 <h4>Ce que tu dois savoir faire</h4>
@@ -517,26 +556,30 @@ COURS["maths"] = {
 <p>Un solide occupe une place dans l'espace. Une <strong>face</strong> est une surface plane. Une <strong>arête</strong> est le segment où deux faces se rejoignent. Un <strong>sommet</strong> est un point où des arêtes se rejoignent.</p>
 <table><tr><th>Solide</th><th>Faces</th><th>Arêtes</th><th>Sommets</th></tr>
 <tr><td>Cube</td><td>6 carrés identiques</td><td>12</td><td>8</td></tr>
-<tr><td>Pavé droit</td><td>6 rectangles, identiques deux à deux</td><td>12</td><td>8</td></tr>
+<tr><td>Pavé (ou pavé droit)</td><td>6 rectangles, identiques deux à deux</td><td>12</td><td>8</td></tr>
 <tr><td>Pyramide à base carrée</td><td>1 carré et 4 triangles</td><td>8</td><td>5</td></tr>
 <tr><td>Prisme droit à base triangulaire</td><td>2 triangles et 3 rectangles</td><td>9</td><td>6</td></tr></table>
 <ul><li>Une <strong>pyramide</strong> a une base, et des faces triangulaires qui se rejoignent en un sommet.</li>
 <li>Un <strong>prisme droit</strong> a deux bases parallèles et identiques, reliées par des rectangles. Le pavé est un prisme particulier, et le cube est un pavé particulier.</li>
 <li>La <strong>boule</strong>, le <strong>cylindre</strong> et le <strong>cône</strong> ont une surface courbe : ils peuvent rouler.</li></ul>
+<p>Sur un dessin en <strong>perspective</strong>, certaines faces, arêtes et sommets sont cachés. Les arêtes cachées sont parfois tracées en pointillés : compte-les aussi.</p>
+<p>Pour justifier, je parle des faces : « C'est un prisme droit, car il a deux triangles identiques et parallèles, et ses autres faces sont des rectangles. »</p>
 <h4>Le patron d'un cube</h4>
 <p>Un <strong>patron</strong> est un dessin à plat qui donne le solide quand on le découpe et qu'on le plie. Chaque face doit y être une seule fois, et les faces ne doivent pas se recouvrir.</p>
 <div class="exemple">Un patron connu du cube a la forme d'une croix : 4 carrés en ligne, et un carré de chaque côté de la ligne. Il existe <strong>11 patrons différents</strong> du cube.<br>Six carrés alignés ne forment pas un patron : en pliant, des faces se recouvrent.</div>
 <p>Pour vérifier : je choisis une face « sol », je plie dans ma tête, et je cherche la face du dessus. Dans une ligne de carrés, deux faces opposées sont séparées par un seul carré.</p>
+<p>Pour <strong>construire</strong> un patron de cube de 2 cm d'arête : je trace 4 carrés de 2 cm en ligne (un rectangle de 8 cm sur 2 cm), puis un carré de 2 cm de chaque côté de la ligne. Je découpe et je plie pour contrôler.</p>
 <h4>Le patron d'un pavé droit</h4>
 <p>Il a 6 rectangles, identiques deux à deux. Les côtés qui se touchent après pliage doivent avoir la même longueur.</p>
+<div class="exemple">Un pavé de 5 cm, 3 cm et 2 cm : 2 rectangles de 5 cm sur 3 cm, 2 de 5 cm sur 2 cm et 2 de 3 cm sur 2 cm. S'il manque une de ces paires, ce n'est pas le bon patron.</div>
 <h4>Les assemblages de cubes</h4>
 <p>Pour compter les cubes d'un empilement, je compte étage par étage. Je n'oublie pas les cubes <strong>cachés</strong> sous les autres.</p>
 <div class="exemple">Un assemblage a 6 cubes en bas, 3 au milieu et 1 en haut : 6 + 3 + 1 = <strong>10 cubes</strong>.<br>Pour former un grand cube de 3 cubes de côté, il en faut 3 × 3 × 3 = 27. Il manque donc 27 − 10 = <strong>17 cubes</strong>.</div>
-<p>On peut dessiner les <strong>vues</strong> d'un assemblage : de face, de dessus, de côté.</p>
 <h4>Se déplacer et coder un déplacement</h4>
 <p>Sur un plan de quartier, on se repère avec les noms de rues, les bâtiments ou les cases d'un quadrillage. On décrit un trajet avec des mots précis : avancer, tourner à gauche, tourner à droite, traverser, longer, faire demi-tour.</p>
 <div class="exemple">Un robot est tourné vers le nord (le haut du quadrillage).<br>Programme : avancer de 3 cases ; pivoter d'un quart de tour à droite ; avancer de 2 cases ; pivoter d'un quart de tour à droite ; avancer de 1 case.<br>À la fin, il est 2 cases à droite et 2 cases au-dessus du départ (3 − 1 = 2). Il regarde vers le sud.</div>
-<p>Si une suite d'instructions revient plusieurs fois, on écrit « répéter » : répéter 4 fois (avancer de 5, pivoter d'un quart de tour à droite). Le robot dessine un carré.</p>
+<div class="exemple">En ville : « Sors de la gare. Tourne à droite et longe la place. Traverse au deuxième feu. Prends la première rue à gauche. La bibliothèque est au bout de la rue. »</div>
+<p>Pour vérifier un programme, je le suis instruction par instruction et je note à chaque fois ma position et ma direction.</p>
 <div class="regle">🔑 Pièges fréquents :<br>1. « Droite » et « gauche » se pensent <strong>du point de vue de celui qui se déplace</strong>. Tourne la feuille si tu en as besoin.<br>2. « Pivoter à droite » ne fait pas avancer : on tourne sur place.<br>3. Une face n'est pas un côté, un cube n'est pas un carré : le carré est plat.</div>
 <h4>Ce que tu dois savoir faire</h4>
 <ul><li>Nommer et décrire un solide.</li><li>Reconnaître un patron de cube ou de pavé, construire un patron de cube.</li><li>Compter les cubes d'un assemblage.</li><li>Suivre, écrire et corriger un programme de déplacement.</li></ul>`},
@@ -555,7 +598,7 @@ COURS["maths"] = {
 <tr><td>Diagramme en barres</td><td>comparer des quantités : la barre la plus haute montre la plus grande</td></tr>
 <tr><td>Diagramme circulaire</td><td>montrer les parts d'un tout : le disque entier est le total</td></tr>
 <tr><td>Courbe</td><td>montrer une évolution, souvent dans le temps</td></tr>
-<tr><td>Nuage de points</td><td>placer des données dans un repère, un point pour chacune</td></tr></table>
+<tr><td>Ensemble de points dans un repère</td><td>placer des données dans un repère, un point pour chacune</td></tr></table>
 <h4>Lire un graphique</h4>
 <ul><li>1. Je lis le <strong>titre</strong>.</li>
 <li>2. Je lis ce qui est écrit sur les deux <strong>axes</strong>, avec les unités.</li>
@@ -576,16 +619,16 @@ COURS["maths"] = {
 <div class="exemple">Avec le tableau de la bibliothèque : combien de romans de plus le mercredi que le mardi ? 40 − 24 = <strong>16 romans</strong>.<br>Chaque BD pèse environ 500 g. Quelle masse de BD a été empruntée le mercredi ? 62 × 500 = 31 000 g = <strong>31 kg</strong>.</div>
 <div class="regle">🔑 Pièges fréquents :<br>1. Une graduation ne vaut pas toujours 1. Regarde deux nombres écrits et compte les intervalles.<br>2. Un axe qui ne commence pas à 0 peut faire croire à une énorme différence.<br>3. Un diagramme circulaire montre des parts, pas une évolution.</div>
 <h4>Ce que tu dois savoir faire</h4>
-<ul><li>Ranger des données dans un tableau.</li><li>Lire un tableau, un diagramme en barres, un diagramme circulaire, une courbe.</li><li>Construire un diagramme en barres et un nuage de points.</li><li>Résoudre un problème en une ou deux étapes avec ces données.</li></ul>`},
+<ul><li>Ranger des données dans un tableau.</li><li>Lire un tableau, un diagramme en barres, un diagramme circulaire, une courbe.</li><li>Construire un diagramme en barres et un ensemble de points dans un repère.</li><li>Résoudre un problème en une ou deux étapes avec ces données.</li></ul>`},
     {id: "probabilites", title: "Probabilités", content: `
 <h4>Le hasard et les mots pour en parler</h4>
-<p>Une <strong>expérience aléatoire</strong> est une expérience dont on ne peut pas prévoir le résultat : lancer un dé, tirer une bille sans regarder. Chaque résultat possible est une <strong>issue</strong>. Un <strong>événement</strong> est ce que l'on attend : il peut être réalisé par une ou plusieurs issues.</p>
-<p>Un événement peut être <strong>impossible</strong>, <strong>peu probable</strong>, <strong>probable</strong> ou <strong>certain</strong>.</p>
-<div class="exemple">Je lance un dé à 6 faces. Issues possibles : 1, 2, 3, 4, 5, 6.<br>Événement « obtenir un nombre pair » : les issues 2, 4 et 6 le réalisent.<br>« Obtenir 7 » est impossible. « Obtenir moins de 10 » est certain.</div>
+<p>Une <strong>expérience aléatoire</strong> est une expérience dont on ne peut pas prévoir le résultat : lancer un dé, tirer une bille sans regarder. Chaque résultat possible est une <strong>issue</strong>. Un <strong>évènement</strong> est ce que l'on attend : il peut être réalisé par une ou plusieurs issues.</p>
+<p>Un évènement peut être <strong>impossible</strong>, <strong>peu probable</strong>, <strong>probable</strong> ou <strong>certain</strong>.</p>
+<div class="exemple">Je lance un dé à 6 faces. Issues possibles : 1, 2, 3, 4, 5, 6.<br>Évènement « obtenir un nombre pair » : les issues 2, 4 et 6 le réalisent.<br>« Obtenir 7 » est impossible. « Obtenir moins de 10 » est certain.</div>
 <h4>Dire une probabilité : « a chances sur b »</h4>
 <p>Quand toutes les issues ont la même chance d'arriver, on parle d'<strong>équiprobabilité</strong>. C'est le cas d'un dé bien équilibré.</p>
 <ul><li>1. Je compte <strong>toutes</strong> les issues possibles : c'est b.</li>
-<li>2. Je compte les issues qui réalisent l'événement : c'est a.</li>
+<li>2. Je compte les issues qui réalisent l'évènement : c'est a.</li>
 <li>3. Je dis : « il y a <strong>a chances sur b</strong> ».</li></ul>
 <div class="exemple">Nombre pair avec un dé : <strong>3 chances sur 6</strong>, c'est-à-dire 1 chance sur 2.<br>Un sac contient 1 bille noire et 3 billes blanches. Tirer une noire : <strong>1 chance sur 4</strong>. Tirer une blanche : <strong>3 chances sur 4</strong>.</div>
 <h4>Comparer des probabilités</h4>
@@ -622,7 +665,8 @@ COURS["maths"] = {
 <div class="exemple">Une voiture consomme 16 L de carburant pour 200 km. Combien pour 250 km ?<br>50 km, c'est 4 fois moins que 200 km : 16 ÷ 4 = 4 L.<br>250 km, c'est 200 km et 50 km : 16 + 4 = <strong>20 L</strong>.</div>
 <h4>Passer par une étape intermédiaire</h4>
 <div class="exemple">6 cubes identiques pèsent 16 kg. Combien pèsent 15 cubes ?<br>3 cubes, c'est 2 fois moins que 6 : 16 ÷ 2 = 8 kg.<br>15 cubes, c'est 5 fois plus que 3 cubes : 5 × 8 = <strong>40 kg</strong>.</div>
-<p>On peut aussi chercher la valeur pour <strong>une seule</strong> unité, quand le calcul est simple : 4 stylos coûtent 6 €, donc 1 stylo coûte 6 ÷ 4 = 1,50 € et 7 stylos coûtent 7 × 1,50 = <strong>10,50 €</strong>.</p>
+<div class="exemple">4 stylos coûtent 6 €. Combien coûtent 14 stylos ?<br>2 stylos, c'est 2 fois moins que 4 : 6 ÷ 2 = 3 €.<br>14 stylos, c'est 7 fois plus que 2 : 7 × 3 = <strong>21 €</strong>.</div>
+<p>Tu n'as pas besoin de tableau : des phrases et des calculs suffisent.</p>
 <h4>Bien rédiger</h4>
 <p>Écris ton raisonnement avec des phrases courtes : « 15 pots, c'est… », « donc le prix est… ». Précise toujours de quoi tu parles : des pots, des euros, des litres.</p>
 <h4>Méthode pas à pas</h4>
@@ -636,11 +680,11 @@ COURS["maths"] = {
 <ul><li>Dire si une situation est proportionnelle et l'expliquer.</li><li>Résoudre un problème en multipliant, en divisant ou en additionnant.</li><li>Enchaîner plusieurs étapes et rédiger ton raisonnement.</li></ul>`}
   ],
   periods: [
-    {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["grands-nombres","calcul-mental","fractions-sens","figures-planes"]},
-    {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["decimaux-ecriture","operations","problemes","probabilites"]},
-    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["fractions-calcul","decimaux-comparer","multiples-diviseurs","aires"]},
+    {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["fractions-sens","decimaux-ecriture","calcul-mental","figures-planes"]},
+    {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["decimaux-comparer","operations","problemes","probabilites"]},
+    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["grands-nombres","multiples-diviseurs","fractions-calcul","aires"]},
     {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["proportionnalite","constructions","angles","donnees"]},
-    {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["denombrement","algebre","solides-deplacements","mesures-durees"]},
-    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["grands-nombres","multiples-diviseurs","fractions-sens","fractions-calcul","decimaux-ecriture","decimaux-comparer","calcul-mental","operations","problemes","denombrement","algebre","aires","mesures-durees","angles","figures-planes","constructions","solides-deplacements","donnees","probabilites","proportionnalite"]}
+    {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["denombrement","problemes-algorithmes","algebre","solides-deplacements","mesures-durees"]},
+    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["grands-nombres","multiples-diviseurs","fractions-sens","fractions-calcul","decimaux-ecriture","decimaux-comparer","calcul-mental","operations","problemes","denombrement","problemes-algorithmes","algebre","aires","mesures-durees","angles","figures-planes","constructions","solides-deplacements","donnees","probabilites","proportionnalite"]}
   ]
 };

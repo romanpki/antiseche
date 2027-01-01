@@ -10,6 +10,39 @@ COURS["geo"] = {
   badgeClass: "badge-cm2-g",
   desc: "Se déplacer · Communiquer grâce à l'Internet · Mieux habiter · Repères et cartes",
   themes: [
+    {id: "habiter-geographe", title: "Habiter un lieu et raisonner en géographe", content: `
+      <h4>Habiter, c'est plus que se loger</h4>
+      <p>En géographie, <strong>habiter</strong> un lieu, ce n'est pas seulement y avoir sa maison. C'est l'utiliser : y travailler, y faire des achats, y apprendre, y avoir des loisirs, s'y déplacer. On dit que l'on <strong>pratique</strong> un lieu.</p>
+      <p>Pour pratiquer un lieu, il faut :</p>
+      <ul>
+        <li>pouvoir y <strong>accéder</strong> : route, bus, trottoir, rampe ;</li>
+        <li>pouvoir le <strong>parcourir</strong> ;</li>
+        <li>connaître ses <strong>fonctions</strong>, c'est-à-dire à quoi il sert : logement, commerce, travail, loisirs, école ;</li>
+        <li>le <strong>partager</strong> avec d'autres personnes.</li>
+      </ul>
+      <div class="exemple">Une place de village : le matin, c'est un marché ; à midi, des élèves la traversent ; le soir, des habitants y jouent aux boules. Un même lieu a plusieurs fonctions et plusieurs usagers.</div>
+      <p>Habiter change selon les personnes et les lieux. On n'habite pas de la même manière une grande ville, une île ou un village de montagne.</p>
+      <h4>La démarche du géographe</h4>
+      <ul>
+        <li>1. Je pose une <strong>question</strong> : où ? qui ? comment ? pourquoi là ?</li>
+        <li>2. Je propose une <strong>hypothèse</strong>, une réponse possible à vérifier.</li>
+        <li>3. Je <strong>vérifie</strong> avec des documents : cartes, photographies, témoignages, chiffres.</li>
+        <li>4. Je <strong>justifie</strong> ma réponse avec des preuves.</li>
+        <li>5. Je <strong>compare</strong> avec d'autres lieux et je change d'échelle.</li>
+      </ul>
+      <div class="exemple">Question : pourquoi y a-t-il un bouchon chaque matin près de l'école ? Hypothèse : beaucoup d'élèves viennent en voiture. Vérification : on compte les voitures pendant une semaine et on observe le plan des bus. Réponse justifiée : 60 élèves sur 100 arrivent en voiture, car un quartier n'a pas de bus. (Exemple inventé.)</div>
+      <h4>Les outils numériques</h4>
+      <ul>
+        <li>Une <strong>carte numérique</strong> permet de zoomer : on passe du monde à la rue. L'échelle change à chaque zoom.</li>
+        <li>Un <strong>système d'information géographique</strong> (SIG) superpose des couches : routes, rivières, bâtiments, photos aériennes. En France, le site <strong>Géoportail</strong> permet de le faire.</li>
+        <li>Le <strong>GPS</strong> utilise des satellites pour calculer une position.</li>
+      </ul>
+      <p>Sur une ressource numérique, je note toujours le nom du site, l'auteur et la date. Une carte peut être ancienne ou incomplète.</p>
+      <h4>Lire un paysage</h4>
+      <p>Un <strong>paysage</strong> est ce que l'on voit d'un lieu. Je décris le premier plan, puis le deuxième plan et l'arrière-plan. Je distingue ce qui vient de la nature (relief, rivière, végétation) et ce qui a été aménagé par les humains (route, pont, immeuble). Une photographie montre le choix de son auteur : il y a aussi ce que l'on ne voit pas.</p>
+      <div class="regle">Une hypothèse n'est pas une réponse. Elle devient une réponse seulement si des documents la confirment.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Expliquer le mot habiter avec des exemples de ta vie.</li><li>Trouver les fonctions et les usagers d'un lieu.</li><li>Poser une question, faire une hypothèse et la vérifier.</li><li>Utiliser une carte numérique et citer sa source.</li></ul>`},
     {id: "cartes-echelles", title: "Cartes, plans et échelles", content: `
       <h4>Plusieurs images d'un même lieu</h4>
       <ul>
@@ -60,6 +93,9 @@ COURS["geo"] = {
         <tr><td>Mayotte</td><td>Océan Indien</td></tr>
       </table>
       <p>D'autres territoires ont un statut différent, comme la Polynésie française et la Nouvelle-Calédonie, dans l'océan Pacifique.</p>
+      <h4>Les régions</h4>
+      <p>Depuis 2016, la France compte <strong>18 régions</strong> : 13 en France métropolitaine et 5 outre-mer.</p>
+      <p>En métropole : Hauts-de-France, Normandie, Île-de-France, Grand Est, Bretagne, Pays de la Loire, Centre-Val de Loire, Bourgogne-Franche-Comté, Nouvelle-Aquitaine, Auvergne-Rhône-Alpes, Occitanie, Provence-Alpes-Côte d'Azur et Corse.</p>
       <h4>Des villes et des fleuves à placer</h4>
       <ul>
         <li><strong>Grandes villes</strong> : Paris (capitale), Lyon, Marseille, Toulouse, Bordeaux, Nantes, Lille, Strasbourg, Nice, Rennes.</li>
@@ -80,7 +116,7 @@ COURS["geo"] = {
       <p>Un <strong>planisphère</strong> est une carte du monde à plat. L'<strong>équateur</strong> est une ligne imaginaire qui sépare l'hémisphère Nord et l'hémisphère Sud. Les <strong>tropiques</strong> et les <strong>cercles polaires</strong> sont d'autres repères.</p>
       <div class="regle">Une <strong>métropole</strong> est une très grande ville qui attire des habitants, des entreprises et des transports. Ne confonds pas ce mot avec « la métropole », employé parfois pour parler de la France d'Europe.</div>
       <h4>Ce que tu dois savoir faire</h4>
-      <ul><li>Placer les villes et les fleuves principaux.</li><li>Situer les cinq départements et régions d'outre-mer.</li><li>Nommer les continents et les océans.</li></ul>`},
+      <ul><li>Placer les villes et les fleuves principaux.</li><li>Situer ta région sur une carte de France.</li><li>Situer les cinq départements et régions d'outre-mer.</li><li>Nommer les continents et les océans.</li></ul>`},
     {id: "deplacements-quotidiens", title: "Les déplacements quotidiens en France", content: `
       <h4>Se déplacer chaque jour</h4>
       <p>Une <strong>mobilité</strong> est un déplacement d'un lieu à un autre. Les <strong>mobilités quotidiennes</strong> ont lieu presque chaque jour : aller à l'école, au travail, faire des courses, pratiquer un sport, voir des amis.</p>
@@ -146,6 +182,14 @@ COURS["geo"] = {
     {id: "ville-en-ville", title: "Se déplacer de ville en ville", content: `
       <h4>Des villes reliées par des réseaux</h4>
       <p>On voyage d'une ville à une autre pour le travail, les études, les vacances, la famille ou les soins. Un <strong>réseau de transport</strong> est formé de <strong>lignes</strong> (routes, voies ferrées, lignes aériennes) et de <strong>nœuds</strong> (gares, ports, aéroports, échangeurs).</p>
+      <h4>Différents types de mobilités</h4>
+      <table><tr><th>Mobilité</th><th>Exemple</th></tr>
+        <tr><td>Quotidienne</td><td>Aller à l'école ou au travail</td></tr>
+        <tr><td>Professionnelle</td><td>Partir deux jours dans une autre ville pour une réunion</td></tr>
+        <tr><td>Touristique</td><td>Passer une semaine de vacances à la mer</td></tr>
+        <tr><td>Résidentielle</td><td>Déménager dans une autre commune</td></tr>
+        <tr><td>Migration internationale</td><td>S'installer dans un autre pays pour travailler, étudier, rejoindre sa famille ou fuir un danger</td></tr>
+      </table>
       <h4>En France</h4>
       <ul>
         <li>Les <strong>autoroutes</strong> relient les grandes villes.</li>
@@ -190,6 +234,10 @@ COURS["geo"] = {
         <tr><td>Télétravail</td><td>Certaines personnes travaillent chez elles quelques jours</td></tr>
       </table>
       <p>La voiture électrique n'est pas parfaite. Sa batterie demande des métaux et de l'énergie pour être fabriquée. Il faut aussi la <strong>recycler</strong>. Elle prend autant de place qu'une autre voiture.</p>
+      <h4>De nouvelles formes de mobilités</h4>
+      <p>Vélos à assistance électrique, trottinettes électriques, vélos en <strong>libre-service</strong> (on les loue pour un trajet), covoiturage et autopartage se développent. Ils posent des questions : la sécurité, le partage de la rue avec les piétons, le stationnement et le prix. En France, il faut avoir au moins 14 ans pour conduire une trottinette électrique.</p>
+      <h4>Recycler les véhicules</h4>
+      <p>Une voiture trop vieille va dans un centre spécialisé. On retire les liquides dangereux, puis on récupère des pièces et on recycle les métaux. Les pneus usés peuvent servir à fabriquer des sols d'aires de jeux. Les métaux des batteries peuvent aussi être récupérés.</p>
       <h4>Calculer l'effet du covoiturage</h4>
       <div class="exemple">Quatre voisins vont au même endroit. S'ils prennent chacun leur voiture, il y a 4 voitures. S'ils covoiturent, il y a 1 voiture. On enlève 4 - 1 = 3 voitures de la route.</div>
       <h4>Qui agit ?</h4>
@@ -254,6 +302,8 @@ COURS["geo"] = {
       <div class="exemple">En hiver, Tokyo a 8 heures d'avance sur Paris. Si tu appelles un cousin à Tokyo à 16 h, heure de Paris, il est 16 + 8 = 24, donc minuit chez lui !</div>
       <h4>Des avantages et des difficultés</h4>
       <p>Internet fait gagner du temps, aide à créer et à partager. Il peut aussi remplacer des guichets ou des magasins de proximité. Il peut prendre trop de temps, gêner le sommeil et isoler certaines personnes.</p>
+      <h4>Internet et la citoyenneté</h4>
+      <p>Avec Internet, un citoyen peut s'informer, donner son avis, signer une pétition ou répondre à une consultation de sa commune. Mais de fausses informations circulent très vite et peuvent influencer des électeurs. Les personnes sans connexion participent moins facilement.</p>
       <h4>Être un citoyen responsable en ligne</h4>
       <ul>
         <li><strong>Protéger ses informations</strong> : on ne donne pas à un inconnu son nom, son adresse, son école, ses photos ou ses mots de passe.</li>
@@ -336,6 +386,13 @@ COURS["geo"] = {
         <li>Dans beaucoup d'écoles, on remplace une partie du goudron par de la terre, des arbres et des copeaux.</li>
       </ul>
       <p>Les <strong>circulations douces</strong> sont les déplacements sans moteur, comme la marche et le vélo. On les installe souvent près des espaces verts.</p>
+      <h4>Agir à plusieurs échelles</h4>
+      <ul>
+        <li><strong>Quartier</strong> : un jardin partagé, une rue plantée d'arbres.</li>
+        <li><strong>Commune</strong> : un nouveau parc, des cours d'école plus vertes.</li>
+        <li><strong>Métropole</strong> : des pistes cyclables et des berges qui relient plusieurs communes.</li>
+        <li><strong>Région</strong> : des corridors protégés entre les villes et les forêts, des parcs naturels régionaux.</li>
+      </ul>
       <h4>Des choix à discuter</h4>
       <p>La place est limitée. Sur un même terrain, certains veulent un parc, d'autres des logements, des commerces ou un parking. Le conseil municipal décide, souvent après avoir consulté les habitants. Un parc doit aussi être entretenu : arrosage, propreté, sécurité. Et il doit être accessible à tous les quartiers.</p>
       <div class="exemple">Comparer avant et après : avant, je vois des voitures et du goudron ; après, je vois des arbres, des bancs et des piétons. Je cherche ensuite qui gagne et qui peut être gêné par le changement.</div>
@@ -408,17 +465,24 @@ COURS["geo"] = {
         <li>Les habitants doivent aussi changer leurs habitudes. Un immeuble économe ne suffit pas si l'on laisse les fenêtres ouvertes avec le chauffage.</li>
         <li>Tous les quartiers ont besoin d'être améliorés, pas seulement les nouveaux.</li>
       </ul>
+      <h4>Imaginer l'avenir d'un quartier</h4>
+      <p>L'avenir n'est pas écrit d'avance. Un <strong>scénario</strong> est une histoire possible du futur, construite à partir de ce que l'on observe aujourd'hui. Pour un même quartier en 2050, on peut en comparer deux :</p>
+      <ul>
+        <li><strong>Si rien ne change</strong> : plus de voitures, plus de goudron, des étés très chauds.</li>
+        <li><strong>Si l'on agit</strong> : plus d'arbres, des logements rénovés, des bus et des vélos.</li>
+      </ul>
+      <p>Comparer des scénarios aide les habitants et les élus à choisir.</p>
       <div class="exemple">Étudier un écoquartier : 1. Je le situe dans la ville. 2. J'observe le plan : bâtiments, parc, transports. 3. Je cherche ce qui concerne l'eau, l'énergie et les déchets. 4. Je lis l'avis d'un habitant. 5. Je donne les points forts et les limites.</div>
       <div class="regle">Quelques arbres ne suffisent pas à faire un écoquartier. Il faut aussi penser à l'énergie, à l'eau, aux transports, aux déchets et à la vie des habitants.</div>
       <h4>Ce que tu dois savoir faire</h4>
       <ul><li>Définir écoquartier et mixité sociale.</li><li>Repérer sur un plan au moins quatre caractéristiques.</li><li>Imaginer trois améliorations pour ton quartier et dire qui peut agir.</li></ul>`}
   ],
   periods: [
-    {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["cartes-echelles","reperes-france-monde","deplacements-quotidiens"]},
+    {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["habiter-geographe","cartes-echelles","reperes-france-monde","deplacements-quotidiens"]},
     {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["deplacements-ailleurs","ville-en-ville","transports-durables"]},
     {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["reseau-internet","habitant-connecte","inegalites-internet"]},
     {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["nature-en-ville","recycler"]},
     {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["ecoquartier"]},
-    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["cartes-echelles","reperes-france-monde","deplacements-quotidiens","deplacements-ailleurs","ville-en-ville","transports-durables","reseau-internet","habitant-connecte","inegalites-internet","nature-en-ville","recycler","ecoquartier"]}
+    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["habiter-geographe","cartes-echelles","reperes-france-monde","deplacements-quotidiens","deplacements-ailleurs","ville-en-ville","transports-durables","reseau-internet","habitant-connecte","inegalites-internet","nature-en-ville","recycler","ecoquartier"]}
   ]
 };

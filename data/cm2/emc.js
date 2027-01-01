@@ -62,11 +62,12 @@ COURS["emc"] = {
       <h4>Les devoirs moraux</h4>
       <p>Certains devoirs ne sont pas toujours écrits dans une loi. On les suit parce qu'on sait que c'est juste. Ce sont des <strong>devoirs moraux</strong> ou civiques :</p>
       <ul>
-        <li>voter quand on est adulte : en France, le vote n'est pas obligatoire, mais c'est un devoir civique ;</li>
+        <li>voter quand on est adulte : en France, le vote n'est pas obligatoire. Mais la carte électorale rappelle : « Voter est un droit, c'est aussi un devoir civique » ;</li>
         <li>être poli, attendre son tour, parler doucement dans une bibliothèque ;</li>
         <li>aider une personne en difficulté ;</li>
         <li>dire la vérité et tenir sa parole ;</li>
-        <li>prendre soin du matériel commun et de l'environnement.</li>
+        <li>prendre soin du matériel commun ;</li>
+        <li>défendre l'environnement : recycler, réduire ses déchets, lutter contre le gaspillage. C'est l'<strong>écocitoyenneté</strong>.</li>
       </ul>
       <p>Attention : porter secours à une personne en danger est aussi une obligation légale, si l'on peut agir sans se mettre en danger. Un enfant alerte un adulte ou appelle le <strong>112</strong>.</p>
       <h4>Et si l'on ne respecte pas la loi ?</h4>
@@ -77,6 +78,7 @@ COURS["emc"] = {
     {id: "loi-elections", title: "Le vote et la fabrication de la loi", content: `
       <h4>La démocratie</h4>
       <p>Le mot <strong>démocratie</strong> vient du grec et veut dire « pouvoir du peuple ». En France, les citoyens élisent des <strong>représentants</strong> qui décident en leur nom. Parfois, ils répondent directement à une question par <strong>référendum</strong>.</p>
+      <p>L'article 3 de la Déclaration de 1789 dit que la <strong>souveraineté</strong>, le pouvoir de décider pour le pays, vient de la Nation. L'article 3 de la Constitution de 1958 dit : « La souveraineté nationale appartient au peuple qui l'exerce par ses représentants et par la voie du référendum. » Les électeurs sont donc à l'origine des lois, et ils doivent aussi les respecter.</p>
       <h4>Comment vote-t-on ?</h4>
       <p>Il faut être français, avoir 18 ans et être inscrit sur une liste électorale. Le vote est <strong>universel</strong> (tous les citoyens adultes), <strong>égal</strong> (une personne, une voix) et <strong>secret</strong>.</p>
       <div class="exemple">Au bureau de vote : 1. Je montre ma pièce d'identité. 2. Je prends des bulletins et une enveloppe. 3. Je m'isole dans l'isoloir. 4. Je mets l'enveloppe dans l'urne. 5. Je signe la liste. Le soir, on compte les voix : c'est le <strong>dépouillement</strong>.</div>
@@ -89,7 +91,7 @@ COURS["emc"] = {
       <p>On vote aussi pour les conseils du département et de la région. Les sénateurs, eux, sont élus par des élus. C'est un suffrage indirect.</p>
       <h4>Trois pouvoirs séparés</h4>
       <ul>
-        <li><strong>Législatif</strong> : le <strong>Parlement</strong> (Assemblée nationale et Sénat) vote les lois et contrôle le gouvernement.</li>
+        <li><strong>Législatif</strong> : le <strong>Parlement</strong> (Assemblée nationale et Sénat) vote les lois et contrôle le gouvernement. On l'appelle aussi le <strong>législateur</strong>.</li>
         <li><strong>Exécutif</strong> : le président de la République et le gouvernement, dirigé par le Premier ministre, font appliquer les lois.</li>
         <li><strong>Judiciaire</strong> : les juges, indépendants, font respecter la loi.</li>
       </ul>
@@ -108,6 +110,30 @@ COURS["emc"] = {
       <div class="regle">Le piège : un <strong>projet</strong> de loi vient du gouvernement. Une <strong>proposition</strong> de loi vient d'un député ou d'un sénateur. Le maire ne vote pas les lois du pays.</div>
       <h4>Ce que tu dois savoir faire</h4>
       <ul><li>Décrire les étapes d'un vote.</li><li>Remettre dans l'ordre les étapes d'une loi.</li><li>Expliquer le rôle du Parlement et du gouvernement.</li></ul>`},
+    {id: "elus-commune", title: "Les élus et l'engagement dans la commune", content: `
+      <h4>Participer à la vie de sa cité</h4>
+      <p>Un citoyen ne fait pas que respecter les lois. Il a aussi un <strong>rôle politique</strong> : il participe aux décisions. Il peut voter, mais aussi se présenter à une élection. C'est une forme d'<strong>engagement</strong>.</p>
+      <h4>Des citoyens qui se portent candidats</h4>
+      <p>1. Des habitants forment une <strong>liste</strong> et écrivent un <strong>programme</strong> : ce qu'ils veulent faire pour la commune.<br>2. Ils font <strong>campagne</strong> : réunions, affiches, rencontres.<br>3. Les électeurs votent pour élire les <strong>conseillers municipaux</strong>.<br>4. Les conseillers élisent le <strong>maire</strong> et ses <strong>adjoints</strong> parmi eux.</p>
+      <p>Il faut avoir au moins 18 ans pour être candidat. Les citoyens d'un autre pays de l'Union européenne qui habitent la commune peuvent voter et devenir conseillers, mais pas maire.</p>
+      <h4>Exercer un mandat local</h4>
+      <div class="regle">Un <strong>mandat</strong> est la mission que les électeurs confient à un élu pour une durée fixée. Pour le conseil municipal, c'est <strong>6 ans</strong>.</div>
+      <table><tr><th>Élu</th><th>Ce qu'il fait</th></tr>
+        <tr><td>Conseiller municipal</td><td>Il étudie les projets, en débat et vote les décisions et le budget de la commune.</td></tr>
+        <tr><td>Adjoint au maire</td><td>Il suit un domaine : l'école, le sport, la culture, l'environnement.</td></tr>
+        <tr><td>Maire</td><td>Il préside le conseil municipal et fait appliquer ses décisions. Il représente aussi l'État dans la commune : état civil, élections.</td></tr>
+      </table>
+      <p>Les réunions du conseil municipal sont en général <strong>publiques</strong>. Les habitants peuvent donc voir comment leurs élus décident. À la fin du mandat, les électeurs peuvent les garder ou en choisir d'autres.</p>
+      <div class="exemple"><strong>Le budget oblige à choisir.</strong> La commune a 100 000 euros. Le toit du gymnase coûte 70 000 euros, une aire de jeux 50 000 euros. 70 000 + 50 000 = 120 000 : il manque 20 000 euros. Les conseillers débattent, puis votent : le toit d'abord, l'aire de jeux l'année suivante.</div>
+      <h4>Les conseillers municipaux juniors</h4>
+      <p>Certaines communes ont un <strong>conseil municipal des enfants</strong> ou des jeunes. Des élèves y sont élus par d'autres élèves. Ils proposent des projets : une boîte à livres, un passage piéton plus sûr, une fête de quartier. Ils donnent des idées, mais c'est le conseil municipal des adultes qui décide.</p>
+      <h4>La carte électorale</h4>
+      <p>L'électeur inscrit reçoit une <strong>carte électorale</strong>. On y lit notamment son nom et son bureau de vote. Elle porte la phrase : « Voter est un droit, c'est aussi un devoir civique. » Si personne ne votait, les élus ne représenteraient plus les habitants. Voter fait donc vivre la démocratie.</p>
+      <h4>Préparer une rencontre avec un élu</h4>
+      <p>Pose des questions ouvertes : « Pourquoi vous êtes-vous présenté ? », « Comment décidez-vous quand vous n'êtes pas d'accord ? », « Qui contrôle votre travail ? »</p>
+      <div class="regle">Le piège : le conseil municipal vote des décisions pour la commune. Il ne vote pas les lois. Les lois sont votées par le Parlement.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Expliquer comment on devient conseiller municipal, puis maire.</li><li>Définir le mot mandat.</li><li>Distinguer le rôle du conseil municipal et celui du Parlement.</li><li>Expliquer la phrase de la carte électorale.</li></ul>`},
     {id: "symboles", title: "Les symboles de la République", content: `
       <h4>À quoi servent les symboles ?</h4>
       <p>Un <strong>symbole</strong> représente une idée ou un groupe. Les symboles de la République rappellent une histoire et des valeurs communes. Ils appartiennent à tous. La Constitution de 1958 cite la langue, le français, ainsi que l'emblème, l'hymne, la devise et le principe de la République.</p>
@@ -116,7 +142,7 @@ COURS["emc"] = {
         <tr><td><strong>La Marseillaise</strong></td><td>Chant de guerre écrit par Rouget de Lisle à Strasbourg en 1792. Des volontaires de Marseille le rendent célèbre.</td><td>Cérémonies, matchs internationaux</td></tr>
         <tr><td><strong>Liberté, Égalité, Fraternité</strong></td><td>Mots nés de la Révolution, devise de la République en 1848.</td><td>Façades des écoles et des mairies, documents officiels</td></tr>
         <tr><td><strong>Marianne</strong></td><td>Femme qui représente la République. Son bonnet phrygien évoque la liberté.</td><td>Bustes, timbres, logo de l'État</td></tr>
-        <tr><td><strong>14 juillet</strong></td><td>Il rappelle la prise de la Bastille en 1789 et la fête de la Fédération en 1790. Fête nationale depuis 1880.</td><td>Défilé, bal, feux d'artifice</td></tr>
+        <tr><td><strong>14 juillet</strong></td><td>Fête nationale depuis 1880. Elle est l'héritière de la <strong>fête de la Fédération</strong> du 14 juillet 1790 : des Français venus de tout le pays y ont célébré leur union. La date rappelle aussi la prise de la Bastille en 1789.</td><td>Défilé, bal, feux d'artifice</td></tr>
       </table>
       <p>Marianne et le coq sont des symboles de coutume : la Constitution ne les cite pas.</p>
       <h4>Comprendre la devise</h4>
@@ -135,10 +161,12 @@ COURS["emc"] = {
         <li>Sociale : on aide les personnes malades, âgées ou en difficulté.</li>
       </ul>
       <h4>Respecter et commémorer</h4>
+      <p>Respecter un symbole, c'est respecter tous ceux qu'il représente et ceux qui ont défendu la République.</p>
+      <p>Un <strong>lieu de mémoire</strong> garde la trace du passé : un monument aux morts, un cimetière militaire, une plaque dans la rue, un musée. On peut aussi lire le témoignage d'un ancien combattant. Nous devons beaucoup aux générations d'avant : la paix, la liberté, nos droits.</p>
       <p>Lors d'une <strong>commémoration</strong>, on se souvient ensemble d'un événement. Le <strong>11 novembre</strong>, on pense à l'armistice de 1918 et à tous les morts pour la France. Le <strong>8 mai</strong>, on rappelle la victoire de 1945 sur l'Allemagne nazie. On écoute, on fait silence et on se tient correctement pendant l'hymne. La loi punit le fait d'outrager publiquement l'hymne ou le drapeau pendant certaines manifestations officielles.</p>
       <div class="regle">Ne confonds pas : la <strong>devise</strong> est une formule, l'<strong>hymne</strong> est un chant, l'<strong>emblème</strong> est le drapeau.</div>
       <h4>Ce que tu dois savoir faire</h4>
-      <ul><li>Nommer et reconnaître les symboles.</li><li>Raconter l'origine de deux d'entre eux.</li><li>Illustrer chaque mot de la devise par un exemple.</li></ul>`},
+      <ul><li>Nommer et reconnaître les symboles.</li><li>Raconter l'origine de deux d'entre eux.</li><li>Illustrer chaque mot de la devise par un exemple.</li><li>Citer un lieu de mémoire et expliquer une commémoration.</li></ul>`},
     {id: "france-europe", title: "La France dans l'Union européenne", content: `
       <h4>Une union de 27 pays</h4>
       <p>L'<strong>Union européenne</strong> (UE) réunit <strong>27 pays</strong> en 2026. Ils restent indépendants, mais ils décident ensemble de certaines règles. La France est un des six pays fondateurs. Les autres sont l'Allemagne, l'Italie, la Belgique, les Pays-Bas et le Luxembourg.</p>
@@ -151,7 +179,7 @@ COURS["emc"] = {
         <tr><td>Journée de l'Europe</td><td>Le <strong>9 mai</strong>, en souvenir de la déclaration de Robert Schuman en 1950.</td></tr>
         <tr><td>Monnaie</td><td>L'<strong>euro</strong>, utilisé par la plupart des pays membres, mais pas par tous.</td></tr>
       </table>
-      <p>En France, le drapeau européen est souvent placé à côté du drapeau tricolore, par exemple sur les écoles et les mairies.</p>
+      <p>En France, le drapeau européen est souvent placé à côté du drapeau tricolore sur les bâtiments publics. Sur les écoles, la loi le demande. Les deux drapeaux ensemble montrent que la République française est <strong>membre de l'Union européenne</strong> : elle garde ses symboles et partage des valeurs avec les autres pays.</p>
       <h4>Des valeurs communes</h4>
       <p>Un pays de l'UE doit respecter la dignité humaine, la liberté, la démocratie, l'égalité et les droits de l'homme. Ces droits sont écrits dans la <strong>Charte des droits fondamentaux de l'Union européenne</strong>, proclamée en 2000. La peine de mort y est interdite.</p>
       <h4>Qui décide ?</h4>
@@ -181,16 +209,17 @@ COURS["emc"] = {
       <table><tr><th>Date</th><th>Texte</th><th>Idée importante</th></tr>
         <tr><td><strong>1789</strong></td><td>Déclaration des droits de l'homme et du citoyen</td><td>Article 1 : « Les hommes naissent et demeurent libres et égaux en droits. »</td></tr>
         <tr><td><strong>1948</strong></td><td>Déclaration universelle des droits de l'homme, adoptée par l'ONU</td><td>Les droits concernent tous les humains, dans tous les pays.</td></tr>
+        <tr><td><strong>1958</strong></td><td>Constitution de la France</td><td>Elle organise les pouvoirs. Son préambule reprend la Déclaration de 1789 et celui de la Constitution de 1946, qui ajoute des droits sociaux.</td></tr>
         <tr><td><strong>1989</strong></td><td>Convention internationale des droits de l'enfant</td><td>Les moins de 18 ans ont des droits particuliers et doivent être protégés.</td></tr>
         <tr><td><strong>2000</strong></td><td>Charte des droits fondamentaux de l'Union européenne</td><td>Les droits protégés dans l'UE sont réunis dans un seul texte.</td></tr>
       </table>
-      <p>L'article 2 de la Déclaration de 1789 cite quatre droits : la liberté, la propriété, la sûreté et la résistance à l'oppression. La <strong>sûreté</strong> protège notamment contre une arrestation injuste. L'<strong>oppression</strong> est l'abus de pouvoir de celui qui domine.</p>
+      <p>L'article 1 donne le fondement de ces droits : on les a dès la naissance, et ils sont égaux pour tous. L'article 2 ajoute que les dirigeants ont pour but de les protéger. Il cite quatre droits : la liberté, la propriété, la sûreté et la résistance à l'oppression. La <strong>sûreté</strong> protège notamment contre une arrestation injuste. L'<strong>oppression</strong> est l'abus de pouvoir de celui qui domine.</p>
       <h4>Plusieurs familles de droits</h4>
       <ul>
         <li><strong>Droits civils et libertés</strong> : s'exprimer, penser, croire ou non, circuler, avoir une vie privée.</li>
-        <li><strong>Droits politiques</strong> : voter et être élu.</li>
-        <li><strong>Droits économiques et sociaux</strong> : travailler, se syndiquer, faire grève, être soigné, recevoir une instruction gratuite à l'école publique, avoir accès à la culture.</li>
-        <li><strong>Droits nouveaux</strong>, dits de troisième génération : vivre dans un environnement sain.</li>
+        <li><strong>Droits politiques</strong> : voter et être élu. Le <strong>suffrage universel</strong> donne une voix à chaque citoyen adulte.</li>
+        <li><strong>Droits économiques et sociaux</strong> : avoir droit à un emploi, se syndiquer, faire grève, voir sa santé protégée, recevoir un enseignement public gratuit, avoir accès à la culture.</li>
+        <li><strong>Droits nouveaux</strong>, dits de troisième génération : vivre dans un environnement équilibré et respectueux de la santé.</li>
       </ul>
       <p>La <strong>Sécurité sociale</strong>, créée en 1945, aide par exemple à rendre réel le droit à la santé. Chacun cotise et la solidarité permet de rembourser une partie des soins.</p>
       <h4>Les droits de l'enfant</h4>
@@ -257,7 +286,7 @@ COURS["emc"] = {
       </table>
       <p>La <strong>désinformation</strong> est la diffusion volontaire d'une information fausse pour tromper. Une personne peut aussi partager une erreur sans le vouloir. Dans les deux cas, le message peut faire du mal.</p>
       <h4>Pourquoi est-ce grave ?</h4>
-      <p>Une fausse nouvelle peut créer la peur, blesser une personne, mettre la santé en danger ou influencer un vote. En <strong>2018</strong>, une loi a été votée en France pour lutter contre la manipulation de l'information, surtout pendant les élections. Pour décider librement, les citoyens ont besoin d'informations fiables.</p>
+      <p>Une fausse nouvelle peut créer la peur, blesser une personne, mettre la santé en danger ou influencer un vote. En <strong>2018</strong>, deux lois ont été votées en France pour lutter contre la manipulation de l'information, surtout pendant les élections. Pour décider librement, les citoyens ont besoin d'informations fiables.</p>
       <h4>Vérifier en cinq questions</h4>
       <ul>
         <li><strong>Qui</strong> parle ? Un journaliste, un expert, un inconnu ?</li>
@@ -271,7 +300,7 @@ COURS["emc"] = {
       <h4>Sur les réseaux sociaux, la loi existe aussi</h4>
       <p>Internet n'est pas un espace sans loi. Une insulte, une menace ou un propos raciste en ligne peut être puni. Partager un message haineux peut aussi être interdit.</p>
       <p>Un <strong>pseudonyme</strong> est un nom inventé pour protéger son identité. L'<strong>anonymat</strong>, c'est le fait de ne pas donner son vrai nom. Mais on n'est pas invisible : la police et la justice peuvent souvent retrouver l'auteur d'un message.</p>
-      <p>La plupart des réseaux sociaux exigent d'avoir au moins 13 ans. Les enfants ont le droit de s'exprimer et de s'informer, mais aussi le droit d'être protégés. C'est écrit dans la Convention internationale des droits de l'enfant.</p>
+      <p>La plupart des réseaux sociaux exigent d'avoir au moins 13 ans. Les enfants ont le droit de s'exprimer et de s'informer, mais aussi le droit d'être protégés. La Convention internationale des droits de l'enfant le dit : l'article 13 protège la liberté d'expression de l'enfant, l'article 17 son accès à une information de qualité.</p>
       <h4>Les bons réflexes</h4>
       <ul>
         <li>Je garde secrets mes mots de passe, mon adresse et mon école.</li>
@@ -292,7 +321,7 @@ COURS["emc"] = {
         <li><strong>Article 1</strong> : chacun a le droit de vivre dans un environnement équilibré et respectueux de la santé.</li>
         <li><strong>Article 2</strong> : toute personne a le devoir de participer à la protection et à l'amélioration de l'environnement.</li>
       </ul>
-      <p>C'est un bon exemple de lien entre un droit et un devoir.</p>
+      <p>C'est un bon exemple de lien entre un droit et un devoir. Un air ou une eau pollués menacent la santé, donc un droit de l'homme. Parler de droits permet de demander aux États et aux entreprises d'agir.</p>
       <h4>Trois idées importantes</h4>
       <table><tr><th>Idée</th><th>Explication</th><th>Exemple</th></tr>
         <tr><td>Prévention</td><td>Éviter un danger que l'on connaît</td><td>Installer un filtre pour ne pas polluer une rivière</td></tr>
@@ -344,6 +373,30 @@ COURS["emc"] = {
       <div class="regle">Ne pas choisir un ami n'est pas toujours une discrimination. Mais exclure quelqu'un d'une activité à cause de son origine, de son sexe ou de son handicap en est une.</div>
       <h4>Ce que tu dois savoir faire</h4>
       <ul><li>Distinguer stéréotype, préjugé et discrimination.</li><li>Nommer une forme de haine dans une situation.</li><li>Déconstruire un stéréotype avec un contre-exemple.</li></ul>`},
+    {id: "haine-en-ligne", title: "La haine sur les réseaux sociaux", content: `
+      <h4>Qu'est-ce qu'un contenu haineux ?</h4>
+      <p>La <strong>haine</strong> est un sentiment très violent contre quelqu'un : on veut lui faire du mal. Un <strong>contenu haineux</strong> est un message, une image ou une vidéo qui insulte, menace ou rejette une personne ou un groupe. Il vise souvent son origine, sa religion, son sexe, son handicap ou le fait d'être homosexuel.</p>
+      <div class="exemple">« Je n'aime pas cette chanson. » C'est un avis : il est permis.<br>« Les gens de ce pays sont tous des voleurs. » C'est un propos haineux : il attaque tout un groupe.</div>
+      <h4>Comment ces messages se répandent-ils ?</h4>
+      <p>Un réseau social choisit les messages à montrer grâce à un <strong>algorithme</strong>, une suite de règles suivie par un ordinateur. Il met souvent en avant ce qui fait réagir.</p>
+      <p>1. Un message choque.<br>2. Des personnes le commentent ou le partagent, parfois pour s'en moquer.<br>3. Le réseau le montre alors à encore plus de monde.<br>4. Le message peut être copié, même si son auteur l'efface.</p>
+      <div class="exemple"><strong>Un calcul.</strong> Une personne envoie un message à 5 amis. Chacun l'envoie à 5 autres personnes, puis chacune encore à 5. Cela fait 5 + 25 + 125 = 155 personnes touchées en trois étapes.</div>
+      <p>De plus, derrière un écran, on ne voit pas la personne souffrir. On se sent caché par un pseudonyme ou porté par le groupe. On écrit alors des choses que l'on n'oserait pas dire en face.</p>
+      <h4>Le rôle des médias et des stéréotypes</h4>
+      <p>Si l'on voit toujours les mêmes images d'un groupe, on finit par croire à un <strong>stéréotype</strong>. Un réseau peut renforcer cette impression en montrant sans cesse des contenus qui se ressemblent. C'est pourquoi il faut varier ses sources.</p>
+      <h4>Partager, c'est participer</h4>
+      <div class="regle">Diffuser ou <strong>rediffuser</strong> un contenu haineux porte atteinte à la <strong>dignité</strong> et à la <strong>sécurité</strong> d'une personne. Celui qui partage est aussi responsable.</div>
+      <table><tr><th>Atteinte</th><th>Ce que la victime peut vivre</th></tr>
+        <tr><td>À la dignité</td><td>Elle est humiliée, elle a honte, elle perd confiance.</td></tr>
+        <tr><td>À la sécurité</td><td>Elle a peur, elle est menacée, elle peut être agressée dans la rue.</td></tr>
+      </table>
+      <h4>Pourquoi la loi punit-elle ?</h4>
+      <p>La loi protège chaque personne. Elle punit les injures racistes, antisémites, sexistes ou homophobes, les menaces et les appels à la haine ou à la violence, en ligne comme dans la rue. La liberté d'expression ne permet pas de détruire les droits des autres.</p>
+      <h4>Le témoin peut agir</h4>
+      <p>1. Je ne réponds pas et je ne partage pas.<br>2. Je garde une preuve avec une capture d'écran.<br>3. Je soutiens la personne visée.<br>4. J'en parle à un adulte.<br>5. Avec lui, je <strong>signale</strong> le contenu au réseau social, au <strong>3018</strong> ou à <strong>Pharos</strong>, le site de l'État pour les contenus illégaux en ligne.</p>
+      <div class="regle">Le piège : partager un message haineux pour montrer qu'il est choquant le fait quand même circuler. Il vaut mieux le signaler.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Distinguer une critique et un propos haineux.</li><li>Expliquer comment un message se répand sur un réseau.</li><li>Dire pourquoi la rediffusion est grave et punie par la loi.</li><li>Citer les bons gestes du témoin.</li></ul>`},
     {id: "harcelement", title: "Lutter contre le harcèlement", content: `
       <h4>Qu'est-ce que le harcèlement ?</h4>
       <p>Le <strong>harcèlement</strong> est une violence répétée contre une personne qui a du mal à se défendre. Elle peut être faite par un élève ou par plusieurs.</p>
@@ -381,6 +434,8 @@ COURS["emc"] = {
       </table>
       <p>Le <strong>3018</strong> est un numéro gratuit et confidentiel contre le harcèlement et les violences en ligne. En cas de danger immédiat, on appelle le <strong>17</strong> ou le <strong>112</strong>.</p>
       <p>Les écoles ont un programme de lutte contre le harcèlement, appelé <strong>pHARe</strong>. Des adultes y sont formés pour agir.</p>
+      <h4>Me protéger dans mes relations</h4>
+      <p>Mon corps et ma vie privée m'appartiennent. J'ai le droit de dire non, à un enfant comme à un adulte. En ligne, je n'envoie jamais une photo intime et je ne donne pas de rendez-vous à un inconnu. Si quelqu'un me fait du mal ou m'impose un secret, j'en parle. Le <strong>119</strong> répond jour et nuit.</p>
       <h4>Ce que dit la loi</h4>
       <p>Le harcèlement est interdit par la loi. Depuis <strong>2022</strong>, le harcèlement scolaire est un délit particulier, c'est-à-dire une infraction jugée par un tribunal. La justice tient compte de l'âge de l'auteur. Chaque élève a le droit d'apprendre sans être harcelé.</p>
       <div class="regle">Alerter un adulte pour protéger quelqu'un, ce n'est pas « rapporter ». Rapporter cherche à faire punir ; alerter cherche à aider.</div>
@@ -405,6 +460,7 @@ COURS["emc"] = {
         <tr><td><strong>15 mars 2004</strong></td><td>Loi sur les signes religieux à l'école publique.</td></tr>
         <tr><td>2013</td><td>Charte de la laïcité à l'école.</td></tr>
       </table>
+      <p>La loi de <strong>1905</strong> organise notre société. Son article 1 dit que la République assure la liberté de conscience et garantit le libre exercice des cultes. Son article 2 dit qu'elle « ne reconnaît, ne salarie ni ne subventionne aucun culte ». Un <strong>culte</strong> est la pratique d'une religion.</p>
       <p>Le <strong>9 décembre</strong> est la journée de la laïcité à l'école.</p>
       <p>Quelques territoires, comme l'Alsace et la Moselle, gardent des règles particulières pour les religions, à cause de leur histoire.</p>
       <h4>À l'école publique</h4>
@@ -426,6 +482,43 @@ COURS["emc"] = {
       <div class="regle">La laïcité n'est pas contre les religions. Elle protège ceux qui croient et ceux qui ne croient pas.</div>
       <h4>Ce que tu dois savoir faire</h4>
       <ul><li>Expliquer liberté de conscience et neutralité.</li><li>Dire ce que changent les lois de 1905 et de 2004.</li><li>Décider si une situation respecte la laïcité et expliquer pourquoi.</li></ul>`},
+    {id: "charte-laicite", title: "La Charte de la laïcité à l'école", content: `
+      <h4>Un texte affiché à l'école</h4>
+      <p>La <strong>Charte de la laïcité à l'école</strong> date de 2013. Elle compte <strong>15 articles</strong>. Les premiers parlent de la République, les suivants de l'école. Elle explique des règles qui viennent de la Constitution et des lois.</p>
+      <h4>Des articles expliqués</h4>
+      <table><tr><th>Article</th><th>Idée principale, avec des mots simples</th></tr>
+        <tr><td>2</td><td>L'État est séparé des religions. Il est neutre.</td></tr>
+        <tr><td>3</td><td>Chacun est libre de croire ou de ne pas croire.</td></tr>
+        <tr><td>6</td><td>L'école protège les élèves des pressions et de ceux qui veulent les convaincre d'adopter une religion.</td></tr>
+        <tr><td>8</td><td>Les élèves peuvent s'exprimer, dans le respect des autres et du bon fonctionnement de l'école.</td></tr>
+        <tr><td>9</td><td>L'école refuse toutes les violences et toutes les discriminations. Elle garantit l'égalité entre les filles et les garçons.</td></tr>
+        <tr><td>11</td><td>Les adultes qui travaillent à l'école publique sont neutres.</td></tr>
+        <tr><td>12</td><td>Aucun sujet n'est interdit à l'étude par avance. Un élève ne peut pas refuser une leçon à cause de sa religion.</td></tr>
+        <tr><td>13</td><td>Personne ne peut refuser les règles de l'école au nom de sa religion.</td></tr>
+        <tr><td>14</td><td>Les signes ou tenues qui montrent très visiblement une religion sont interdits aux élèves dans les écoles publiques.</td></tr>
+      </table>
+      <h4>Pourquoi l'école est-elle laïque ?</h4>
+      <ul>
+        <li>Pour accueillir <strong>tous</strong> les enfants de la même façon.</li>
+        <li>Pour protéger leur <strong>liberté de conscience</strong>. Un enfant peut être influencé facilement. Il doit pouvoir réfléchir et choisir lui-même.</li>
+        <li>Pour transmettre des savoirs communs, sans influence religieuse.</li>
+      </ul>
+      <p>C'est une longue histoire : les lois de 1881 et 1882 ont rendu l'école publique gratuite et laïque. Le préambule de la Constitution de 1946 dit que l'enseignement public gratuit et laïque est un devoir de l'État.</p>
+      <h4>Deux règles qui vont ensemble</h4>
+      <div class="regle">Nul ne peut être <strong>discriminé</strong> pour sa croyance ou ses convictions. Et nul n'a le droit d'<strong>imposer</strong> ses croyances ou ses convictions aux autres.</div>
+      <h4>Cette situation respecte-t-elle la laïcité ?</h4>
+      <table><tr><th>Situation</th><th>Réponse</th></tr>
+        <tr><td>Un élève dit calmement qu'il fête Noël, Pessah ou l'Aïd en famille.</td><td>Oui. Il s'exprime et n'impose rien.</td></tr>
+        <tr><td>Une élève dit à une autre : « Tu dois prier comme moi. »</td><td>Non. Elle fait pression sur elle (article 6).</td></tr>
+        <tr><td>Un élève refuse la leçon sur l'évolution des espèces.</td><td>Non. Aucune croyance ne dispense d'une leçon (article 12).</td></tr>
+        <tr><td>Un élève est exclu du jeu parce qu'il n'a pas de religion.</td><td>Non. C'est une discrimination (article 9).</td></tr>
+        <tr><td>Un maître demande à la classe de prier.</td><td>Non. Il doit être neutre (article 11).</td></tr>
+      </table>
+      <h4>Méthode pour juger une situation</h4>
+      <p>1. Qui agit : un élève, un adulte de l'école, un passant ?<br>2. Chacun reste-t-il libre de croire ou non ?<br>3. Quelqu'un est-il forcé, moqué ou rejeté ?<br>4. Quel article de la Charte aide à répondre ?</p>
+      <div class="regle">Le piège : la neutralité totale concerne les adultes qui travaillent à l'école. Les élèves peuvent parler de leurs convictions, mais avec respect et sans pression.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Dire ce qu'est la Charte et citer trois de ses idées.</li><li>Expliquer pourquoi l'école est laïque.</li><li>Reconnaître un comportement contraire à la laïcité et l'expliquer.</li></ul>`},
     {id: "croire-savoir", title: "Croyance, opinion et savoir", content: `
       <h4>Trois types d'affirmations</h4>
       <table><tr><th>Type</th><th>Définition</th><th>Comment la discuter ?</th><th>Exemple</th></tr>
@@ -466,10 +559,10 @@ COURS["emc"] = {
   ],
   periods: [
     {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["nationalite-citoyennete","devoirs","harcelement"]},
-    {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["symboles","laicite","croire-savoir"]},
-    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["loi-elections","droits-fondamentaux"]},
-    {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["libertes","information-reseaux","discriminations"]},
+    {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["symboles","laicite","croire-savoir","charte-laicite"]},
+    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["loi-elections","droits-fondamentaux","elus-commune"]},
+    {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["libertes","information-reseaux","discriminations","haine-en-ligne"]},
     {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["france-europe","environnement"]},
-    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["nationalite-citoyennete","devoirs","loi-elections","symboles","france-europe","droits-fondamentaux","libertes","information-reseaux","environnement","discriminations","harcelement","laicite","croire-savoir"]}
+    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["nationalite-citoyennete","devoirs","loi-elections","elus-commune","symboles","france-europe","droits-fondamentaux","libertes","information-reseaux","environnement","discriminations","haine-en-ligne","harcelement","laicite","charte-laicite","croire-savoir"]}
   ]
 };
