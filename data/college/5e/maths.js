@@ -71,7 +71,7 @@ COURS["maths-5e"] = {
         <li><strong>0</strong> est à la fois positif et négatif (mais ni strictement positif, ni strictement négatif).</li>
         <li>Deux nombres <strong>opposés</strong> ont la même distance à zéro et des signes contraires : l'opposé de 3,2 est −3,2 ; l'opposé de −8 est 8.</li>
       </ul>
-      <p>On les utilise pour des grandeurs « sous zéro » : températures (−5 °C), altitudes sous le niveau de la mer (−400 m pour la mer Morte), dates avant notre ère (−52 pour Alésia), étages en sous-sol (−2).</p>
+      <p>On les utilise pour des grandeurs « sous zéro » : températures (−5 °C), altitudes sous le niveau de la mer (environ −430 m pour la mer Morte), dates avant notre ère (−52 pour Alésia), étages en sous-sol (−2).</p>
       <h4>Se repérer sur une droite graduée</h4>
       <p>Sur une droite graduée, chaque point est repéré par un nombre relatif appelé son <strong>abscisse</strong>. Les positifs sont à droite de l'origine O (abscisse 0), les négatifs à gauche. Deux nombres opposés sont <strong>symétriques par rapport à l'origine</strong>.</p>
       <h4>Comparer deux nombres relatifs</h4>
@@ -113,7 +113,7 @@ COURS["maths-5e"] = {
         <li>−10 est plus petit que −1, même si 10 est plus grand que 1.</li>
       </ul>
       <h4>Un peu d'histoire</h4>
-      <p>Le mathématicien indien <strong>Brahmagupta</strong> (vers 600) donne déjà des règles de calcul avec les « dettes » et les « biens ». En Europe, les nombres négatifs sont longtemps rejetés et ne sont pleinement acceptés qu'au XIX<sup>e</sup> siècle.</p>
+      <p>Le mathématicien indien <strong>Brahmagupta</strong> (en 628) donne déjà des règles de calcul avec les « dettes » et les « biens ». En Europe, les nombres négatifs sont longtemps rejetés et ne sont pleinement acceptés qu'au XIX<sup>e</sup> siècle.</p>
     `},
     {id: "fractions", title: "Les fractions : comparer, additionner, soustraire", content: `
       <h4>Rappels</h4>
@@ -166,7 +166,7 @@ COURS["maths-5e"] = {
       <ul>
         <li>Toujours montrer l'étape de mise au même dénominateur.</li>
         <li>Simplifier le résultat final quand c'est possible.</li>
-        <li>Vérifier l'ordre de grandeur : 1/4 + 2/5 doit être un peu plus petit que 1.</li>
+        <li>Vérifier l'ordre de grandeur : 1/4 + 2/5 est un peu plus grand que 1/2 (13/20), et plus petit que 1.</li>
       </ul>
     `},
     {id: "puissances", title: "Carrés, cubes et puissances", content: `

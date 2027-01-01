@@ -431,7 +431,7 @@ COURS["francais-5e"] = {
         <tr><td>chrono (grec)</td><td>temps</td><td>chronologie, chronomètre</td></tr>
         <tr><td>tele (grec)</td><td>loin</td><td>télescope, télévision</td></tr>
       </table>
-      <p>L'étymologie aide à <strong>l'orthographe</strong> : le « h » de <strong>orthographe</strong> vient de « graph » ; « temps » garde le « p » et le « s » du latin tempus (temporel) ; « grand » s'écrit avec un « d » comme grandeur.</p>
+      <p>L'étymologie aide à <strong>l'orthographe</strong> : le « ph » de <strong>orthographe</strong> vient du grec « graph » (écrire) ; « temps » garde le « p » et le « s » du latin tempus (temporel) ; « grand » s'écrit avec un « d » comme grandeur.</p>
       <h4>Les relations de sens</h4>
       <ul>
         <li><strong>Synonymes</strong> : mots de sens proche (courageux, brave, vaillant).</li>
