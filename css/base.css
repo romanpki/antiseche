@@ -416,3 +416,18 @@ details.theme-section:not([open]){margin-bottom:8px}
 .cahier-lecons>summary{padding:12px 16px;font-weight:800;font-size:.9rem;cursor:pointer}
 /* Place pour le bouton flottant « Buy me a coffee » : il cachait le dernier bouton des écrans sur téléphone. */
 body{padding-bottom:90px}
+.illu-cases{display:grid;gap:6px}
+.illu-cases>div{border-radius:9px;padding:8px 6px;text-align:center;font-size:.78rem;line-height:1.35;color:#333}
+.illu-cases span{display:block;font-size:1.5rem;line-height:1.3}.illu-cases strong{display:block}
+.cours-content .illu-etapes{list-style:none;margin:0;padding:0 0 0 7px}
+.illu-etapes li{position:relative;border-left:3px solid #D9D5E6;padding:2px 0 12px 16px;margin:0;color:#333;line-height:1.4}
+.illu-etapes li:last-child{padding-bottom:2px}
+.illu-etapes li::before{content:'';position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--c);border:2px solid #fff;box-sizing:border-box}
+.illu-etapes strong{color:var(--c)}.illu-etapes span{font-size:1.2rem;margin-left:6px}
+.illu-face{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.illu-face>div{border-radius:9px;padding:9px 8px;font-size:.8rem;line-height:1.4}
+.illu-face strong{display:block;text-align:center;margin-bottom:5px}
+.illu-face svg{max-width:150px}
+.cours-content .illu-face ul{padding-left:15px;margin:0;color:#333}
+.illu-cles{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;font-size:.8rem;font-weight:700;color:#333}
+.illu-cles i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
