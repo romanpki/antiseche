@@ -103,6 +103,7 @@ const Brevet=(()=>{
       </details>
       <h3>3. Brevet blanc</h3>
       ${sci?choixSciences(suj):suj.map(x=>`<div class="bv-ligne"><span>${esc(x.titre)} <small>${esc(x.theme||'')}</small></span><button class="bv-plein" style="background:${c}" onclick="Brevet.demarrer('${ep}',['${x.id}'])">⏱ Commencer (${e.duree})</button></div>`).join('')}
+      ${annalesDe(ep)}
       <label class="bv-tiers"><input type="checkbox" class="bv-tt"${Store.get('ant_brevet_tt',false)?' checked':''}> J’ai un tiers temps (temps allongé d’un tiers)</label>`;
     box.querySelector('.bv-tt').addEventListener('change',ev=>{Store.set('ant_brevet_tt',ev.target.checked);document.querySelectorAll('.bv-tt').forEach(x=>x.checked=ev.target.checked);});
     if(sci) box.querySelector('.bv-sci-go').addEventListener('click',()=>{
@@ -111,6 +112,15 @@ const Brevet=(()=>{
       const n=box.querySelector('.bv-sci-num').value;
       demarrer(ep,d.map(x=>sujetsDe(ep).filter(y=>y.discipline===x)[n].id));
     });
+  }
+  // Sujets officiels : liens vers les PDF du ministère et d'Eduscol (les énoncés ne sont pas recopiés ici).
+  function annalesDe(ep){
+    const l=(BREVET.annales||{})[ep]||[]; if(!l.length) return '';
+    const bloc=(t,x)=>x.length?`<h4>${t}</h4>${x.map(a=>`<div class="bv-annale"><strong>${esc(a.titre)}</strong>
+      <span class="bv-boutons">${a.liens.map(u=>`<a class="bv-vide" href="${esc(u.url)}" target="_blank" rel="noopener">📄 ${esc(u.nom)}</a>`).join('')}</span>
+      ${a.notions&&a.notions.length?`<small>Au programme de ce sujet : ${a.notions.map(esc).join(', ')}.</small>`:''}</div>`).join('')}`:'';
+    return `<h3>4. Sujets officiels</h3><p class="bv-aide">Ces PDF s’ouvrent sur le site du ministère. Fais-les sur papier, avec un minuteur (${EPREUVES[ep].duree}).</p>
+      ${bloc('Sujets de référence pour 2027',l.filter(a=>a.type==='reference'))}${bloc('Annales 2026',l.filter(a=>a.type==='annale'))}`;
   }
   function choixSciences(suj){
     const n=Math.min(...Object.keys(DISCIPLINES).map(d=>suj.filter(x=>x.discipline===d).length));

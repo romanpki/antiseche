@@ -106,7 +106,7 @@ COURS["geo-3e"] = {
       </ul>
       <h4>Les acteurs de l'aménagement</h4>
       <ul>
-        <li><strong>L'État</strong> : grands projets nationaux (LGV, autoroutes). La <strong>DATAR</strong>, créée en 1963, organisait l'aménagement ; elle a été remplacée en 2020 par l'<strong>ANCT</strong> (Agence nationale de la cohésion des territoires).</li>
+        <li><strong>L'État</strong> : grands projets nationaux (LGV, autoroutes). La <strong>DATAR</strong>, créée en 1963, organisait l'aménagement ; c'est aujourd'hui le rôle de l'<strong>ANCT</strong> (Agence nationale de la cohésion des territoires).</li>
         <li><strong>Les collectivités territoriales</strong> : <strong>régions</strong> (13 en métropole depuis 2016, 18 en tout ; transports régionaux, lycées), <strong>départements</strong> (collèges, routes, aides sociales), <strong>communes</strong> et <strong>intercommunalités</strong> (urbanisme, écoles primaires). La <strong>décentralisation</strong> (depuis 1982) leur a donné plus de pouvoirs.</li>
         <li><strong>L'Union européenne</strong> : fonds européens comme le <strong>FEDER</strong> (Fonds européen de développement régional).</li>
         <li><strong>Les entreprises</strong> (SNCF, opérateurs télécoms) et les <strong>citoyens/associations</strong> (consultations, débats publics, parfois oppositions).</li>
@@ -137,7 +137,7 @@ COURS["geo-3e"] = {
       </ul>
       <h4>Des contraintes spécifiques</h4>
       <ul>
-        <li><strong>Éloignement</strong> de la métropole (plus de 7 000 km pour les Antilles, plus de 9 000 km pour La Réunion) et <strong>insularité</strong> (sauf la Guyane) : coût des transports, produits importés chers (« vie chère »).</li>
+        <li><strong>Éloignement</strong> de la métropole (environ 7 000 km pour les Antilles, plus de 9 000 km pour La Réunion) et <strong>insularité</strong> (sauf la Guyane) : coût des transports, produits importés chers (« vie chère »).</li>
         <li><strong>Risques naturels</strong> forts : cyclones, volcans (Piton de la Fournaise, montagne Pelée, Soufrière), séismes, tsunamis.</li>
         <li>Difficultés économiques et sociales : <strong>chômage</strong> élevé (surtout chez les jeunes), niveau de vie plus faible, retard d'équipements (eau, hôpitaux), forte immigration irrégulière à Mayotte et en Guyane. Mayotte est le département le plus pauvre de France ; elle a été dévastée par le cyclone Chido en décembre 2024.</li>
         <li>Économie dépendante de la métropole et des transferts de l'État.</li>

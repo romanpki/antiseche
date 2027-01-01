@@ -48,3 +48,10 @@
 .bv-com{line-height:1.55;font-size:.92rem;margin:8px 0}.bv-corrige{margin-top:8px}.bv-corrige summary{cursor:pointer;font-weight:800;font-size:.86rem}
 .bv-doc ul,.bv-doc ol,.bv-intro ul,.bv-intro ol,.bv-corrige ul,.bv-corrige ol,.bv-enonce ul,.bv-enonce ol,.bv-fiche ul,.bv-fiche ol{padding-left:20px}
 .bv-carte p{margin:8px 0;line-height:1.55}
+
+/* Sujets officiels */
+.bv-ep-corps h4{font-size:.86rem;margin:12px 0 4px}
+.bv-annale{border-top:1px solid #E6E6F0;padding:9px 0;font-size:.86rem}
+.bv-annale .bv-boutons{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.bv-annale a{text-decoration:none}
+.bv-annale small{display:block;color:#555}
