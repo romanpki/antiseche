@@ -391,3 +391,5 @@ details.theme-section:not([open]){margin-bottom:8px}
 .cours-aide{font-size:0.82rem;color:var(--muted,#666);margin:0 0 12px}
 .cours-quiz{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px solid #EEE}
 .cours-quiz button{flex:1;min-width:170px}
+/* Tableaux larges : défilement horizontal sur téléphone */
+@media(max-width:600px){.cours-content table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}

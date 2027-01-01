@@ -1,4 +1,4 @@
-// Sciences CM2
+// Sciences et technologie CM2 (programme de cycle 3 : BO n°25 du 22 juin 2023, encore en vigueur en CM2 en 2026-2027)
 COURS["sciences"] = {
   label: "Sciences CM2",
   shortLabel: "Sciences",
@@ -8,152 +8,763 @@ COURS["sciences"] = {
   cardClass: "sciences",
   themeClass: "sciences-theme",
   badgeClass: "badge-cm2-s",
-  desc: "Corps humain · Matière · Vivant · Électricité",
+  desc: "Matière · Énergie et circuits · Objets techniques · Vivant · Terre et ciel",
   themes: [
-    {id: "corps", title: "Le corps humain", content: `
-      <h4>Les grands systèmes du corps</h4>
-      <table><tr><th>Système</th><th>Organes principaux</th><th>Rôle</th></tr>
-        <tr><td>Digestif</td><td>Bouche, œsophage, estomac, intestin grêle, gros intestin</td><td>Digérer les aliments, absorber les nutriments</td></tr>
-        <tr><td>Respiratoire</td><td>Nez, trachée, bronches, poumons (alvéoles)</td><td>Apporter l'O₂ au sang, rejeter le CO₂</td></tr>
-        <tr><td>Circulatoire</td><td>Cœur, artères, veines, capillaires</td><td>Transporter le sang (O₂, nutriments) dans tout le corps</td></tr>
-        <tr><td>Nerveux</td><td>Cerveau, cervelet, moelle épinière, nerfs</td><td>Contrôler les mouvements, les sens, la pensée</td></tr>
-        <tr><td>Osseux / musculaire</td><td>206 os, 600+ muscles, tendons, articulations</td><td>Soutenir, protéger les organes, permettre les mouvements</td></tr>
-        <tr><td>Immunitaire</td><td>Globules blancs, ganglions, rate</td><td>Défendre le corps contre les microbes</td></tr>
+    {id: "materiaux", title: "Les matériaux et leurs propriétés", content: `
+      <h4>Matière et matériaux</h4>
+      <p>La <strong>matière</strong>, c'est tout ce qui a une masse et occupe de la place : une pierre, l'eau, l'air, ton corps. Un <strong>matériau</strong> est une matière que l'on utilise pour fabriquer des objets.</p>
+      <h4>Naturel ou fabriqué ?</h4>
+      <table><tr><th>Matériaux naturels</th><th>Matériaux fabriqués par l'être humain</th></tr>
+        <tr><td>On les trouve dans la nature : bois, pierre, argile, sable, laine, coton</td><td>On les obtient en transformant d'autres matières : verre, papier, plastique, acier, béton, porcelaine</td></tr>
       </table>
-      <h4>La digestion en détail</h4>
+      <div class="exemple">Le verre est surtout fabriqué avec du sable chauffé très fort. Le papier est fabriqué avec des fibres de bois. L'acier est fabriqué à partir de minerai de fer.</div>
+      <h4>Les familles de matériaux</h4>
       <ul>
-        <li><strong>Bouche</strong> : mastication (dents) + salive (amylase) → début de la digestion des glucides.</li>
-        <li><strong>Estomac</strong> : suc gastrique (acide chlorhydrique + enzymes) → digestion des protéines, 2–4 heures.</li>
-        <li><strong>Intestin grêle</strong> (~6 m) : digestion finale + absorption des nutriments dans le sang via les villosités.</li>
-        <li><strong>Gros intestin</strong> : absorption de l'eau → formation des selles. Durée totale : 24 à 72 h.</li>
+        <li><strong>Métaux</strong> : fer, acier, cuivre, aluminium.</li>
+        <li><strong>Matières plastiques</strong> : la plupart viennent du pétrole.</li>
+        <li><strong>Matériaux d'origine végétale ou animale</strong> : bois, coton, cuir, laine.</li>
+        <li><strong>Verres et céramiques</strong> : vitre, brique, assiette.</li>
       </ul>
-      <h4>La respiration et les échanges gazeux</h4>
-      <ul>
-        <li>Inspiration : diaphragme se contracte → poumons se dilatent → l'air entre.</li>
-        <li>Dans les <strong>alvéoles pulmonaires</strong> : l'O₂ passe dans le sang ; le CO₂ sort du sang.</li>
-        <li>Expiration : diaphragme se relâche → l'air (chargé en CO₂) sort.</li>
-        <li>Au repos : environ 15 respirations par minute. À l'effort : 40 à 60.</li>
-      </ul>
-      <h4>La circulation sanguine</h4>
-      <ul>
-        <li>Le <strong>cœur</strong> est une pompe musculaire de la taille d'un poing. Il bat ≈ 70 fois/min au repos (100 000 fois/jour !).</li>
-        <li><strong>Artères</strong> : transportent le sang riche en O₂ (rouge vif) du cœur vers les organes.</li>
-        <li><strong>Veines</strong> : ramènent le sang appauvri en O₂ (rouge sombre) vers le cœur et les poumons.</li>
-        <li>La <strong>pression artérielle</strong> mesure la force du sang sur les parois des artères.</li>
-      </ul>
-      <h4>Le système nerveux</h4>
-      <ul>
-        <li>Le <strong>cerveau</strong> (1,4 kg chez l'adulte) traite les informations, gère les émotions, la mémoire, le langage.</li>
-        <li>Le <strong>cervelet</strong> coordonne les mouvements et l'équilibre.</li>
-        <li>Les nerfs transmettent les messages à 100 m/s.</li>
-      </ul>
-      <div class="regle">🔑 Tous les systèmes du corps sont interdépendants. Exemple : la respiration apporte l'O₂ au sang (circulatoire) qui l'apporte aux muscles (musculaire) pour que tu puisses bouger (nerveux). Tout est connecté.</div>`},
-    {id: "matiere", title: "La matière — propriétés et transformations", content: `
-      <h4>Les trois états de la matière</h4>
-      <table><tr><th>État</th><th>Forme</th><th>Volume</th><th>Compressibilité</th></tr>
-        <tr><td>Solide</td><td>Propre (fixe)</td><td>Fixe</td><td>Incompressible</td></tr>
-        <tr><td>Liquide</td><td>Prend la forme du récipient</td><td>Fixe</td><td>Incompressible</td></tr>
-        <tr><td>Gaz</td><td>Occupe tout l'espace disponible</td><td>Variable</td><td>Compressible</td></tr>
+      <h4>Les propriétés</h4>
+      <p>Une <strong>propriété</strong> décrit comment un matériau se comporte. On la découvre par des tests.</p>
+      <table><tr><th>Propriété</th><th>Question</th><th>Exemples</th></tr>
+        <tr><td>Conduction électrique</td><td>Laisse-t-il passer le courant ?</td><td>Conducteurs : métaux. Isolants : plastique, verre, bois sec.</td></tr>
+        <tr><td>Conduction thermique</td><td>Laisse-t-il passer facilement la chaleur ?</td><td>Bon conducteur : cuivre. Isolants : laine, liège, air immobile.</td></tr>
+        <tr><td>Magnétisme</td><td>Est-il attiré par un aimant ?</td><td>Oui : fer et beaucoup d'aciers. Non : cuivre, aluminium, bois.</td></tr>
+        <tr><td>Imperméabilité</td><td>Empêche-t-il l'eau de passer ?</td><td>Oui : verre, plastique. Non : coton, papier ordinaire.</td></tr>
+        <tr><td>Transparence</td><td>Voit-on nettement à travers ?</td><td>Oui : vitre. Non : carton.</td></tr>
+        <tr><td>Flottaison</td><td>Le matériau plein flotte-t-il sur l'eau ?</td><td>Oui : beaucoup de bois, liège. Non : pierre, fer.</td></tr>
       </table>
-      <h4>Les changements d'état de l'eau</h4>
-      <table><tr><th>Changement</th><th>Sens</th><th>Température</th></tr>
-        <tr><td>Fusion</td><td>Solide → Liquide</td><td>0°C</td></tr>
-        <tr><td>Solidification</td><td>Liquide → Solide</td><td>0°C</td></tr>
-        <tr><td>Vaporisation (ébullition)</td><td>Liquide → Gaz</td><td>100°C</td></tr>
-        <tr><td>Évaporation</td><td>Liquide → Gaz (surface, lent)</td><td>Toute température</td></tr>
-        <tr><td>Condensation</td><td>Gaz → Liquide</td><td>&lt; 100°C</td></tr>
-        <tr><td>Sublimation</td><td>Solide → Gaz directement</td><td>Ex. CO₂ solide (neige carbonique)</td></tr>
+      <h4>Faire un test juste</h4>
+      <p>Question : quel tissu absorbe le plus d'eau ?</p>
+      <p>1. Je coupe des morceaux de <strong>même taille</strong>. 2. Je les trempe dans la <strong>même quantité d'eau</strong> pendant la <strong>même durée</strong>. 3. Je mesure l'eau qui reste. 4. Je compare et je conclus. Seul le matériau change : sinon, on ne saurait pas quelle est la cause du résultat.</p>
+      <h4>Choisir un matériau</h4>
+      <p>On choisit selon l'usage. Une casserole a un fond en métal, qui conduit la chaleur, et souvent un manche en plastique ou en bois, qui évite de se brûler. Un fil électrique contient du cuivre entouré de plastique.</p>
+      <div class="regle">Le piège : tous les métaux ne sont pas attirés par un aimant. Le cuivre et l'aluminium ne sont pas attirés. Et une couverture ne fabrique pas de chaleur : elle ralentit sa perte.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Classer des matériaux : naturels ou fabriqués.</li><li>Proposer un test pour comparer une propriété.</li><li>Choisir un matériau et justifier.</li></ul>`},
+    {id: "etats-eau", title: "Les états de la matière et l'eau", content: `
+      <h4>Trois états</h4>
+      <table><tr><th>État</th><th>Forme</th><th>Volume</th><th>Exemple</th></tr>
+        <tr><td><strong>Solide</strong></td><td>Forme propre : il garde sa forme</td><td>Propre</td><td>Glaçon, pierre</td></tr>
+        <tr><td><strong>Liquide</strong></td><td>Pas de forme propre : il prend celle du récipient</td><td>Propre</td><td>Eau, huile</td></tr>
+        <tr><td><strong>Gaz</strong></td><td>Pas de forme propre</td><td>Pas de volume propre : il occupe toute la place disponible</td><td>Air, vapeur d'eau</td></tr>
       </table>
-      <h4>Mélanges, solutions et séparations</h4>
-      <ul>
-        <li><strong>Solution (mélange homogène)</strong> : soluté + solvant → un seul aspect. Ex : eau + sel, eau + sucre.</li>
-        <li><strong>Mélange hétérogène</strong> : on distingue les composants. Ex : eau + sable, eau + huile.</li>
-        <li><strong>Saturation</strong> : au-delà d'une certaine dose, le soluté ne se dissout plus (sol saturé).</li>
-        <li><strong>Filtration</strong> : sépare un solide d'un liquide (filtre, entonnoir + papier).</li>
-        <li><strong>Décantation</strong> : laisser reposer pour que le solide lourd se dépose.</li>
-        <li><strong>Évaporation</strong> : on chauffe pour éliminer le solvant et récupérer le soluté.</li>
-        <li><strong>Distillation</strong> : sépare deux liquides miscibles par ébullition puis condensation.</li>
-      </ul>
-      <h4>Corps purs et mélanges</h4>
-      <ul>
-        <li><strong>Corps pur</strong> : une seule substance (ex. eau distillée H₂O, or pur). Température d'ébullition et de fusion fixes.</li>
-        <li><strong>Mélange</strong> : plusieurs substances (ex. eau du robinet = eau + minéraux + chlore). Pas de température fixe.</li>
-      </ul>
-      <div class="regle">🔑 Conservation de la masse : lors d'un changement d'état ou d'un mélange, la masse totale reste constante. 200 g de glace → 200 g d'eau → 200 g de vapeur. La matière se transforme mais ne disparaît pas.</div>`},
-    {id: "vivant", title: "Le monde du vivant et les écosystèmes", content: `
-      <h4>Caractéristiques du vivant</h4>
-      <p>Tout être vivant <strong>naît, se nourrit, respire, grandit, se reproduit et meurt</strong>. Ces 6 critères distinguent le vivant (animal, plante, champignon, bactérie) du non-vivant (pierre, plastique).</p>
-      <h4>La classification du vivant</h4>
-      <table><tr><th>Groupe</th><th>Sous-groupes</th><th>Caractéristiques clés</th></tr>
-        <tr><td>Animaux vertébrés</td><td>Mammifères, oiseaux, reptiles, amphibiens, poissons</td><td>Colonne vertébrale</td></tr>
-        <tr><td>Animaux invertébrés</td><td>Insectes, araignées, mollusques, vers, crustacés</td><td>Pas de squelette interne</td></tr>
-        <tr><td>Végétaux</td><td>Algues, mousses, fougères, plantes à fleurs</td><td>Photosynthèse, chlorophylle</td></tr>
-        <tr><td>Champignons</td><td>Levures, moisissures, champignons</td><td>Absorbent la matière organique</td></tr>
-        <tr><td>Micro-organismes</td><td>Bactéries, virus, protistes</td><td>Invisibles à l'œil nu</td></tr>
+      <p>Au repos, la surface d'un liquide est plane et <strong>horizontale</strong>, même si le verre est penché. Le sable coule, mais chaque grain garde sa forme : le sable est un solide en grains.</p>
+      <h4>Les changements d'état</h4>
+      <table><tr><th>Passage</th><th>Nom</th><th>Il faut</th></tr>
+        <tr><td>Solide → liquide</td><td><strong>Fusion</strong></td><td>Chauffer</td></tr>
+        <tr><td>Liquide → solide</td><td><strong>Solidification</strong></td><td>Refroidir</td></tr>
+        <tr><td>Liquide → gaz</td><td><strong>Vaporisation</strong></td><td>Chauffer</td></tr>
+        <tr><td>Gaz → liquide</td><td><strong>Liquéfaction</strong>, souvent appelée condensation</td><td>Refroidir</td></tr>
       </table>
-      <h4>La reproduction des végétaux à fleurs</h4>
+      <p>La vaporisation peut se faire de deux façons. L'<strong>évaporation</strong> est lente, à la surface, comme du linge qui sèche. L'<strong>ébullition</strong> est rapide, avec des bulles dans tout le liquide.</p>
+      <p>Ces changements sont <strong>réversibles</strong> : on peut revenir à l'état de départ. L'eau gèle, puis la glace fond.</p>
+      <h4>Mesurer la température</h4>
+      <p>On utilise un thermomètre, en degrés Celsius (°C). Dans les conditions habituelles, l'eau pure :</p>
       <ul>
-        <li>La fleur contient : <strong>étamines</strong> (organes mâles, produisent le pollen) et <strong>pistil</strong> (organe femelle, contient l'ovule).</li>
-        <li><strong>Pollinisation</strong> : transport du pollen vers le pistil (par insectes = entomophile, par le vent = anémophile).</li>
-        <li><strong>Fécondation</strong> : le pollen féconde l'ovule → graine. La paroi de l'ovaire forme le fruit.</li>
-        <li>Dispersion des graines : vent (pissenlit), animaux (baies, crochets), eau, éjection.</li>
+        <li>fond et gèle à <strong>0 °C</strong> ;</li>
+        <li>bout à <strong>100 °C</strong> au niveau de la mer. En haute montagne, elle bout à une température plus basse.</li>
       </ul>
-      <h4>Les réseaux alimentaires et les écosystèmes</h4>
+      <div class="exemple">On chauffe doucement de la glace pilée et on note la température chaque minute : -4 °C, -2 °C, 0 °C, 0 °C, 0 °C, 2 °C, 5 °C. La température reste à 0 °C pendant que la glace fond : c'est un <strong>palier</strong>. Quand toute la glace a fondu, l'eau liquide se réchauffe.</div>
+      <h4>Masse et volume quand l'eau gèle</h4>
+      <p>Quand l'eau gèle, sa <strong>masse</strong> ne change pas, mais son <strong>volume</strong> augmente. Une bouteille pleine placée au congélateur peut donc casser.</p>
+      <h4>L'eau dans la nature</h4>
       <ul>
-        <li><strong>Producteurs</strong> : végétaux (fabriquent de la matière organique grâce à la photosynthèse).</li>
-        <li><strong>Consommateurs primaires</strong> : herbivores (mangent les plantes).</li>
-        <li><strong>Consommateurs secondaires</strong> : carnivores 1 (mangent les herbivores).</li>
-        <li><strong>Consommateurs tertiaires</strong> : grands prédateurs.</li>
-        <li><strong>Décomposeurs</strong> : bactéries et champignons (recyclent la matière morte).</li>
+        <li>Solide : neige, glace, grêle, givre.</li>
+        <li>Liquide : mers, rivières, pluie, gouttelettes des nuages et du brouillard.</li>
+        <li>Gaz : vapeur d'eau dans l'air. Elle est <strong>invisible</strong>.</li>
       </ul>
-      <div class="exemple">Feuilles → chenille → mésange → épervier → décomposeurs → sels minéraux → feuilles</div>
+      <p>Le <strong>cycle de l'eau</strong> : l'eau des mers et des sols s'évapore → la vapeur se refroidit en altitude et forme des nuages → l'eau tombe en pluie ou en neige → elle ruisselle ou s'infiltre → elle retourne à la mer.</p>
+      <div class="regle">Le piège : le nuage blanc au-dessus d'une casserole n'est pas de la vapeur. Ce sont de minuscules gouttes d'eau liquide. La vapeur d'eau ne se voit pas.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Reconnaître les trois états.</li><li>Nommer un changement d'état dans une situation.</li><li>Lire un tableau de températures et repérer un palier.</li></ul>`},
+    {id: "masse-volume", title: "Mesurer la masse et le volume", content: `
+      <h4>Deux grandeurs différentes</h4>
+      <ul>
+        <li>La <strong>masse</strong> se mesure avec une balance, en grammes ou en kilogrammes. Elle dépend de la quantité de matière.</li>
+        <li>Le <strong>volume</strong> est la place occupée. Il se mesure en litres ou en centimètres cubes.</li>
+      </ul>
+      <p>Deux objets de même volume peuvent avoir des masses différentes. Une bille d'acier est plus lourde qu'une bille de bois de la même taille.</p>
+      <h4>Les unités de masse</h4>
+      <table><tr><th>Unité</th><th>Égalité</th></tr>
+        <tr><td>tonne (t)</td><td>1 t = 1 000 kg</td></tr>
+        <tr><td>quintal (q)</td><td>1 q = 100 kg</td></tr>
+        <tr><td>kilogramme (kg)</td><td>1 kg = 1 000 g</td></tr>
+        <tr><td>gramme (g)</td><td>1 g = 1 000 mg</td></tr>
+        <tr><td>milligramme (mg)</td><td>0,001 g</td></tr>
+      </table>
+      <div class="exemple">2,5 kg = 2 500 g, car 2,5 × 1 000 = 2 500. Et 3 t = 3 000 kg.</div>
+      <h4>Les unités de volume</h4>
+      <p>1 L = 1 000 mL. De plus, 1 mL = 1 cm<sup>3</sup> et 1 L = 1 dm<sup>3</sup>.</p>
+      <h4>Mesurer la masse d'un liquide</h4>
+      <p>On ne peut pas poser un liquide seul sur une balance. Il faut tenir compte du récipient.</p>
+      <div class="exemple"><strong>Méthode 1, avec un calcul.</strong> Récipient vide : 120 g. Récipient avec de l'eau : 370 g. Masse de l'eau : 370 - 120 = 250 g.<br><strong>Méthode 2, avec la tare.</strong> Je pose le récipient vide, j'appuie sur « tare », l'écran indique 0 g. Je verse l'eau : l'écran indique directement 250 g.</div>
+      <h4>Mesurer le volume d'un liquide</h4>
+      <p>1. Je choisis une <strong>éprouvette graduée</strong>. 2. Je la pose sur une table bien plate. 3. Je verse le liquide. 4. Je mets mon œil à la hauteur de la surface. 5. Je lis la graduation au <strong>bas</strong> du petit creux formé par l'eau. 6. J'écris l'unité.</p>
+      <p>Avant de lire, je cherche la valeur d'une graduation. S'il y a 10 intervalles entre 0 et 50 mL, un intervalle vaut 50 ÷ 10 = 5 mL.</p>
+      <h4>Mesurer le volume d'un solide</h4>
+      <p>Pour un petit objet de forme compliquée, on utilise le <strong>déplacement d'eau</strong>. L'objet doit être entièrement plongé, et il ne doit pas absorber l'eau.</p>
+      <div class="exemple">Dans l'éprouvette, il y a 60 mL d'eau. Je plonge un caillou : le niveau monte à 85 mL. Volume du caillou : 85 - 60 = 25 mL, donc 25 cm<sup>3</sup>.</div>
+      <h4>Changer de forme</h4>
+      <p>Si tu écrases une boule de pâte à modeler, sa forme change, mais sa masse reste la même tant qu'aucun morceau ne se perd. Son volume reste aussi le même.</p>
+      <div class="regle">Le piège : « plus grand » ne veut pas dire « plus lourd ». Un gros ballon de plage peut avoir une masse plus petite qu'une petite pierre.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Mesurer une masse, avec ou sans tare.</li><li>Lire une éprouvette graduée.</li><li>Calculer le volume d'un solide plongé dans l'eau.</li><li>Convertir des unités de masse.</li></ul>`},
+    {id: "melanges", title: "Les mélanges et les dissolutions", content: `
+      <h4>Qu'est-ce qu'un mélange ?</h4>
+      <p>Un <strong>mélange</strong> contient au moins deux constituants. Un <strong>constituant</strong> est une des matières du mélange.</p>
+      <table><tr><th>Mélange hétérogène</th><th>Mélange homogène</th></tr>
+        <tr><td>On distingue plusieurs constituants à l'œil nu.</td><td>On ne distingue pas les constituants à l'œil nu.</td></tr>
+        <tr><td>Eau et sable, eau et huile, salade de fruits</td><td>Eau salée, eau sucrée, sirop bien mélangé à l'eau</td></tr>
+      </table>
+      <p>L'eau minérale paraît pure, mais c'est un mélange : elle contient des sels minéraux dissous. L'air est un mélange de gaz.</p>
+      <h4>Dissoudre n'est pas fondre</h4>
+      <p>Quand on mélange un peu de sel dans l'eau, il se <strong>dissout</strong>. On ne le voit plus, mais il est toujours là : l'eau est salée. Le sel est <strong>soluble</strong> dans l'eau. Le sable n'y est pas soluble.</p>
+      <ul>
+        <li><strong>Dissolution</strong> : il faut deux matières, par exemple le sucre et l'eau.</li>
+        <li><strong>Fusion</strong> : une seule matière passe de solide à liquide quand on la chauffe, comme un glaçon.</li>
+      </ul>
+      <h4>La masse se conserve</h4>
+      <div class="exemple">J'ai 200 g d'eau et 15 g de sel. Après dissolution, sans rien renverser, le mélange a une masse de 200 + 15 = <strong>215 g</strong>. Le sel n'a donc pas disparu.</div>
+      <h4>Séparer les constituants</h4>
+      <table><tr><th>Technique</th><th>Principe</th><th>Exemple</th></tr>
+        <tr><td><strong>Tamisage</strong></td><td>Un tamis retient les plus gros grains.</td><td>Gravier et sable</td></tr>
+        <tr><td><strong>Décantation</strong></td><td>On laisse reposer. Les éléments lourds tombent au fond.</td><td>Eau boueuse</td></tr>
+        <tr><td><strong>Filtration</strong></td><td>Un filtre retient les petits morceaux solides.</td><td>Eau et terre fine, café</td></tr>
+        <tr><td><strong>Évaporation</strong></td><td>L'eau part dans l'air, le solide dissous reste.</td><td>Récupérer le sel de l'eau salée</td></tr>
+      </table>
+      <p>Dans les <strong>marais salants</strong>, le soleil et le vent font évaporer l'eau de mer. On récolte ensuite le sel.</p>
+      <h4>Résoudre un problème de séparation</h4>
+      <div class="exemple">Comment séparer un mélange d'eau, de sel, de sable fin et de graviers ?<br>1. Tamiser : je retire les graviers.<br>2. Laisser décanter, puis filtrer : je retire le sable.<br>3. Laisser évaporer l'eau : il reste le sel.</div>
+      <p>Si je veux aussi récupérer l'eau, je dois capturer la vapeur et la refroidir.</p>
+      <h4>Une eau claire est-elle potable ?</h4>
+      <p>Non, pas forcément. Le filtre de la classe laisse passer les substances dissoutes et des microbes. L'eau du robinet est traitée et contrôlée. On ne boit <strong>jamais</strong> le produit d'une expérience.</p>
+      <div class="regle">Le piège : on ne peut pas séparer le sel dissous avec un simple filtre à café. Il traverse le papier avec l'eau. Il faut faire évaporer l'eau.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Distinguer mélange homogène et hétérogène.</li><li>Choisir la bonne technique de séparation.</li><li>Calculer la masse d'un mélange après dissolution.</li></ul>`},
+    {id: "mouvement", title: "Décrire un mouvement", content: `
+      <h4>Par rapport à quoi ?</h4>
+      <p>Un objet est en <strong>mouvement</strong> quand sa position change par rapport à un autre objet ou à un observateur. Il faut donc toujours préciser le <strong>point de vue</strong> : « par rapport à… ».</p>
+      <div class="exemple">Je suis assis dans un train qui roule. Par rapport à mon siège, je suis <strong>immobile</strong>. Par rapport au quai, je suis <strong>en mouvement</strong>. Les deux réponses sont justes.</div>
+      <p>Autre exemple : nous ne sentons pas la Terre bouger. Pourtant, par rapport au Soleil, elle se déplace.</p>
+      <h4>La trajectoire</h4>
+      <p>La <strong>trajectoire</strong> est la ligne formée par les positions successives d'un point de l'objet.</p>
+      <table><tr><th>Mouvement</th><th>Trajectoire</th><th>Exemples</th></tr>
+        <tr><td><strong>Rectiligne</strong></td><td>Une ligne droite</td><td>Cabine d'ascenseur, bille qui roule droit</td></tr>
+        <tr><td><strong>Circulaire</strong></td><td>Un cercle ou un arc de cercle</td><td>Nacelle de grande roue, bout d'une aiguille d'horloge</td></tr>
+      </table>
+      <p>D'autres trajectoires sont courbes sans être circulaires, comme celle d'un ballon lancé vers un panier.</p>
+      <p>Pour étudier un mouvement, on peut prendre des photos à intervalles réguliers, puis marquer la position de l'objet sur chaque image.</p>
+      <h4>Mesurer une distance</h4>
+      <p>On utilise une règle, un mètre ruban ou un décamètre. On place le zéro au point de départ et on écrit l'unité.</p>
+      <p>1 km = 1 000 m ; 1 m = 100 cm ; 1 cm = 10 mm.</p>
+      <div class="exemple">1,2 km = 1 200 m. Et 350 cm = 3,5 m.</div>
+      <h4>Mesurer une durée</h4>
+      <p>Un <strong>instant</strong> est un moment précis, comme 10 h 15. Une <strong>durée</strong> est le temps écoulé entre deux instants. On la mesure avec un chronomètre ou on la calcule.</p>
+      <p>1 h = 60 min ; 1 min = 60 s ; donc 1 h = 3 600 s. Un jour dure 24 h.</p>
+      <div class="exemple">Un train part à 9 h 45 et arrive à 11 h 20. De 9 h 45 à 10 h : 15 min. De 10 h à 11 h : 1 h. De 11 h à 11 h 20 : 20 min. Durée totale : 1 h 35 min.</div>
+      <div class="exemple">2 min 15 s = 2 × 60 + 15 = 135 s.</div>
+      <h4>Comparer deux mouvements</h4>
+      <p>Pour une même distance, l'objet qui met le moins de temps est le plus rapide. Si deux coureurs courent pendant la même durée, celui qui parcourt la plus grande distance est le plus rapide. Pour comparer, il faut donc garder une des deux mesures identique.</p>
+      <h4>Mener une mesure fiable</h4>
+      <p>1. Je marque un départ et une arrivée. 2. Je mesure la distance. 3. Je déclenche le chronomètre au départ. 4. Je l'arrête à l'arrivée. 5. Je recommence plusieurs fois, car je peux réagir trop tôt ou trop tard. 6. Je note les résultats dans un tableau.</p>
+      <div class="regle">Le piège : 1 h 30 min n'est pas égal à 1,30 h. Une demi-heure est la moitié d'une heure, donc 1 h 30 min = 1,5 h.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Dire si un objet bouge en précisant le point de vue.</li><li>Reconnaître un mouvement rectiligne ou circulaire.</li><li>Mesurer et convertir des distances et des durées.</li></ul>`},
+    {id: "energie", title: "Les formes et les conversions d'énergie", content: `
+      <h4>À quoi sert l'énergie ?</h4>
+      <p>Il faut de l'<strong>énergie</strong> pour mettre un objet en mouvement, le soulever, l'éclairer ou le chauffer. On ne la voit pas directement, mais on observe ses effets.</p>
+      <h4>Trois formes à reconnaître</h4>
+      <table><tr><th>Forme</th><th>Liée à…</th><th>Exemples</th></tr>
+        <tr><td>Énergie <strong>cinétique</strong></td><td>un mouvement</td><td>Vent, eau qui coule, vélo qui roule</td></tr>
+        <tr><td>Énergie de <strong>pesanteur</strong></td><td>la hauteur : un objet haut peut tomber</td><td>Eau retenue derrière un barrage, skieur en haut d'une piste</td></tr>
+        <tr><td>Énergie <strong>électrique</strong></td><td>l'électricité</td><td>Courant qui fait tourner un moteur</td></tr>
+      </table>
+      <p>Plus un objet va vite, plus son énergie cinétique est grande. Plus il est haut, plus son énergie de pesanteur est grande. Il existe aussi d'autres formes, comme l'énergie lumineuse et l'énergie thermique, liée à la chaleur.</p>
+      <h4>Passer d'une forme à une autre</h4>
+      <p>Une <strong>conversion</strong> d'énergie est le passage d'une forme à une autre. L'objet qui la réalise est un <strong>convertisseur</strong>.</p>
+      <div class="exemple"><strong>Le toboggan</strong> : en haut, j'ai de l'énergie de pesanteur. Quand je descends, elle se transforme en énergie cinétique. Une partie devient aussi de la chaleur à cause du frottement.</div>
+      <h4>La centrale hydroélectrique</h4>
+      <p>1. L'eau est stockée en hauteur derrière le barrage : énergie de pesanteur.</p>
+      <p>2. Elle descend dans un tuyau : énergie cinétique.</p>
+      <p>3. Elle fait tourner une <strong>turbine</strong>, une roue avec des pales.</p>
+      <p>4. La turbine entraîne un <strong>alternateur</strong>, qui produit de l'énergie électrique.</p>
+      <h4>L'éolienne</h4>
+      <p>Le vent possède de l'énergie cinétique. Il pousse les pales. Elles entraînent un <strong>générateur</strong> qui produit de l'énergie électrique. Sans vent suffisant, l'éolienne ne produit pas d'électricité.</p>
+      <h4>Fabriquer un dispositif</h4>
+      <div class="exemple">Matériel : un bouchon, des pales en plastique, un axe, une ficelle et une petite charge. Je fixe les pales autour du bouchon et je fais couler de l'eau dessus. La roue tourne, enroule la ficelle et soulève la charge. L'énergie cinétique de l'eau met la roue en mouvement, puis la charge gagne de l'énergie de pesanteur.</div>
+      <p>Pour améliorer la machine, je change <strong>une seule chose à la fois</strong> : la hauteur de chute, le nombre de pales ou leur taille.</p>
+      <h4>D'autres exemples</h4>
+      <ul>
+        <li>Un ventilateur : énergie électrique → énergie cinétique.</li>
+        <li>Une lampe : énergie électrique → lumière et chaleur.</li>
+        <li>Une dynamo de vélo : énergie cinétique → énergie électrique.</li>
+        <li>Un ascenseur qui monte : énergie électrique → énergie de pesanteur et énergie cinétique.</li>
+      </ul>
+      <div class="regle">Une machine ne crée pas d'énergie à partir de rien. Elle transforme celle qu'elle reçoit. Une éolienne et un ventilateur font le contraire l'un de l'autre.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Identifier l'énergie de pesanteur, cinétique ou électrique.</li><li>Expliquer le fonctionnement d'une centrale hydroélectrique et d'une éolienne.</li><li>Décrire la conversion réalisée par un objet.</li></ul>`},
+    {id: "circuits", title: "Le circuit électrique à une boucle", content: `
+      <h4>Le matériel</h4>
+      <table><tr><th>Élément</th><th>Rôle</th></tr>
+        <tr><td><strong>Pile</strong></td><td>C'est le <strong>générateur</strong>. Elle fournit l'énergie électrique. Elle a deux bornes : + et -.</td></tr>
+        <tr><td><strong>Lampe</strong></td><td>C'est un <strong>récepteur</strong>. Elle reçoit l'énergie électrique et éclaire.</td></tr>
+        <tr><td><strong>Interrupteur</strong></td><td>Il ouvre ou ferme le circuit.</td></tr>
+        <tr><td><strong>Fils</strong></td><td>Ils relient les éléments. Ils sont en métal entouré de plastique.</td></tr>
+      </table>
+      <p>Une lampe à filament possède aussi deux bornes : le <strong>culot</strong>, la partie métallique sur le côté, et le <strong>plot</strong>, le point métallique en dessous.</p>
+      <h4>La règle du circuit fermé</h4>
+      <p>Pour que la lampe brille, les éléments doivent former une <strong>boucle fermée</strong>. Le courant part de la pile, traverse tout le circuit et revient à la pile. Par convention, on le dessine de la borne + vers la borne -, à l'extérieur de la pile.</p>
+      <ul>
+        <li>Interrupteur <strong>fermé</strong> : le courant circule, la lampe brille.</li>
+        <li>Interrupteur <strong>ouvert</strong> : la boucle est coupée, la lampe est éteinte.</li>
+      </ul>
+      <div class="exemple">Je construis : borne + de la pile → fil → interrupteur → fil → lampe → fil → borne - de la pile. Je ferme l'interrupteur : la lampe s'allume.</div>
+      <h4>Avec deux lampes</h4>
+      <p>Si l'on place deux lampes l'une après l'autre dans la même boucle, le même courant les traverse. Avec la même pile, elles brillent moins qu'une lampe seule. Si l'on dévisse une lampe, la boucle est ouverte : l'autre s'éteint aussi.</p>
+      <h4>Conducteurs et isolants</h4>
+      <p>Pour tester un matériau, on ouvre la boucle et on place l'objet dans l'espace. Si la lampe s'allume, l'objet est <strong>conducteur</strong>. Si elle ne s'allume pas, il est probablement <strong>isolant</strong>. On vérifie d'abord que le circuit fonctionne.</p>
+      <p>Les métaux sont conducteurs. Le plastique, le verre et le bois sec sont des isolants. Le corps humain et l'eau du robinet peuvent conduire l'électricité : c'est dangereux.</p>
+      <h4>Chercher une panne</h4>
+      <p>1. L'interrupteur est-il fermé ? 2. Les contacts sont-ils bien faits ? 3. La lampe est-elle vissée et en bon état ? 4. La pile est-elle usée ? Je change un seul élément à la fois.</p>
+      <h4>Dessiner le circuit</h4>
+      <p>En CM2, on peut dessiner les objets ou faire un schéma simple avec des noms. On trace les fils proprement, et on vérifie que la boucle est fermée. Les symboles officiels seront appris en sixième.</p>
+      <h4>La sécurité</h4>
+      <ul>
+        <li>En classe, on utilise seulement des piles adaptées. <strong>Jamais</strong> d'expérience avec une prise de courant.</li>
+        <li>On ne touche pas un fil abîmé. On n'utilise pas d'appareil électrique avec les mains mouillées ou dans le bain.</li>
+        <li>On ne met aucun objet dans une prise.</li>
+        <li>On ne relie pas directement les deux bornes d'une pile avec un fil : c'est un <strong>court-circuit</strong>. La pile et le fil peuvent chauffer fortement.</li>
+        <li>Si une personne est électrisée, on ne la touche pas. On fait couper le courant par un adulte et on appelle le 15 ou le 112.</li>
+      </ul>
+      <div class="regle">Le piège du vocabulaire : un circuit « ouvert » ne laisse pas passer le courant. C'est le contraire d'une porte ouverte, qui laisse passer les personnes !</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Nommer le générateur, le récepteur et l'interrupteur.</li><li>Dire si une lampe s'allume dans un circuit dessiné.</li><li>Citer quatre règles de sécurité.</li></ul>`},
+    {id: "objets-techniques", title: "Besoins, fonctions et objets techniques", content: `
+      <h4>Objet naturel ou objet technique ?</h4>
+      <p>Un <strong>objet technique</strong> est fabriqué ou transformé par l'être humain pour répondre à un <strong>besoin</strong>. Un galet est un objet naturel. Un marteau est un objet technique.</p>
+      <p>Un même objet peut être utilisé autrement que prévu : un pot de confiture peut servir de pot à crayons. C'est un <strong>détournement d'usage</strong>.</p>
+      <h4>Du besoin à la solution</h4>
+      <ul>
+        <li>Le <strong>besoin</strong> : ce qui est nécessaire ou utile à une personne. Exemple : se déplacer.</li>
+        <li>La <strong>fonction d'usage</strong> : à quoi sert l'objet. Un vélo sert à déplacer une personne.</li>
+        <li>Une <strong>fonction technique</strong> : une action réalisée par une partie de l'objet. Exemple : freiner.</li>
+        <li>La <strong>solution technique</strong> : le moyen choisi. Exemple : des patins qui serrent la jante ou un frein à disque.</li>
+      </ul>
+      <div class="exemple"><strong>Étude d'un vélo</strong><table><tr><th>Fonction technique</th><th>Solution</th></tr>
+        <tr><td>Transmettre le mouvement</td><td>Pédales, plateaux et chaîne</td></tr>
+        <tr><td>Diriger</td><td>Guidon et fourche</td></tr>
+        <tr><td>Freiner</td><td>Poignées, câbles et freins</td></tr>
+        <tr><td>Supporter</td><td>Cadre et selle</td></tr>
+        <tr><td>Être vu la nuit</td><td>Lampes et catadioptres</td></tr>
+      </table></div>
+      <p>Les pièces sont regroupées en <strong>sous-ensembles</strong> : direction, transmission, freinage, éclairage.</p>
+      <h4>Les matériaux et leurs propriétés</h4>
+      <table><tr><th>Partie</th><th>Matériau possible</th><th>Pourquoi ?</th></tr>
+        <tr><td>Cadre</td><td>Aluminium ou acier</td><td>Solide ; l'aluminium est aussi léger</td></tr>
+        <tr><td>Pneu</td><td>Caoutchouc</td><td>Souple, il adhère au sol</td></tr>
+        <tr><td>Poignée</td><td>Plastique ou caoutchouc</td><td>Agréable, ne glisse pas</td></tr>
+        <tr><td>Chaîne</td><td>Acier</td><td>Très résistante</td></tr>
+      </table>
+      <h4>Les objets évoluent</h4>
+      <p>Le même besoin reçoit des réponses différentes selon l'époque, les connaissances et les matériaux.</p>
+      <ul>
+        <li><strong>S'éclairer</strong> : torche, bougie, lampe à huile, lampe à gaz, ampoule à filament, lampe LED. La LED consomme beaucoup moins d'électricité que l'ampoule à filament.</li>
+        <li><strong>Communiquer à distance</strong> : lettre, télégraphe, téléphone fixe, téléphone mobile.</li>
+      </ul>
+      <p>De nouveaux besoins apparaissent aussi. Aujourd'hui, on cherche des objets plus économes, plus sûrs, faciles à réparer et utilisables par des personnes handicapées.</p>
+      <h4>L'énergie utilisée</h4>
+      <p>Un objet peut utiliser la force humaine, l'eau, le vent, le soleil, une pile, une batterie ou le courant du secteur. On choisit selon l'usage : une lampe de randonnée doit fonctionner loin d'une prise.</p>
+      <div class="regle">Ne confonds pas fonction et solution. « Freiner » est une fonction technique. « Un câble et des patins » sont une solution.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Associer un objet au besoin auquel il répond.</li><li>Repérer fonctions, sous-ensembles et solutions.</li><li>Expliquer le choix d'un matériau.</li><li>Décrire l'évolution d'un objet.</li></ul>`},
+    {id: "conception", title: "Concevoir et fabriquer un objet", content: `
+      <h4>La démarche technologique</h4>
+      <p>Concevoir, c'est imaginer et préparer un objet avant de le fabriquer. On suit plusieurs étapes :</p>
+      <ul>
+        <li><strong>1. Comprendre le problème</strong> et le besoin.</li>
+        <li><strong>2. Lister les contraintes.</strong> Une <strong>contrainte</strong> est une règle à respecter : taille, masse, prix, sécurité, imperméabilité, autonomie, matériaux.</li>
+        <li><strong>3. Chercher plusieurs idées</strong> et les dessiner.</li>
+        <li><strong>4. Comparer</strong> et choisir.</li>
+        <li><strong>5. Fabriquer</strong> une maquette ou un prototype.</li>
+        <li><strong>6. Tester</strong>.</li>
+        <li><strong>7. Améliorer</strong> et présenter.</li>
+      </ul>
+      <p>Une <strong>maquette</strong> représente un objet, souvent en plus petit. Un <strong>prototype</strong> est un premier modèle qui permet de tester le fonctionnement.</p>
+      <h4>Dessiner son idée</h4>
+      <table><tr><th>Croquis</th><th>Schéma de fonctionnement</th></tr>
+        <tr><td>Dessin rapide, à main levée</td><td>Dessin simplifié</td></tr>
+        <tr><td>Il montre la forme et les parties de l'objet</td><td>Il montre comment l'objet marche, avec des flèches</td></tr>
+      </table>
+      <p>Un bon croquis a un titre, des légendes et parfois des dimensions. Les traits de légende ne se croisent pas.</p>
+      <h4>Un exemple complet</h4>
+      <div class="exemple"><strong>Problème</strong> : arroser une plante pendant 5 jours d'absence.<br><strong>Contraintes</strong> : pas de prise électrique, matériel récupéré, pas d'inondation.<br><strong>Idée A</strong> : bouteille renversée avec un petit trou. <strong>Idée B</strong> : réserve d'eau et ficelle de coton jusqu'à la terre.<br><strong>Test</strong> : on pèse l'eau qui reste chaque jour. L'idée A se vide en 1 jour. L'idée B dure 6 jours.<br><strong>Choix</strong> : l'idée B, car 6 jours est plus long que 5 jours.<br><strong>Amélioration</strong> : couvrir la réserve pour limiter l'évaporation.</div>
+      <h4>Travailler en équipe</h4>
+      <p>On fait la liste du matériel, on ordonne les tâches et on partage les rôles. On vérifie les mesures avant de couper. On porte une protection si nécessaire et on range les outils. Pour les outils coupants ou chauds, on demande l'aide d'un adulte.</p>
+      <h4>Le cycle de vie d'un objet</h4>
+      <p>L'objet a des effets sur l'environnement à toutes les étapes :</p>
+      <p><strong>extraction</strong> des matières premières → <strong>fabrication</strong> → <strong>transport</strong> → <strong>utilisation</strong> → <strong>fin de vie</strong> (réemploi, recyclage ou déchet).</p>
+      <p>Pour faire un choix raisonné, on peut :</p>
+      <ul>
+        <li>utiliser moins de matière ou une matière recyclée ;</li>
+        <li>fabriquer un objet solide, démontable et réparable ;</li>
+        <li>éviter les transports inutiles ;</li>
+        <li>réduire l'énergie utilisée ;</li>
+        <li>prévoir le tri des matériaux.</li>
+      </ul>
+      <div class="exemple">Une gourde en métal demande plus d'énergie à fabriquer qu'une bouteille en plastique. Elle devient intéressante si on l'utilise très longtemps.</div>
+      <div class="regle">Un test doit répondre aux contraintes du départ. Un bel objet qui ne répond pas au problème n'est pas une bonne solution. Un essai raté est utile si on comprend pourquoi.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Faire la liste des contraintes.</li><li>Dessiner un croquis légendé.</li><li>Comparer deux solutions avec des critères.</li><li>Nommer les étapes du cycle de vie d'un objet.</li></ul>`},
+    {id: "signaux-programmation", title: "Signaux et objets programmables", content: `
+      <h4>Un signal transmet une information</h4>
+      <table><tr><th>Signal</th><th>Exemples</th><th>Information</th></tr>
+        <tr><td><strong>Lumineux</strong></td><td>Feu tricolore, phare, voyant</td><td>Arrête-toi, attention, appareil allumé</td></tr>
+        <tr><td><strong>Sonore</strong></td><td>Sirène, sonnerie, annonce</td><td>Danger, début du cours</td></tr>
+        <tr><td><strong>Électrique</strong></td><td>Message dans le fil d'un téléphone ou d'un casque</td><td>Voix, musique, commande</td></tr>
+      </table>
+      <p>Pour comprendre un signal, il faut connaître son <strong>code</strong>. Un feu rouge veut dire « arrêt ». Une alarme peut émettre un son et une lumière : elle prévient ainsi les personnes sourdes et les personnes aveugles.</p>
+      <h4>L'objet programmable</h4>
+      <p>Un <strong>objet programmable</strong> suit des instructions enregistrées dans un <strong>programme</strong> : robot, feu de circulation, machine à laver, portail automatique.</p>
+      <ul>
+        <li>Un <strong>capteur</strong> détecte ou mesure quelque chose : lumière, température, obstacle, mouvement.</li>
+        <li>L'<strong>unité de commande</strong> traite les informations grâce au programme.</li>
+        <li>Un <strong>actionneur</strong> agit : moteur, lampe, haut-parleur.</li>
+      </ul>
+      <p>La <strong>chaîne d'information</strong> capte, traite et transmet les informations. La <strong>chaîne d'action</strong> utilise l'énergie pour réaliser l'action.</p>
+      <div class="exemple"><strong>Éclairage automatique d'une rue</strong> : le capteur détecte qu'il fait nuit et qu'une personne passe → le boîtier traite l'information → il envoie un ordre → la lampe s'allume.</div>
+      <h4>Algorithme et programme</h4>
+      <p>Un <strong>algorithme</strong> est une suite d'instructions précises, dans le bon ordre, pour obtenir un résultat. Un programme est un algorithme écrit dans un langage que la machine comprend. En classe, on assemble souvent des <strong>blocs</strong>.</p>
+      <ul>
+        <li><strong>Séquence</strong> : les instructions se suivent.</li>
+        <li><strong>Boucle</strong> : on répète des instructions.</li>
+        <li><strong>Condition</strong> : si… alors… sinon…</li>
+      </ul>
+      <div class="exemple"><strong>Tracer un carré avec un robot</strong><br>Répéter 4 fois :<br>avancer de 20 cm<br>tourner à droite d'un angle droit.<br>Longueur totale : 4 × 20 = 80 cm.</div>
+      <div class="exemple"><strong>Commander la lampe</strong><br>Répéter sans arrêt :<br>s'il fait nuit et si une personne est détectée, alors allumer la lampe pendant 1 minute ;<br>sinon, éteindre la lampe.</div>
+      <h4>Comparer deux programmes</h4>
+      <p>Un robot met 2 s pour avancer d'une case et 1 s pour tourner. Deux trajets évitent l'obstacle :</p>
+      <table><tr><th>Trajet</th><th>Instructions</th><th>Durée</th></tr>
+        <tr><td>A</td><td>Avancer 6 fois, tourner 1 fois</td><td>6 × 2 + 1 × 1 = 13 s</td></tr>
+        <tr><td>B</td><td>Avancer 6 fois, tourner 4 fois</td><td>6 × 2 + 4 × 1 = 16 s</td></tr>
+      </table>
+      <p>Le trajet A est le plus rapide.</p>
+      <h4>Corriger une erreur</h4>
+      <p>Une erreur de programme s'appelle un <strong>bug</strong>. 1. Je dis ce que l'objet devait faire. 2. J'observe ce qu'il fait. 3. Je lis les instructions une par une. 4. Je modifie une chose. 5. Je teste à nouveau.</p>
+      <div class="regle">Le piège : un capteur ne décide pas et n'agit pas tout seul. Il informe. C'est le programme qui décide, puis l'actionneur agit.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Identifier un signal et son information.</li><li>Distinguer capteur et actionneur.</li><li>Lire, écrire et corriger un programme simple.</li></ul>`},
+    {id: "organisation-classification", title: "Organisation et classification du vivant", content: `
+      <h4>Reconnaître un être vivant</h4>
+      <p>Un être vivant naît, se nourrit, grandit, peut se reproduire et meurt. Il fait des échanges avec son milieu. Animaux, végétaux et champignons sont des êtres vivants. Un robot bouge, mais il n'est pas vivant.</p>
+      <h4>De l'organisme à l'organe</h4>
+      <ul>
+        <li>Un <strong>organisme</strong> est un être vivant entier : un chat, un tournesol.</li>
+        <li>Un <strong>appareil</strong> est un groupe d'organes qui participent à une même fonction : l'appareil digestif.</li>
+        <li>Un <strong>organe</strong> est une partie qui a un rôle : l'estomac, une feuille.</li>
+      </ul>
+      <table><tr><th>Organisme</th><th>Appareil ou ensemble</th><th>Organes</th></tr>
+        <tr><td>Chat</td><td>Appareil digestif : digérer</td><td>Bouche, œsophage, estomac, intestins</td></tr>
+        <tr><td>Chat</td><td>Appareil respiratoire : respirer</td><td>Trachée, poumons</td></tr>
+        <tr><td>Plante à fleurs</td><td>Ensemble racinaire : puiser l'eau et les sels minéraux</td><td>Racines</td></tr>
+        <tr><td>Plante à fleurs</td><td>Partie aérienne : porter les feuilles, capter la lumière, se reproduire</td><td>Tige, feuilles, fleurs</td></tr>
+      </table>
+      <p>Les organes travaillent ensemble. Si la racine est abîmée, les feuilles manquent d'eau.</p>
+      <h4>Trier, ranger ou classer ?</h4>
+      <ul>
+        <li><strong>Trier</strong> : séparer selon une question, comme « vole ou ne vole pas ? ».</li>
+        <li><strong>Ranger</strong> : mettre dans un ordre, comme du plus petit au plus grand.</li>
+        <li><strong>Classer</strong> : regrouper les êtres vivants selon ce qu'ils <strong>ont</strong> en commun.</li>
+      </ul>
+      <p>Une caractéristique que l'on observe est un <strong>attribut</strong> : poils, plumes, quatre membres… On ne classe pas selon ce que l'animal fait, l'endroit où il vit ou ce qu'il n'a pas.</p>
+      <h4>Construire des groupes emboîtés</h4>
+      <table><tr><th>Animal</th><th>Squelette interne</th><th>4 membres</th><th>Poils et mamelles</th><th>Plumes</th></tr>
+        <tr><td>Truite</td><td>oui</td><td>non</td><td>non</td><td>non</td></tr>
+        <tr><td>Grenouille</td><td>oui</td><td>oui</td><td>non</td><td>non</td></tr>
+        <tr><td>Merle</td><td>oui</td><td>oui</td><td>non</td><td>oui</td></tr>
+        <tr><td>Chat</td><td>oui</td><td>oui</td><td>oui</td><td>non</td></tr>
+        <tr><td>Chauve-souris</td><td>oui</td><td>oui</td><td>oui</td><td>non</td></tr>
+      </table>
+      <div class="exemple">Grande boîte, les <strong>vertébrés</strong> (squelette interne) : les cinq animaux.<br>À l'intérieur, la boîte « quatre membres », les <strong>tétrapodes</strong> : grenouille, merle, chat, chauve-souris.<br>À l'intérieur encore, la boîte des <strong>mammifères</strong> : chat et chauve-souris. Et, à part, la boîte des <strong>oiseaux</strong> : merle.</div>
+      <p>Les ailes du merle et de la chauve-souris sont des membres avant. Plus deux espèces partagent d'attributs hérités, plus leur <strong>lien de parenté</strong> est proche. Elles ont alors un ancêtre commun plus récent. Le chat est donc plus proche de la chauve-souris que du merle.</p>
+      <h4>Un autre groupe : les arthropodes</h4>
+      <p>Ils ont un squelette externe et des pattes articulées. Les <strong>insectes</strong> ont 6 pattes et 2 antennes. Les <strong>araignées</strong> ont 8 pattes : ce ne sont pas des insectes.</p>
+      <h4>Trouver le nom d'une espèce</h4>
+      <p>Une <strong>clé de détermination</strong> est une suite de questions. Chaque réponse mène à la question suivante, puis au nom de l'être vivant.</p>
+      <div class="exemple">A-t-il six pattes ? Oui : c'est un insecte. Non : a-t-il huit pattes ? Oui : c'est une araignée ou un animal proche.</div>
+      <h4>Les fossiles racontent l'histoire de la vie</h4>
+      <p>Un <strong>fossile</strong> est un reste ou une trace d'un être vivant très ancien, conservé dans une roche : une coquille, un os, une empreinte. En étudiant les fossiles, les scientifiques savent que la biodiversité a changé. Des espèces ont disparu, d'autres sont apparues.</p>
+      <table><tr><th>Il y a environ…</th><th>Événement</th></tr>
+        <tr><td>4,5 milliards d'années</td><td>Formation de la Terre</td></tr>
+        <tr><td>Plus de 3 milliards d'années</td><td>Premières traces de vie connues, dans l'eau</td></tr>
+        <tr><td>66 millions d'années</td><td>Disparition de nombreuses espèces, dont la plupart des dinosaures. Les oiseaux sont leurs descendants.</td></tr>
+        <tr><td>300 000 ans</td><td>Premiers fossiles connus de notre espèce, <em>Homo sapiens</em></td></tr>
+      </table>
+      <p>Le temps de la Terre se compte en millions ou en milliards d'années. Le temps d'une vie humaine se compte en dizaines d'années. Les êtres humains n'ont donc jamais rencontré de tyrannosaures.</p>
+      <div class="regle">Le piège : la baleine vit dans l'eau, mais ce n'est pas un poisson. Elle allaite ses petits : c'est un mammifère. La chauve-souris vole, mais ce n'est pas un oiseau.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Distinguer organisme, appareil et organe.</li><li>Remplir un tableau d'attributs.</li><li>Faire des groupes emboîtés et trouver les espèces les plus proches.</li><li>Utiliser une clé de détermination.</li><li>Expliquer ce que les fossiles nous apprennent.</li></ul>`},
+    {id: "cycles-vie", title: "Le cycle de vie des plantes et des animaux", content: `
+      <h4>Qu'est-ce qu'un cycle de vie ?</h4>
+      <p>Un être vivant naît, grandit, devient adulte, peut se reproduire, vieillit et meurt. Ses petits recommencent les mêmes étapes : c'est un <strong>cycle de vie</strong>. L'individu meurt, mais l'espèce continue grâce à la <strong>reproduction</strong>.</p>
+      <h4>Une plante à fleurs : le haricot</h4>
+      <p><strong>graine</strong> → <strong>germination</strong> → <strong>plantule</strong> (jeune plante) → plante adulte → <strong>fleur</strong> → <strong>fruit</strong> → nouvelles graines</p>
+      <ul>
+        <li>Dans la graine se trouvent une plante minuscule, l'embryon, et des réserves de nourriture.</li>
+        <li>Pour <strong>germer</strong>, la graine a besoin d'eau, d'air et d'une température convenable. La graine de haricot n'a pas besoin de lumière pour germer.</li>
+        <li>La racine sort en premier, puis la tige et les feuilles.</li>
+        <li>La plante verte a ensuite besoin de lumière pour bien grandir.</li>
+      </ul>
+      <h4>Dans la fleur</h4>
+      <p>Les <strong>étamines</strong> sont les organes mâles : elles produisent le <strong>pollen</strong>. Le <strong>pistil</strong> est l'organe femelle : il contient les <strong>ovules</strong>. Quand le pollen arrive sur un pistil de la même espèce, une fécondation peut avoir lieu. Le pistil se transforme alors en fruit et les ovules deviennent des graines.</p>
+      <div class="exemple">La tomate vient d'une fleur et contient des graines : pour les scientifiques, c'est un fruit.</div>
+      <h4>Les animaux</h4>
+      <table><tr><th>Animal</th><th>Étapes</th><th>Développement</th></tr>
+        <tr><td>Poule</td><td>Œuf fécondé → embryon → poussin → adulte</td><td><strong>Direct</strong> : le jeune ressemble à l'adulte</td></tr>
+        <tr><td>Chat</td><td>Embryon dans le ventre de la mère → chaton → adulte</td><td>Direct</td></tr>
+        <tr><td>Papillon</td><td>Œuf → chenille (larve) → chrysalide → papillon adulte</td><td><strong>Indirect</strong> : la larve est très différente de l'adulte</td></tr>
+        <tr><td>Grenouille</td><td>Œuf → têtard (larve) → grenouille adulte</td><td>Indirect</td></tr>
+      </table>
+      <p>La transformation d'une larve en adulte s'appelle la <strong>métamorphose</strong>.</p>
+      <h4>La reproduction sexuée</h4>
+      <p>Chez beaucoup d'animaux, il faut un mâle et une femelle. Un <strong>spermatozoïde</strong> du mâle s'unit à un <strong>ovule</strong> de la femelle : c'est la <strong>fécondation</strong>. L'œuf fécondé donne un embryon.</p>
+      <ul>
+        <li>Un animal <strong>ovipare</strong> pond des œufs : poule, grenouille, papillon.</li>
+        <li>Un animal <strong>vivipare</strong> se développe dans le corps de sa mère, qui le nourrit : chat, être humain.</li>
+      </ul>
+      <h4>Suivre une culture ou un élevage</h4>
+      <p>1. Je note la date. 2. Je mesure toujours de la même façon. 3. Je dessine et je légende. 4. Je prends soin des êtres vivants : eau, nourriture, calme. 5. Je compare les dates.</p>
+      <div class="exemple">Un haricot mesure 4 cm le lundi et 11 cm le lundi suivant. Il a grandi de 11 - 4 = 7 cm en 7 jours, donc en moyenne de 1 cm par jour.</div>
+      <div class="regle">Le piège : tous les œufs ne donnent pas un petit. L'œuf doit être fécondé et se développer dans de bonnes conditions.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Remettre les étapes d'un cycle dans l'ordre.</li><li>Nommer les organes reproducteurs d'une fleur.</li><li>Distinguer développement direct et indirect.</li></ul>`},
+    {id: "puberte", title: "La puberté et la reproduction humaine", content: `
+      <h4>Les étapes de la vie</h4>
+      <p>Un être humain passe par plusieurs étapes : bébé, enfant, adolescent, adulte, personne âgée. La <strong>puberté</strong> est le moment où le corps d'un enfant commence à devenir celui d'un adulte. Il devient peu à peu capable de se reproduire. Cela ne veut pas dire que l'on est prêt à être parent.</p>
+      <h4>À quel âge ?</h4>
+      <p>La puberté commence souvent entre <strong>8 et 13 ans</strong> chez les filles et entre <strong>9 et 14 ans</strong> chez les garçons. Elle dure plusieurs années. Chacun a son rythme. En cas de question, on peut parler à un parent, à l'infirmière scolaire ou à un médecin.</p>
+      <h4>Les changements du corps</h4>
+      <table><tr><th>Chez les filles</th><th>Chez les deux</th><th>Chez les garçons</th></tr>
+        <tr><td>Les seins se développent.</td><td>La taille augmente vite.</td><td>Les testicules, puis le pénis grandissent.</td></tr>
+        <tr><td>Les hanches s'élargissent souvent.</td><td>Des poils poussent sous les bras et autour des organes génitaux.</td><td>La voix devient plus grave.</td></tr>
+        <tr><td>Les <strong>règles</strong> apparaissent.</td><td>On transpire davantage, et des boutons peuvent apparaître.</td><td>La barbe commence à pousser.</td></tr>
+        <tr><td>Les ovaires libèrent des ovules.</td><td>Les émotions peuvent changer.</td><td>Les testicules produisent des spermatozoïdes. Des éjaculations deviennent possibles.</td></tr>
+      </table>
+      <p>Ces changements sont provoqués par des substances fabriquées par le corps, les <strong>hormones</strong>.</p>
+      <h4>Les organes reproducteurs</h4>
+      <ul>
+        <li><strong>Chez la femme</strong> : deux ovaires, deux trompes, l'utérus, le vagin et la vulve, qui est la partie extérieure.</li>
+        <li><strong>Chez l'homme</strong> : deux testicules, des conduits qui transportent les spermatozoïdes, et le pénis.</li>
+      </ul>
+      <h4>Comprendre les règles</h4>
+      <p>Environ une fois par mois, l'utérus se prépare à accueillir un futur bébé. S'il n'y a pas de grossesse, une partie de la paroi interne se détache et s'écoule avec un peu de sang par le vagin. Ce sont les <strong>règles</strong>. C'est naturel. Au début, elles sont souvent irrégulières. On utilise par exemple une serviette hygiénique ou une culotte menstruelle. En cas de forte douleur, il faut en parler à un adulte.</p>
+      <h4>De la fécondation à la naissance</h4>
+      <p>Un <strong>spermatozoïde</strong> rencontre un <strong>ovule</strong> : c'est la fécondation. L'œuf obtenu s'installe dans l'utérus. Il devient un embryon, puis un <strong>fœtus</strong>. La grossesse dure environ <strong>9 mois</strong>. Le fœtus reçoit l'oxygène et la nourriture par le placenta et le cordon ombilical.</p>
+      <h4>Respect et intimité</h4>
+      <ul>
+        <li>Ton corps t'appartient. Personne n'a le droit de toucher tes parties intimes ou de te forcer à toucher celles d'un autre. Un soin médical se fait avec une explication et dans le respect.</li>
+        <li>On ne se moque pas du corps d'une personne.</li>
+        <li>Tu peux dire non et demander de l'aide à un adulte de confiance.</li>
+        <li>Si un enfant est en danger ou subit une violence, on peut appeler le <strong>119</strong>. L'appel est gratuit, jour et nuit. L'enfant n'est jamais coupable.</li>
+      </ul>
+      <p>L'hygiène est importante : se laver chaque jour, changer de sous-vêtements et de chaussettes.</p>
+      <div class="regle">Il n'y a pas d'âge « normal » unique. Être en avance ou en retard sur ses amis est fréquent. Comparer son corps à des images retouchées n'aide pas.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Citer les changements de la puberté.</li><li>Nommer les organes reproducteurs avec les bons mots.</li><li>Expliquer le lien entre puberté et reproduction.</li></ul>`},
+    {id: "nutrition", title: "Alimentation, digestion et santé", content: `
+      <h4>Pourquoi mangeons-nous ?</h4>
+      <p>Les aliments apportent de la <strong>matière</strong> pour grandir et réparer le corps. Ils apportent aussi de l'<strong>énergie</strong> pour bouger, garder une température stable et faire fonctionner les organes.</p>
+      <h4>Des besoins qui changent</h4>
+      <p>Les besoins dépendent de l'âge, de la croissance, de la taille et de l'activité physique. Un adolescent qui grandit et fait du sport a généralement besoin de plus d'énergie qu'un adulte peu actif.</p>
+      <div class="exemple">Lire un tableau : un même enfant dépense environ 80 kilocalories en une heure assis et 400 en une heure de course. L'activité augmente donc ses besoins. (Nombres simplifiés pour l'exercice.)</div>
+      <h4>Les groupes d'aliments</h4>
+      <table><tr><th>Groupe</th><th>Intérêt principal</th><th>Repère</th></tr>
+        <tr><td>Fruits et légumes</td><td>Vitamines, fibres, eau</td><td>Au moins 5 portions par jour</td></tr>
+        <tr><td>Pain, céréales, pommes de terre, légumes secs</td><td>Énergie, fibres</td><td>Chaque jour, souvent complets</td></tr>
+        <tr><td>Produits laitiers</td><td>Calcium pour les os</td><td>Chaque jour</td></tr>
+        <tr><td>Viande, poisson, œufs</td><td>Protéines pour construire le corps</td><td>En quantité modérée</td></tr>
+        <tr><td>Matières grasses</td><td>Énergie, certaines graisses utiles</td><td>Un peu</td></tr>
+        <tr><td>Produits très sucrés ou salés</td><td>Plaisir, mais peu nécessaires</td><td>De temps en temps</td></tr>
+        <tr><td><strong>Eau</strong></td><td>Indispensable</td><td>À volonté</td></tr>
+      </table>
+      <p>Les légumes secs, comme les lentilles, apportent aussi des protéines. Aucun aliment ne contient tout : il faut varier.</p>
+      <h4>D'où viennent nos aliments ?</h4>
+      <p>Les aliments viennent surtout de l'agriculture, de l'élevage et de la pêche. Beaucoup sont ensuite transformés, parfois grâce à des <strong>micro-organismes</strong>, des êtres vivants trop petits pour être vus à l'œil nu.</p>
+      <ul>
+        <li><strong>Le pain</strong> : blé → farine → pâte → pain. Les <strong>levures</strong> de la pâte produisent un gaz, qui fait gonfler la pâte. La pâte est ensuite cuite.</li>
+        <li><strong>Le yaourt</strong> : on ajoute au lait des bactéries utiles, les <strong>ferments lactiques</strong>. On garde le mélange au chaud pendant plusieurs heures. Le lait devient plus épais et un peu acide.</li>
+      </ul>
+      <div class="exemple">Je prépare deux boules de pâte identiques, l'une avec de la levure de boulanger, l'autre sans. Je les laisse une heure dans un endroit tiède. Seule la pâte avec levure a bien gonflé : ce sont donc les levures qui la font lever.</div>
+      <h4>Le trajet des aliments</h4>
+      <p><strong>bouche</strong> → <strong>œsophage</strong> → <strong>estomac</strong> → <strong>intestin grêle</strong> → <strong>gros intestin</strong> → anus</p>
+      <ul>
+        <li>Dans la bouche, les <strong>dents</strong> coupent (incisives), déchirent (canines) et écrasent (molaires). La salive commence la transformation.</li>
+        <li>L'estomac mélange les aliments avec des sucs digestifs. On obtient une bouillie.</li>
+        <li>Dans l'intestin grêle, la digestion se termine. Les <strong>nutriments</strong>, de très petites substances utiles, passent dans le sang.</li>
+        <li>Dans le gros intestin, une partie de l'eau est récupérée. Ce qui n'est pas digéré forme les excréments.</li>
+      </ul>
+      <p>Le foie et le pancréas aident la digestion, mais les aliments ne passent pas dedans.</p>
+      <h4>Le sang approvisionne les organes</h4>
+      <p>Le <strong>cœur</strong> est un muscle qui pousse le sang dans des vaisseaux. Le sang transporte les nutriments venus de l'intestin et l'<strong>oxygène</strong> venu des poumons. Il les apporte aux muscles, au cerveau et aux autres organes. Il emporte aussi des déchets. Pendant un effort, le cœur bat plus vite et on respire plus vite, car les muscles ont besoin de plus d'oxygène et de nutriments.</p>
+      <h4>Prendre soin de sa santé</h4>
+      <ul>
+        <li>Se laver les mains avant de manger et après être allé aux toilettes.</li>
+        <li>Se brosser les dents <strong>deux fois par jour</strong> pendant deux minutes.</li>
+        <li>Laver les fruits, respecter les dates de consommation et garder les produits frais au réfrigérateur.</li>
+        <li>Bouger chaque jour, dormir assez et limiter le temps devant les écrans.</li>
+      </ul>
+      <div class="regle">Ne confonds pas <strong>aliment</strong> et <strong>nutriment</strong>. Le pain est un aliment. Après la digestion, il donne des nutriments assez petits pour passer dans le sang.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Expliquer pourquoi les besoins varient.</li><li>Expliquer le rôle des levures dans le pain.</li><li>Placer les organes digestifs dans l'ordre.</li><li>Expliquer le rôle du sang.</li><li>Citer trois règles d'hygiène.</li></ul>`},
+    {id: "ombres", title: "La lumière et les ombres", content: `
+      <h4>D'où vient la lumière ?</h4>
+      <p>Une <strong>source de lumière</strong> produit sa propre lumière : le Soleil, une flamme, une lampe allumée, une étoile. D'autres objets sont visibles parce qu'ils renvoient la lumière reçue : un livre, un mur, la Lune.</p>
+      <p>Pour voir un objet, il faut que de la lumière venant de cet objet entre dans l'œil. Dans le noir complet, on ne voit donc rien.</p>
+      <h4>Trois sortes d'objets</h4>
+      <table><tr><th>Objet</th><th>La lumière…</th><th>Voit-on à travers ?</th><th>Exemple</th></tr>
+        <tr><td><strong>Transparent</strong></td><td>passe très bien</td><td>Oui, nettement</td><td>Vitre propre, eau claire</td></tr>
+        <tr><td><strong>Translucide</strong></td><td>passe en partie</td><td>On ne distingue pas bien les détails</td><td>Papier calque, verre dépoli</td></tr>
+        <tr><td><strong>Opaque</strong></td><td>ne passe pas</td><td>Non</td><td>Carton, mur, corps humain</td></tr>
+      </table>
+      <p>Pour tester, je place l'objet entre une lampe et un écran blanc. J'observe la lumière qui arrive sur l'écran.</p>
+      <h4>Comment se forme une ombre ?</h4>
+      <p>Il faut trois éléments : une <strong>source</strong>, un <strong>objet opaque</strong> et une surface, appelée <strong>écran</strong>. La lumière se déplace en ligne droite. L'objet l'arrête. Derrière lui se forme une zone qui reçoit moins de lumière.</p>
+      <ul>
+        <li>L'<strong>ombre propre</strong> est la partie de l'objet qui n'est pas éclairée par la source.</li>
+        <li>L'<strong>ombre portée</strong> est l'ombre qui se forme sur le sol, le mur ou l'écran.</li>
+      </ul>
+      <div class="exemple">J'éclaire une balle depuis la gauche. Le côté droit de la balle est dans l'ombre propre. Son ombre portée apparaît sur un écran placé à droite.</div>
+      <h4>La place et la taille de l'ombre</h4>
+      <ul>
+        <li>L'ombre portée est toujours du côté <strong>opposé</strong> à la source.</li>
+        <li>Si la lampe se rapproche de l'objet, l'ombre sur l'écran <strong>grandit</strong>.</li>
+        <li>Si l'objet se rapproche de l'écran, l'ombre devient plus <strong>petite</strong> et plus nette.</li>
+        <li>Si l'objet tourne, la forme de l'ombre peut changer. L'ombre d'un cylindre peut ressembler à un rectangle ou à un disque.</li>
+      </ul>
+      <h4>Les ombres au soleil</h4>
+      <p>Le Soleil semble se déplacer dans le ciel parce que la Terre tourne sur elle-même. En France métropolitaine :</p>
+      <table><tr><th>Moment</th><th>Position du Soleil</th><th>Ombre d'un bâton</th></tr>
+        <tr><td>Matin</td><td>Vers l'est, bas</td><td>Longue, vers l'ouest</td></tr>
+        <tr><td>Milieu de la journée solaire</td><td>Vers le sud, au plus haut</td><td>La plus courte, vers le nord</td></tr>
+        <tr><td>Soir</td><td>Vers l'ouest, bas</td><td>Longue, vers l'est</td></tr>
+      </table>
+      <p>Le <strong>cadran solaire</strong> utilise cette ombre pour indiquer l'heure solaire.</p>
+      <h4>Résoudre un problème d'ombre</h4>
+      <p>1. Je place la source sur mon schéma. 2. Je trace à la règle deux droites qui partent de la source et touchent les bords de l'objet. 3. Je les prolonge jusqu'à l'écran. 4. Entre ces droites, derrière l'objet, je colorie l'ombre.</p>
+      <div class="regle">Ne regarde jamais le Soleil directement, même avec des lunettes de soleil : il peut abîmer gravement tes yeux. Une ombre n'est pas un reflet : elle ne montre pas les détails du visage.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Classer des objets : transparents, translucides, opaques.</li><li>Distinguer ombre propre et ombre portée.</li><li>Prévoir la position et la taille d'une ombre.</li></ul>`},
+    {id: "systeme-solaire", title: "La Terre, la Lune et le système solaire", content: `
+      <h4>Notre place dans l'espace</h4>
+      <p>Le <strong>système solaire</strong> est formé du Soleil et des objets qui tournent autour de lui. Le <strong>Soleil</strong> est une <strong>étoile</strong> : il produit sa lumière. Les <strong>planètes</strong> renvoient la lumière du Soleil.</p>
+      <p>Il y a <strong>huit planètes</strong>. De la plus proche à la plus éloignée du Soleil :</p>
+      <p><strong>Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune.</strong></p>
+      <table><tr><th>Groupe</th><th>Planètes</th><th>Caractéristique</th></tr>
+        <tr><td>Rocheuses</td><td>Mercure, Vénus, Terre, Mars</td><td>Plus petites, avec une surface solide</td></tr>
+        <tr><td>Géantes</td><td>Jupiter, Saturne, Uranus, Neptune</td><td>Très grandes, sans surface solide comme celle de la Terre</td></tr>
+      </table>
+      <p>La Terre est la <strong>troisième</strong> planète. Jupiter est la plus grande. Pluton est une planète naine. La Terre est à environ 150 millions de kilomètres du Soleil.</p>
+      <h4>Les mouvements de la Terre</h4>
+      <ul>
+        <li>Elle tourne sur elle-même en environ <strong>24 heures</strong> : c'est la <strong>rotation</strong>. Un côté est éclairé, c'est le jour. L'autre est dans l'ombre, c'est la nuit.</li>
+        <li>Elle tourne autour du Soleil en environ <strong>365 jours et un quart</strong> : c'est la <strong>révolution</strong>.</li>
+      </ul>
+      <p>Tu étudieras plus en détail ces mouvements et les saisons en sixième.</p>
+      <h4>La Lune</h4>
+      <p>La <strong>Lune</strong> est le <strong>satellite naturel</strong> de la Terre : elle tourne autour d'elle. Elle ne produit pas de lumière. Nous voyons la partie éclairée par le Soleil.</p>
+      <p>La moitié de la Lune est toujours éclairée, sauf pendant une éclipse de Lune. Mais, depuis la Terre, nous ne voyons pas toujours toute cette moitié. L'aspect de la Lune change : ce sont les <strong>phases</strong>.</p>
+      <h4>Les phases dans l'ordre</h4>
+      <table><tr><th>Phase</th><th>Ce que l'on voit en France métropolitaine</th></tr>
+        <tr><td>Nouvelle lune</td><td>La face tournée vers nous est dans l'ombre : on ne la voit pas.</td></tr>
+        <tr><td>Premier croissant</td><td>Un croissant éclairé à droite</td></tr>
+        <tr><td><strong>Premier quartier</strong></td><td>La moitié droite est éclairée.</td></tr>
+        <tr><td>Lune gibbeuse croissante</td><td>Plus de la moitié est éclairée.</td></tr>
+        <tr><td><strong>Pleine lune</strong></td><td>Le disque entier est éclairé.</td></tr>
+        <tr><td>Lune gibbeuse décroissante</td><td>La partie éclairée diminue.</td></tr>
+        <tr><td><strong>Dernier quartier</strong></td><td>La moitié gauche est éclairée.</td></tr>
+        <tr><td>Dernier croissant</td><td>Un croissant éclairé à gauche</td></tr>
+      </table>
+      <p>Il faut environ <strong>29 jours et demi</strong> pour retrouver la même phase.</p>
+      <div class="exemple">Astuce dans l'hémisphère Nord : trace une barre le long du bord plat de la demi-lune et prolonge-la. Si la partie éclairée est à droite de la barre, tu formes un « p » : c'est le <strong>p</strong>remier quartier. Si elle est à gauche de la barre, tu formes un « d » : c'est le <strong>d</strong>ernier quartier.</div>
+      <h4>Observer la Lune</h4>
+      <p>Pendant un mois, note la date et l'heure, puis dessine la forme éclairée. Compare ensuite avec un calendrier lunaire. Pour modéliser, une lampe représente le Soleil, une balle la Lune et ta tête la Terre. Tourne sur toi-même avec la balle un peu au-dessus de ta tête.</p>
+      <div class="regle">Le piège : les phases de la Lune ne sont pas causées par l'ombre de la Terre. L'ombre de la Terre sur la Lune provoque une éclipse de Lune, un événement plus rare.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Nommer les huit planètes dans l'ordre et placer la Terre.</li><li>Distinguer étoile, planète et satellite.</li><li>Nommer et dessiner les principales phases de la Lune.</li></ul>`},
+    {id: "meteo-climat", title: "La météo et le climat", content: `
+      <h4>Deux notions différentes</h4>
+      <table><tr><th>Météorologie</th><th>Climat</th></tr>
+        <tr><td>Étudie et prévoit le <strong>temps qu'il fait</strong></td><td>Décrit les conditions <strong>habituelles</strong> d'une région</td></tr>
+        <tr><td>Dans un lieu, à un moment ou pour quelques jours</td><td>Sur une longue période, en général 30 ans</td></tr>
+        <tr><td>« Demain matin, il pleuvra à Brest. »</td><td>« Les étés sont chauds et secs près de la Méditerranée. »</td></tr>
+      </table>
+      <p>Une journée froide ne suffit pas pour décrire un climat. De même, une seule journée chaude ne prouve pas un changement de climat. Il faut beaucoup de mesures, sur de nombreuses années.</p>
+      <h4>Mesurer le temps qu'il fait</h4>
+      <table><tr><th>Grandeur</th><th>Instrument</th><th>Unité</th></tr>
+        <tr><td>Température de l'air</td><td><strong>Thermomètre</strong></td><td>degré Celsius (°C)</td></tr>
+        <tr><td>Quantité de pluie</td><td><strong>Pluviomètre</strong></td><td>millimètre (mm)</td></tr>
+        <tr><td>Vitesse du vent</td><td><strong>Anémomètre</strong></td><td>kilomètre par heure (km/h)</td></tr>
+        <tr><td>Direction du vent</td><td>Girouette</td><td>Point cardinal</td></tr>
+        <tr><td>Pression de l'air</td><td>Baromètre</td><td>hectopascal (hPa)</td></tr>
+      </table>
+      <p>Un vent du nord <strong>vient</strong> du nord. 1 mm de pluie correspond à 1 litre d'eau sur 1 mètre carré. Des capteurs électroniques, des satellites et des radars font aussi des mesures.</p>
+      <h4>Faire de bonnes mesures</h4>
+      <ul>
+        <li>Placer le thermomètre à l'ombre, dans un endroit aéré, loin d'un mur chaud.</li>
+        <li>Placer le pluviomètre dans un endroit dégagé, loin d'un toit ou d'un arbre.</li>
+        <li>Mesurer chaque jour à la même heure.</li>
+        <li>Noter la date, l'heure, la valeur et l'unité.</li>
+      </ul>
+      <h4>Exploiter un tableau</h4>
+      <div class="exemple"><table><tr><th>Jour</th><th>Température à 10 h</th><th>Pluie</th></tr>
+        <tr><td>Lundi</td><td>12 °C</td><td>0 mm</td></tr>
+        <tr><td>Mardi</td><td>10 °C</td><td>6 mm</td></tr>
+        <tr><td>Mercredi</td><td>9 °C</td><td>11 mm</td></tr>
+        <tr><td>Jeudi</td><td>13 °C</td><td>0 mm</td></tr>
+        <tr><td>Vendredi</td><td>16 °C</td><td>1 mm</td></tr>
+      </table>
+      Jour le plus chaud : vendredi. Pluie totale : 0 + 6 + 11 + 0 + 1 = 18 mm. Température moyenne : (12 + 10 + 9 + 13 + 16) ÷ 5 = 60 ÷ 5 = 12 °C.</div>
+      <p>On peut représenter les températures par une courbe et la pluie par des barres. N'oublie pas le titre, le nom des axes et les unités.</p>
+      <h4>Quelques climats de France</h4>
+      <ul>
+        <li><strong>Océanique</strong>, à l'ouest : hivers doux, étés frais, pluie fréquente.</li>
+        <li><strong>Méditerranéen</strong>, au sud-est : hivers doux, étés chauds et secs.</li>
+        <li><strong>Plus continental</strong>, à l'est : hivers froids, étés chauds.</li>
+        <li><strong>De montagne</strong> : il fait plus froid en altitude, et la neige est fréquente en hiver.</li>
+        <li><strong>Tropical</strong>, par exemple aux Antilles et à La Réunion : il fait chaud toute l'année, avec une saison plus humide.</li>
+      </ul>
+      <p>Les scientifiques observent un réchauffement du climat mondial causé par les activités humaines. Tu étudieras ses causes en détail en sixième.</p>
+      <div class="regle">Pour ne pas te tromper : la météo t'aide à choisir ton manteau demain. Le climat aide à savoir quels vêtements on porte d'habitude dans une région.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Dire si une phrase parle de météo ou de climat.</li><li>Associer un instrument à ce qu'il mesure.</li><li>Relever, calculer et représenter des mesures.</li></ul>`},
+    {id: "terre-active", title: "La Terre active, ses ressources et ses risques", content: `
+      <h4>Une planète qui bouge</h4>
+      <p>La Terre change sans cesse. Certains phénomènes viennent de l'intérieur de la planète : c'est l'<strong>activité interne</strong>. D'autres ont lieu dans l'air, dans l'eau et à la surface : c'est l'<strong>activité externe</strong>.</p>
+      <table><tr><th>Activité interne</th><th>Activité externe</th></tr>
+        <tr><td>Séismes, volcans, sources chaudes</td><td>Vents, cyclones, courants marins, pluie, érosion</td></tr>
+      </table>
+      <h4>Les volcans</h4>
+      <p>Un <strong>volcan</strong> se forme quand du <strong>magma</strong>, une roche fondue mélangée à des gaz, remonte vers la surface. Arrivé dehors et débarrassé d'une partie de ses gaz, il s'appelle <strong>lave</strong>.</p>
+      <ul>
+        <li>Certaines éruptions ont surtout des coulées de lave, comme souvent au Piton de la Fournaise, à La Réunion.</li>
+        <li>D'autres sont explosives : elles projettent des cendres, des gaz et des roches. La montagne Pelée, en Martinique, a détruit Saint-Pierre en 1902.</li>
+      </ul>
+      <h4>Les séismes</h4>
+      <p>Un <strong>séisme</strong>, ou tremblement de terre, est une secousse du sol. Il se produit quand des roches cassent ou glissent brusquement en profondeur. Un <strong>sismographe</strong> enregistre les vibrations. Un séisme sous la mer peut provoquer un <strong>tsunami</strong>, une série de grandes vagues.</p>
+      <h4>L'activité externe</h4>
+      <p>Le <strong>vent</strong> est de l'air qui se déplace. Les <strong>courants marins</strong> déplacent l'eau des océans. L'<strong>érosion</strong> use les roches : l'eau, le gel et le vent arrachent et transportent des morceaux. Une falaise peut ainsi reculer.</p>
+      <h4>Aléa et risque</h4>
+      <p>Un phénomène naturel dangereux est un <strong>aléa</strong>. Il y a un <strong>risque</strong> quand il peut toucher des personnes, des maisons ou des routes. Un fort séisme dans un désert sans habitants présente moins de risque qu'un séisme près d'une ville.</p>
+      <h4>Un exemple de prévention : les séismes</h4>
+      <p>On ne sait pas prévoir la date exacte d'un séisme. On peut limiter ses conséquences :</p>
+      <ul>
+        <li><strong>Avant</strong> : connaître les zones à risque, construire des bâtiments <strong>parasismiques</strong>, fixer les meubles, s'entraîner.</li>
+        <li><strong>Pendant</strong> : se mettre sous une table solide ou contre un mur porteur, loin des fenêtres, et protéger sa tête. Dehors, s'éloigner des bâtiments.</li>
+        <li><strong>Après</strong> : sortir calmement quand les secousses s'arrêtent, ne pas prendre l'ascenseur, écouter les secours et s'attendre à des répliques.</li>
+      </ul>
+      <p>En France, les Antilles sont dans la zone où le risque sismique est le plus fort. Il existe aussi dans les Alpes et les Pyrénées. À l'école, des exercices préparent les élèves.</p>
+      <p>Pour une tempête, par exemple, Météo-France utilise des cartes de <strong>vigilance</strong> : vert, jaune, orange, rouge. Le rouge demande une prudence absolue. Aux Antilles et à La Réunion, une couleur s'ajoute pour les cyclones les plus dangereux : le violet. Chacun doit alors rester à l'abri.</p>
+      <h4>Les ressources du sous-sol</h4>
+      <p>Une <strong>ressource naturelle</strong> est une richesse de la nature utilisée par les humains.</p>
+      <table><tr><th>Ressource</th><th>Utilisation</th></tr>
+        <tr><td>Argile</td><td>Briques, tuiles, poterie</td></tr>
+        <tr><td>Calcaire</td><td>Pierres de construction, ciment</td></tr>
+        <tr><td>Sable</td><td>Béton, verre</td></tr>
+        <tr><td>Granite</td><td>Pavés, bâtiments</td></tr>
+        <tr><td>Chaleur du sous-sol, la <strong>géothermie</strong></td><td>Chauffage, électricité dans certaines régions volcaniques</td></tr>
+      </table>
+      <p>Extraire ces matériaux peut abîmer des paysages et des milieux. Il faut donc éviter le gaspillage.</p>
+      <div class="regle">Le piège : un volcan n'est pas une montagne qui brûle. La « fumée » est surtout un mélange de gaz et de cendres, et la lave est de la roche fondue.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Classer un phénomène : interne ou externe.</li><li>Expliquer un risque naturel et donner des mesures de prévention.</li><li>Associer une ressource à son utilisation.</li></ul>`},
+    {id: "ecosystemes", title: "Les écosystèmes et les chaînes alimentaires", content: `
+      <h4>Qu'est-ce qu'un écosystème ?</h4>
+      <p>Un <strong>écosystème</strong> est formé d'un <strong>milieu de vie</strong>, des <strong>êtres vivants</strong> qui l'occupent et de toutes leurs <strong>relations</strong>. Une mare, une forêt, une haie ou une dune sont des écosystèmes.</p>
+      <div class="exemple"><strong>La mare</strong><br>Milieu : eau, vase, lumière, température.<br>Êtres vivants : algues, nénuphars, têtards, libellules, grenouilles, hérons, bactéries.<br>Relations : le héron mange la grenouille ; la grenouille pond dans l'eau.</div>
+      <h4>Le milieu influence la répartition</h4>
+      <p>Les conditions non vivantes du milieu sont la lumière, la température, l'humidité, le vent et le type de sol. Elles expliquent en partie où vivent les espèces.</p>
+      <table><tr><th>Mesure</th><th>Pied d'un mur au soleil</th><th>Sous une haie</th></tr>
+        <tr><td>Température</td><td>27 °C</td><td>19 °C</td></tr>
+        <tr><td>Sol</td><td>Sec</td><td>Humide</td></tr>
+        <tr><td>Cloportes trouvés</td><td>1</td><td>14</td></tr>
+      </table>
+      <p>Dans cet exemple, les cloportes sont plus nombreux là où il fait frais et humide. Pour savoir quelle condition compte le plus, on fait une expérience en changeant un seul facteur.</p>
+      <h4>Les relations entre espèces</h4>
+      <ul>
+        <li><strong>Prédation</strong> : un animal, le prédateur, mange une proie. Le renard mange un campagnol.</li>
+        <li><strong>Coopération</strong> : deux espèces s'apportent un avantage. L'abeille prend du nectar et transporte du pollen.</li>
+        <li><strong>Parasitisme</strong> : une espèce vit aux dépens d'une autre. La tique se nourrit du sang d'un animal.</li>
+        <li><strong>Compétition</strong> : des êtres vivants ont besoin de la même chose. Deux arbres proches cherchent la lumière.</li>
+      </ul>
+      <h4>La chaîne alimentaire</h4>
+      <p>La flèche veut dire « <strong>est mangé par</strong> » :</p>
+      <p><strong>feuille de chêne → chenille → mésange → épervier</strong></p>
+      <ul>
+        <li>Le végétal vert est le <strong>producteur</strong>. Il fabrique sa matière avec de la lumière, de l'eau, du dioxyde de carbone et des sels minéraux.</li>
+        <li>Les animaux sont des <strong>consommateurs</strong>. Ils fabriquent leur matière à partir de leur nourriture.</li>
+        <li>Les <strong>décomposeurs</strong>, comme des champignons et des bactéries, transforment les restes. Des sels minéraux retournent dans le sol.</li>
+      </ul>
+      <p>Plusieurs chaînes reliées forment un <strong>réseau alimentaire</strong>.</p>
+      <h4>De quoi une plante verte a-t-elle besoin ?</h4>
+      <table><tr><th>Pot</th><th>Lumière</th><th>Eau</th><th>Résultat après deux semaines</th></tr>
+        <tr><td>A (témoin)</td><td>oui</td><td>oui</td><td>Plante verte qui grandit</td></tr>
+        <tr><td>B</td><td>non</td><td>oui</td><td>Plante pâle et fragile</td></tr>
+        <tr><td>C</td><td>oui</td><td>non</td><td>Plante fanée</td></tr>
+      </table>
+      <p>On compare toujours au <strong>témoin</strong>. A et B montrent le rôle de la lumière. A et C montrent le rôle de l'eau.</p>
+      <h4>Et si une espèce disparaît ?</h4>
+      <p>Dans notre exemple, s'il y a beaucoup moins de mésanges, les chenilles peuvent devenir plus nombreuses et manger davantage de feuilles. L'épervier perd une partie de sa nourriture. Mais un vrai réseau est plus compliqué : l'épervier mange aussi d'autres oiseaux.</p>
+      <div class="regle">Attention au sens des flèches : on écrit herbe → lapin → renard. La flèche va de celui qui est mangé vers celui qui mange. Une chaîne commence en général par un végétal.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Décrire un écosystème.</li><li>Relier la présence d'une espèce aux conditions du milieu.</li><li>Écrire une chaîne alimentaire.</li><li>Interpréter une expérience sur les besoins des végétaux.</li></ul>`},
+    {id: "actions-humaines", title: "Les changements dans un écosystème", content: `
+      <h4>Au fil des saisons</h4>
+      <p>Le <strong>peuplement</strong> d'un milieu est l'ensemble des êtres vivants que l'on y trouve. Il change au cours de l'année, avec la température, la durée du jour et la nourriture disponible.</p>
+      <table><tr><th>Stratégie en hiver</th><th>Exemples</th></tr>
+        <tr><td><strong>Migrer</strong> : partir vers un lieu plus favorable</td><td>Hirondelle, cigogne</td></tr>
+        <tr><td><strong>Hiberner</strong> : vivre au ralenti, avec une température du corps très basse</td><td>Marmotte, hérisson</td></tr>
+        <tr><td>Rester actif</td><td>Mésange, renard, écureuil avec ses réserves</td></tr>
+        <tr><td>Passer l'hiver sous une autre forme</td><td>Œufs, larves ou chrysalides d'insectes</td></tr>
+        <tr><td>Chez les plantes</td><td>Perte des feuilles, bourgeons, graines, bulbes</td></tr>
+      </table>
+      <h4>Une perturbation naturelle</h4>
+      <p>Une tempête, un incendie, une inondation ou une éruption peut détruire une partie d'un milieu. L'écosystème peut ensuite évoluer.</p>
+      <div class="exemple">Une tempête fait tomber de grands arbres. Plus de lumière arrive au sol → des herbes et des fleurs poussent → des insectes viennent → de jeunes arbres grandissent. Le bois mort abrite aussi des insectes et des champignons. Il faut souvent des dizaines d'années pour retrouver une grande forêt.</div>
+      <h4>Les actions humaines</h4>
+      <table><tr><th>Conséquences négatives</th><th>Conséquences positives</th></tr>
+        <tr><td>Détruire une haie : moins d'abris et de nourriture</td><td>Planter une haie d'espèces locales</td></tr>
+        <tr><td>Jeter des déchets : animaux blessés, eau polluée</td><td>Nettoyer et trier, et surtout éviter de jeter</td></tr>
+        <tr><td>Utiliser certains pesticides : insectes utiles touchés</td><td>Réduire les produits, favoriser les prédateurs naturels</td></tr>
+        <tr><td>Goudronner un sol : l'eau ne s'infiltre plus</td><td>Recréer un sol perméable et un jardin</td></tr>
+        <tr><td>Introduire une espèce envahissante</td><td>Surveiller et ne pas relâcher d'animaux exotiques</td></tr>
+        <tr><td>Trop pêcher ou trop chasser</td><td>Créer des réserves, fixer des règles</td></tr>
+      </table>
+      <p>Une même action peut avoir plusieurs effets. Un barrage produit de l'électricité, mais il peut gêner la circulation des poissons. On peut alors construire une <strong>passe à poissons</strong>.</p>
       <h4>La biodiversité</h4>
+      <p>La <strong>biodiversité</strong> est la variété des êtres vivants et des milieux. Un milieu riche en espèces offre de nombreux liens. Nous en avons besoin : les plantes nous nourrissent, des insectes pollinisent les cultures et les forêts protègent les sols.</p>
+      <h4>Enquêter près de l'école</h4>
+      <p>1. Je choisis deux petites zones de même taille, comme une pelouse rase et une bande d'herbes hautes. 2. Je compte les espèces pendant la même durée. 3. Je note la date et la météo. 4. Je compare. 5. Je propose une action.</p>
+      <div class="exemple">Dans 1 m² de pelouse rase, je compte 4 espèces. Dans 1 m² d'herbes hautes, j'en compte 11. La différence est 11 - 4 = 7 espèces. Pour être plus sûr, je recommence à plusieurs endroits.</div>
+      <h4>Agir avec la classe</h4>
       <ul>
-        <li>La biodiversité désigne la diversité des espèces vivantes, de leurs milieux et de leurs gènes.</li>
-        <li>La France métropolitaine compte ≈ 40 000 espèces animales et ≈ 7 500 espèces végétales.</li>
-        <li>Menaces : destruction des habitats, pesticides, pollution, espèces invasives, changement climatique.</li>
+        <li>Laisser un coin d'herbes hautes et planter des fleurs locales.</li>
+        <li>Installer un abri à insectes bien conçu ou un nichoir.</li>
+        <li>Fabriquer un compost.</li>
+        <li>Demander à la commune de protéger un vieil arbre.</li>
+        <li>Observer sans arracher ni déranger.</li>
       </ul>
-      <div class="regle">🔑 Un écosystème en bonne santé est résilient : si une espèce disparaît, d'autres peuvent compenser. Mais si trop d'espèces s'effondrent, c'est tout l'écosystème qui s'écroule.</div>`},
-    {id: "electricite", title: "Électricité, circuits et énergie", content: `
-      <h4>Le circuit électrique simple</h4>
-      <ul>
-        <li>Un circuit électrique doit être <strong>fermé</strong> (sans interruption) pour que le courant circule.</li>
-        <li>Composants d'un circuit : <strong>générateur</strong> (pile, batterie, panneau solaire) → <strong>conducteurs</strong> (fils) → <strong>récepteur</strong> (lampe, moteur, buzzer) → <strong>interrupteur</strong> (ouvre ou ferme le circuit).</li>
-        <li><strong>Court-circuit</strong> : le courant passe sans traverser de récepteur → danger (surchauffe, incendie). À éviter absolument.</li>
-      </ul>
-      <h4>Circuits en série et en dérivation</h4>
-      <table><tr><th>Type</th><th>Comment</th><th>Conséquence</th></tr>
-        <tr><td>En série</td><td>Composants branchés à la suite</td><td>Si une lampe grille → tout s'éteint. Toutes les lampes ont la même intensité.</td></tr>
-        <tr><td>En dérivation (parallèle)</td><td>Plusieurs branches indépendantes</td><td>Si une lampe grille → les autres restent allumées. Chaque branche est indépendante.</td></tr>
-      </table>
-      <h4>Conducteurs et isolants électriques</h4>
-      <ul>
-        <li><strong>Conducteurs</strong> : laissent circuler le courant électrique. Ex : cuivre, aluminium, fer, eau salée, graphite.</li>
-        <li><strong>Isolants</strong> : bloquent le courant. Ex : plastique, caoutchouc, verre, bois sec, air.</li>
-        <li>Les fils électriques sont en cuivre (conducteur) entouré de plastique (isolant, pour protéger).</li>
-      </ul>
-      <h4>La sécurité électrique</h4>
-      <ul>
-        <li>Ne jamais toucher une prise ou un fil dénudé les mains mouillées.</li>
-        <li>Ne rien introduire dans une prise.</li>
-        <li>Débrancher les appareils avant de les réparer.</li>
-        <li>Les fusibles et disjoncteurs protègent les circuits de la surcharge.</li>
-      </ul>
-      <h4>Les sources d'énergie électrique</h4>
-      <table><tr><th>Source</th><th>Principe</th><th>Renouvelable ?</th></tr>
-        <tr><td>Éolienne</td><td>Vent → turbine → alternateur</td><td>Oui</td></tr>
-        <tr><td>Solaire photovoltaïque</td><td>Lumière solaire → cellules → courant</td><td>Oui</td></tr>
-        <tr><td>Hydraulique</td><td>Chute d'eau → turbine</td><td>Oui</td></tr>
-        <tr><td>Nucléaire</td><td>Fission de l'uranium → chaleur → vapeur → turbine</td><td>Non (uranium fini)</td></tr>
-        <tr><td>Thermique (fossile)</td><td>Combustion charbon/gaz/pétrole → chaleur → turbine</td><td>Non + polluant</td></tr>
-      </table>
-      <div class="regle">🔑 En France, l'électricité provient à ≈ 70 % du nucléaire, ≈ 13 % de l'hydraulique et ≈ 10 % de l'éolien. La transition énergétique vise à développer massivement les énergies renouvelables d'ici 2050.</div>`}
+      <p>On mesure avant et après l'action. Ainsi, on sait si elle est vraiment utile.</p>
+      <div class="regle">Le piège : l'être humain n'est pas « en dehors » de la nature. Il fait partie des écosystèmes et il en dépend. Ses actions peuvent abîmer un milieu, mais aussi le protéger ou le restaurer.</div>
+      <h4>Ce que tu dois savoir faire</h4>
+      <ul><li>Expliquer un changement lié aux saisons.</li><li>Décrire les effets d'une perturbation naturelle.</li><li>Donner une action humaine positive et une négative avec leurs effets.</li><li>Proposer un projet et mesurer son résultat.</li></ul>`}
   ],
   periods: [
-    {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["corps"]},
-    {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["matiere"]},
-    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["vivant"]},
-    {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["electricite"]},
-    {"id":"p5","label":"Période 5 — révision","dates":"Mai–Juin","themeIds":["corps","matiere","vivant","electricite"]}
+    {"id":"p1","label":"Période 1","dates":"Sep–Oct","themeIds":["materiaux","etats-eau","masse-volume","melanges"]},
+    {"id":"p2","label":"Période 2","dates":"Nov–Déc","themeIds":["nutrition","ombres","systeme-solaire","meteo-climat"]},
+    {"id":"p3","label":"Période 3","dates":"Jan–Fév","themeIds":["mouvement","energie","circuits","terre-active"]},
+    {"id":"p4","label":"Période 4","dates":"Mar–Avr","themeIds":["objets-techniques","conception","signaux-programmation","organisation-classification"]},
+    {"id":"p5","label":"Période 5","dates":"Mai–Juin","themeIds":["cycles-vie","puberte","ecosystemes","actions-humaines"]},
+    {"id":"annee","label":"Révision de l'année","dates":"Tout le programme","themeIds":["materiaux","etats-eau","masse-volume","melanges","mouvement","energie","circuits","objets-techniques","conception","signaux-programmation","organisation-classification","cycles-vie","puberte","nutrition","ombres","systeme-solaire","meteo-climat","terre-active","ecosystemes","actions-humaines"]}
   ]
 };
