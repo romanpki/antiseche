@@ -101,6 +101,7 @@ function barreClasses(ecole){
 function showScreen(name){
   document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
   document.getElementById(name).classList.add('active');
+  document.body.classList.toggle('accueil',name==='hub'); // bouton « Buy me a coffee » sur l'accueil seulement
   if(name==='history') renderHistory();
   window.scrollTo(0,0);
 }

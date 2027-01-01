@@ -98,9 +98,10 @@ function showCours(subId){
   document.getElementById('cours-body').innerHTML=
     `<p class="cours-aide">Touche un chapitre pour l'ouvrir. En bas de chaque chapitre, tu peux lancer un QCM ou des questions sur ce chapitre.</p>`+
     data.themes.map(t=>`
-    <details class="theme-section">
+    <details class="theme-section" ontoggle="if(this.open) assistantCours('${subId}','${t.id}',this.querySelector('.cours-assist'))">
       <summary class="theme-title ${data.themeClass}">${t.title}</summary>
       <div class="cours-content">${coursIllustre(subId,t)}
+        <div class="cours-assist"></div>
         <div class="cours-quiz">
           <button type="button" class="btn-period-qcm" style="background:${sc}" onclick="generateQuiz('${subId}','qcm','theme:${t.id}')">🎯 QCM sur ce chapitre</button>
           <button type="button" class="btn-period-open" style="border-color:${sc};color:${sc}" onclick="generateQuiz('${subId}','open','theme:${t.id}')">✏️ Questions sur ce chapitre</button>
