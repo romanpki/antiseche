@@ -21,7 +21,7 @@ L'accueil propose une entrée par classe, du CE2 à la 3e. Liens directs à mett
 
 Les leçons du cahier ont des questions fixes, générées à partir des photos du cours : `data/college/<niveau>/<matiere>.js`, une entrée `LECONS.push({...})` par leçon. Types de questions : `qcm` (choix, bonne, explication), `vf` (vrai, attendu), `trous` (question avec `___`, reponses, explication ; plusieurs graphies acceptées avec `|`), `ouverte` (attendu, notions). Les questions écrites sont corrigées par Claude si une clé ou un code famille est saisi, sinon l'élève compare à la réponse idéale et s'auto-évalue. Les erreurs sont gardées par leçon dans le navigateur.
 
-Au primaire, une leçon a `niveau` (« CM1 »), `matiere` (`histoire`, `maths`…) et, au choix, `chapitre` : elle apparaît sur la carte de la matière et dans le chapitre du cours. Exemple : `data/cm1/lecons-histoire.js`. Une question peut montrer un dessin sans sa légende avec `dessin`. Les dessins sont dans `data/cm1/illustrations-histoire.js`, hors du texte des cours.
+Au primaire, une leçon a `niveau` (« CM1 »), `matiere` (`histoire`, `maths`…) et, au choix, `chapitre` : elle apparaît sur la carte de la matière et dans le chapitre du cours. Exemple : `data/cm1/lecons-histoire.js`. Une question peut montrer un dessin sans sa légende avec `dessin`. Les dessins sont dans `data/<classe>/illustrations-<matière>.js`, hors du texte des cours ; la boîte à outils et le format sont décrits dans `data/illustrations-outils.js`. Fond de carte : Natural Earth (domaine public).
 
 ## Primaire : ajouter une matière
 
