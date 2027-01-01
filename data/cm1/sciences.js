@@ -620,7 +620,7 @@ COURS["sciences-cm1"] = {
       </ul>
       <h4>Deux sortes de mémoire</h4>
       <table><tr><th></th><th>Mémoire à court terme</th><th>Mémoire à long terme</th></tr>
-        <tr><td>Durée</td><td>Quelques secondes</td><td>Des jours, des années, parfois toute la vie</td></tr>
+        <tr><td>Durée</td><td>Moins d'une minute, en général</td><td>Des jours, des années, parfois toute la vie</td></tr>
         <tr><td>Quantité</td><td>Peu d'éléments à la fois</td><td>Très grande</td></tr>
         <tr><td>Exemple</td><td>Retenir un numéro juste le temps de l'écrire</td><td>Savoir faire du vélo, réciter les tables</td></tr>
       </table>
