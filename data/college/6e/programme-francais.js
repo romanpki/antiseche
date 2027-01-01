@@ -193,7 +193,7 @@ COURS["francais-6e"] = {
       <tr><td>re-, ré-</td><td>de nouveau</td><td>refaire, réécrire</td></tr>
       <tr><td>pré-</td><td>avant</td><td>préhistoire</td></tr>
       <tr><td>-able, -ible</td><td>qu'on peut</td><td>lavable, visible</td></tr>
-      <tr><td>-eur, -ier</td><td>celui qui fait</td><td>nageur, boulanger, pâtissier</td></tr>
+      <tr><td>-eur, -er, -ier</td><td>celui qui fait</td><td>nageur, boulanger, pâtissier</td></tr>
       <tr><td>-ette, -on</td><td>petit</td><td>maisonnette, ourson</td></tr>
       <tr><td>-ment</td><td>adverbe de manière</td><td>lentement</td></tr></table>
       <h4>Le sens des mots</h4>
@@ -369,7 +369,7 @@ COURS["francais-6e"] = {
       <ul>
         <li><em>Robinson Crusoé</em> (1719), de Daniel <strong>Defoe</strong> : un naufragé survit seul sur une île déserte pendant des années ; il y rencontre Vendredi.</li>
         <li><em>L'Île au trésor</em> (1883), de Robert Louis <strong>Stevenson</strong> : le jeune <strong>Jim Hawkins</strong> part à la recherche du trésor du capitaine Flint, face au pirate <strong>Long John Silver</strong>.</li>
-        <li><em>Le Tour du monde en quatre-vingts jours</em> (1872), de Jules <strong>Verne</strong> : <strong>Phileas Fogg</strong> et son domestique Passepartout parient de faire le tour du monde en 80 jours.</li>
+        <li><em>Le Tour du monde en quatre-vingts jours</em> (1872), de Jules <strong>Verne</strong> : <strong>Phileas Fogg</strong> parie avec les membres de son club qu'il fera le tour du monde en 80 jours. Son domestique Passepartout l'accompagne.</li>
         <li><em>Vingt mille lieues sous les mers</em> (1870), de Jules Verne : à bord du sous-marin <em>Nautilus</em> du <strong>capitaine Nemo</strong>.</li>
       </ul>
       <h4>Les outils pour analyser le récit</h4>
@@ -385,7 +385,7 @@ COURS["francais-6e"] = {
     `},
     {id: "monstres", title: "Rencontrer des monstres : l'autre et soi", content: `
       <h4>Qu'est-ce qu'un monstre ?</h4>
-      <p>Le mot vient du latin <em>monstrum</em> : un prodige, un signe qu'on montre. Un monstre est une créature hors norme : par sa <strong>taille</strong> (géant, ogre), son <strong>corps</strong> mélangé (moitié homme, moitié animal), sa <strong>force</strong>, sa <strong>cruauté</strong>. Mais certains monstres ont une <strong>part d'humanité</strong> : ils souffrent, ils aiment, ils sont rejetés. Cette entrée remplace l'ancienne entrée « le monstre, aux limites de l'humain ».</p>
+      <p>Le mot vient du latin <em>monstrum</em> : un prodige, un signe qu'on montre. Un monstre est une créature hors norme : par sa <strong>taille</strong> (géant, ogre), son <strong>corps</strong> mélangé (moitié homme, moitié animal), sa <strong>force</strong>, sa <strong>cruauté</strong>. Mais certains monstres ont une <strong>part d'humanité</strong> : ils souffrent, ils aiment, ils sont rejetés.</p>
       <h4>Les monstres de la mythologie</h4>
       <ul>
         <li>Le <strong>Cyclope Polyphème</strong> (<em>Odyssée</em>, chant IX) : géant à un seul œil, fils de Poséidon, il enferme Ulysse et ses compagnons dans sa grotte et en dévore plusieurs. Ulysse lui dit s'appeler « <strong>Personne</strong> », l'enivre, puis l'aveugle avec un pieu. Quand les autres Cyclopes demandent qui l'attaque, il répond « Personne ». Les Grecs s'échappent accrochés sous le ventre des moutons.</li>

@@ -65,7 +65,7 @@ COURS["maths-6e"] = {
       </ul>
       <h4>La division euclidienne</h4>
       <p>Diviser 157 par 12 : 157 = 12 × 13 + 1. Le <strong>dividende</strong> est 157, le <strong>diviseur</strong> 12, le <strong>quotient</strong> 13 et le <strong>reste</strong> 1. Le reste est toujours <strong>plus petit que le diviseur</strong>.</p>
-      <p>Si le reste vaut 0, on dit que 157 est un <strong>multiple</strong> du diviseur, et le diviseur est un <strong>diviseur</strong> de ce nombre. Exemple : 36 = 4 × 9, donc 36 est un multiple de 4 et 4 est un diviseur de 36.</p>
+      <p>Si le reste vaut 0, le dividende est un <strong>multiple</strong> du diviseur, et ce nombre est un <strong>diviseur</strong> du dividende. Exemple : 36 = 4 × 9, donc 36 est un multiple de 4 et 4 est un diviseur de 36.</p>
       <p>Critères de divisibilité : un nombre est divisible par <strong>2</strong> s'il se termine par 0, 2, 4, 6 ou 8 ; par <strong>5</strong> s'il se termine par 0 ou 5 ; par <strong>10</strong> s'il se termine par 0.</p>
       <h4>La division décimale</h4>
       <p><strong>Exemple résolu</strong> : 4 amis se partagent 27,80 €. Combien chacun reçoit-il ?</p>
@@ -435,7 +435,7 @@ COURS["maths-6e"] = {
       <tr><td>rectangle</td><td>2 (les médiatrices des côtés)</td></tr>
       <tr><td>losange</td><td>2 (les diagonales)</td></tr>
       <tr><td>carré</td><td>4</td></tr>
-      <tr><td>cercle</td><td>une infinité (tous les diamètres)</td></tr>
+      <tr><td>cercle</td><td>une infinité (toutes les droites qui passent par le centre)</td></tr>
       <tr><td>segment</td><td>2 (sa médiatrice et la droite qui le porte)</td></tr></table>
       <p>Piège : les diagonales d'un rectangle ne sont <strong>pas</strong> des axes de symétrie.</p>
       <h4>Les solides</h4>

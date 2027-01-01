@@ -85,3 +85,19 @@ function dessinSeul(id){
   for(const m of Object.values(ILLUSTRATIONS)) for(const l of Object.values(m)){const f=l.find(x=>x.id===id);if(f) return f.quiz||f.svg;}
   return '';
 }
+
+// Les dessins d'une matière sont chargés à l'ouverture de son cours (un fichier absent laisse le cours sans dessin).
+const _illusChargees={};
+function chargerIllustrations(subId){
+  if(ILLUSTRATIONS[subId]) return Promise.resolve(false);
+  const [mat,classe='cm2']=subId.split('-');
+  const dossier=/^c[em]\d$/.test(classe)?classe:'college/'+classe;
+  const version=((document.querySelector('script[src*="illustrations-outils"]')||{}).src||'').split('?')[1]||'';
+  return _illusChargees[subId]||=new Promise(ok=>{
+    const s=document.createElement('script');
+    s.src=`data/${dossier}/illustrations-${mat}.js?${version}`;
+    s.onload=()=>ok(!!ILLUSTRATIONS[subId]);
+    s.onerror=()=>{delete _illusChargees[subId];ok(false);};
+    document.head.append(s);
+  });
+}

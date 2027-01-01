@@ -100,7 +100,7 @@ function showCours(subId){
     data.themes.map(t=>`
     <details class="theme-section" ontoggle="if(this.open) assistantCours('${subId}','${t.id}',this.querySelector('.cours-assist'))">
       <summary class="theme-title ${data.themeClass}">${t.title}</summary>
-      <div class="cours-content">${coursIllustre(subId,t)}
+      <div class="cours-content"><div class="cours-texte" data-theme="${t.id}">${coursIllustre(subId,t)}</div>
         <div class="cours-assist"></div>
         <div class="cours-quiz">
           <button type="button" class="btn-period-qcm" style="background:${sc}" onclick="generateQuiz('${subId}','qcm','theme:${t.id}')">🎯 QCM sur ce chapitre</button>
@@ -110,6 +110,11 @@ function showCours(subId){
       </div>
     </details>`).join('');
   showScreen('cours');
+  chargerIllustrations(subId).then(nouveau=>{
+    if(!nouveau||currentSubject!==subId) return;
+    document.querySelectorAll('#cours-body .cours-texte').forEach(d=>{
+      const t=data.themes.find(x=>x.id===d.dataset.theme); if(t) d.innerHTML=coursIllustre(subId,t);});
+  });
 }
 
 // ════════════════════════════════════════════════════════════════
