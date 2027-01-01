@@ -71,7 +71,7 @@ const Suivi=(function(){
     const s=stats(p.id);
     const sc=v=>v===null?'':v>=80?'sv-bon':v>=50?'sv-moyen':'sv-faible';
     const puces=o=>Object.entries(o).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`<span class="sv-puce">${esc(k)} <b>(${n})</b></span>`).join('');
-    const matiereCollege=m=>(typeof MATIERES_COLLEGE!=='undefined'&&MATIERES_COLLEGE[m])?MATIERES_COLLEGE[m].label:m;
+    const matiereCollege=m=>typeof metaMatiere!=='undefined'?metaMatiere(m).label:m;
     const erreurs=s.erreurs.map(e=>`
       <div class="sv-bloc">
         <div class="sv-bloc-titre">${esc(matiereCollege(e.matiere))} ${esc(e.niveau)} · ${esc(e.titre)} <span class="sv-nb">${e.questions.length} question${e.questions.length>1?'s':''}</span></div>
@@ -92,7 +92,7 @@ const Suivi=(function(){
       ${Object.keys(s.matieres).length?`<div class="sv-section">Matières travaillées (30 jours)</div><div class="sv-puces" data-k="matieres">${puces(s.matieres)}</div>
       <div class="sv-section">Leçons et périodes</div><div class="sv-puces" data-k="lecons">${puces(s.lecons)}</div>`:''}
       ${s.total||erreurs?`<div class="sv-section">À retravailler</div>${rien?'<p class="sv-vide">Rien de particulier : bravo !</p>':''}`:''}
-      ${erreurs?`<div class="sv-sous" data-k="erreurs">Collège : questions en erreur</div>${erreurs}`:''}
+      ${erreurs?`<div class="sv-sous" data-k="erreurs">Leçons du cahier : questions en erreur</div>${erreurs}`:''}
       ${faibles?`<div class="sv-sous">Primaire : scores faibles (${DERNIERES} dernières sessions)</div><ul class="sv-liste" data-k="faibles">${faibles}</ul>`:''}
       ${rates?`<div class="sv-sous">Primaire : questions ratées récemment</div><ul class="sv-liste" data-k="rates">${rates}</ul>`:''}
     </div>`;

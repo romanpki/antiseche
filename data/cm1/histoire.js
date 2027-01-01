@@ -20,7 +20,7 @@ COURS["histoire-cm1"] = {
       <div class="exemple">Combien de temps dure le Moyen Âge ? 1492 - 476 = 1 016 ans, soit un peu plus de dix siècles.</div>
       <h4>Les grandes périodes de l'histoire</h4>
       <table><tr><th>Période</th><th>Début</th><th>Fin</th></tr>
-        <tr><td>Préhistoire</td><td>Premiers humains</td><td>Invention de l'écriture (vers 3300 avant J.-C.)</td></tr>
+        <tr><td>Préhistoire</td><td>Premiers humains</td><td>Invention de l'écriture (entre 3500 et 3300 avant J.-C.)</td></tr>
         <tr><td>Antiquité</td><td>Invention de l'écriture</td><td>476</td></tr>
         <tr><td>Moyen Âge</td><td>476</td><td>1492</td></tr>
         <tr><td>Temps modernes</td><td>1492</td><td>1789</td></tr>

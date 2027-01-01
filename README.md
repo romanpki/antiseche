@@ -8,7 +8,7 @@ Site de révisions pour le primaire (CE2, CM1, CM2) et le collège : cours, QCM 
 - `css/base.css` : les styles communs. Un module qui a besoin de styles ajoute son propre fichier `css/<module>.css`.
 - `js/core.js` : configuration (modèles, adresse du Worker), appel à Claude (`callClaude`, `claudeText`), stockage (`Store`), navigation, et les événements `App.on('question' | 'feedback' | 'ready', fn)` auxquels les modules s'accrochent.
 - `js/primaire.js`, `js/college.js`, `js/historique.js` : les trois parties de l'application ; `js/app.js` démarre le tout (chargé en dernier).
-- `js/photo.js` (+ `css/photo.css`) : « 📷 Nouvelle leçon » sur l'écran Collège, pour créer une leçon à partir de photos du cahier (voir plus bas).
+- `js/photo.js` (+ `css/photo.css`) : « 📷 Nouvelle leçon » sur les écrans Primaire et Collège (CE2 à 3e), pour créer une leçon à partir de photos du cahier (voir plus bas).
 - Les scripts et styles sont appelés avec `?v=AAAAMMJJ` : changer ce numéro à chaque mise en ligne pour que Safari ne garde pas une ancienne version en cache.
 - `data/<niveau>/<matiere>.js` : le contenu des cours, un fichier par niveau et par matière. Chaque fichier ajoute une entrée à l'objet `COURS` (thèmes, périodes).
 - Modèles Claude utilisés : constantes `MODEL_GENERATION` et `MODEL_CORRECTION` en tête de `js/core.js`.
@@ -19,7 +19,9 @@ L'accueil propose une entrée par classe, du CE2 à la 3e. Liens directs à mett
 
 ## Collège : ajouter une leçon
 
-Les leçons du collège ont des questions fixes, générées à partir des photos du cours : `data/college/<niveau>/<matiere>.js`, une entrée `LECONS.push({...})` par leçon. Types de questions : `qcm` (choix, bonne, explication), `vf` (vrai, attendu), `trous` (question avec `___`, reponses, explication ; plusieurs graphies acceptées avec `|`), `ouverte` (attendu, notions). Les questions écrites sont corrigées par Claude si une clé ou un code famille est saisi, sinon l'élève compare à la réponse idéale et s'auto-évalue. Les erreurs sont gardées par leçon dans le navigateur.
+Les leçons du cahier ont des questions fixes, générées à partir des photos du cours : `data/college/<niveau>/<matiere>.js`, une entrée `LECONS.push({...})` par leçon. Types de questions : `qcm` (choix, bonne, explication), `vf` (vrai, attendu), `trous` (question avec `___`, reponses, explication ; plusieurs graphies acceptées avec `|`), `ouverte` (attendu, notions). Les questions écrites sont corrigées par Claude si une clé ou un code famille est saisi, sinon l'élève compare à la réponse idéale et s'auto-évalue. Les erreurs sont gardées par leçon dans le navigateur.
+
+Au primaire, une leçon a `niveau` (« CM1 »), `matiere` (`histoire`, `maths`…) et, au choix, `chapitre` : elle apparaît sur la carte de la matière et dans le chapitre du cours. Exemple : `data/cm1/lecons-histoire.js`. Une question peut montrer un dessin sans sa légende avec `dessin`. Les dessins sont dans `data/cm1/illustrations-histoire.js`, hors du texte des cours.
 
 ## Primaire : ajouter une matière
 
@@ -44,7 +46,7 @@ Le Worker n'accepte que les modèles listés dans `ALLOWED_MODELS` et plafonne `
 
 ### Leçons créées depuis une photo
 
-Sur l'écran Collège, « 📷 Nouvelle leçon » (visible avec une clé ou un code) : l'enfant choisit la matière, le niveau et 1 à 4 photos de son cahier. Les photos sont réduites dans le navigateur (1 600 px, JPEG), envoyées une seule fois à Claude, puis oubliées. La leçon obtenue est marquée « à vérifier » et peut être supprimée (🗑).
+Sur les écrans Primaire et Collège, « 📷 Nouvelle leçon » (visible avec une clé ou un code) : l'enfant choisit la matière, le niveau et 1 à 10 photos de son cahier. Les photos sont réduites dans le navigateur (1 600 px, JPEG), envoyées une seule fois à Claude, puis oubliées. La leçon obtenue est marquée « à vérifier » et peut être supprimée (🗑).
 
 - Code famille : les leçons sont communes à toute la famille, gardées dans le Worker (stockage KV, voir ci-dessous) avec une copie sur l'appareil. Elles ne vont jamais dans ce dépôt public.
 - Clé personnelle : les leçons restent dans le navigateur de l'appareil.
