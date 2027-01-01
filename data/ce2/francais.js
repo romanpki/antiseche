@@ -532,7 +532,7 @@ COURS["francais-ce2"] = {
       <ul>
         <li>Il faut un lien de sens. <em>Merci</em> n'est pas de la famille de <em>mer</em>.</li>
         <li>Le début d'un mot n'est pas toujours un préfixe : dans <em>image</em>, « im » n'est pas un préfixe.</li>
-        <li>Un suffixe ressemble parfois à une fin de mot ordinaire : une <em>chaussette</em> n'est pas une petite chaussure.</li>
+        <li>Le sens d'un mot peut changer avec le temps : <em>chaussette</em> vient de <em>chausse</em>, mais une chaussette n'est pas une petite chaussure.</li>
       </ul>
       <h4>Ce que tu dois savoir faire</h4>
       <ul>

@@ -22,7 +22,7 @@ function renderHistory(){
           <span class="mini-badge" style="background:var(--${sub.color}-color)">${sub.level}</span>
         </div>
         <div class="history-info">
-          <h4>${sub.shortLabel} ${sub.level} · ${h.mode==='qcm'?'QCM':h.mode==='lecon'?'Leçon':'Questions ouvertes'}${h.period?' · '+h.period:''}</h4>
+          <h4>${sub.shortLabel} ${sub.level} · ${h.mode==='qcm'?'QCM':h.mode==='brevet'?'Brevet':h.mode==='lecon'?'Leçon':'Questions ouvertes'}${h.period?' · '+h.period:''}</h4>
           <p>${h.date}</p>
         </div>
         <div class="history-score ${sc(h.pct)}">${h.score}/${h.total}</div>

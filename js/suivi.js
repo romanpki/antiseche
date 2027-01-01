@@ -9,7 +9,7 @@ const Suivi=(function(){
   const RATES_MAX=8;
 
   function libelle(h){
-    if(h.mode==='lecon') return {matiere:`${h.label||'Collège'} ${h.level||''}`.trim(),lecon:h.period||''};
+    if(h.mode==='lecon'||h.mode==='brevet') return {matiere:`${h.label||'Collège'} ${h.level||''}`.trim(),lecon:h.period||''};
     const c=COURS[h.subject];
     return {matiere:c?`${c.shortLabel} ${c.level}`:String(h.subject||''),lecon:h.period||''};
   }
@@ -33,7 +33,7 @@ const Suivi=(function(){
 
     // Primaire : matières / périodes dont les dernières sessions sont faibles
     const groupes={};
-    hist.filter(h=>h.mode!=='lecon').sort((a,b)=>b.id-a.id).forEach(h=>{
+    hist.filter(h=>h.mode!=='lecon'&&h.mode!=='brevet').sort((a,b)=>b.id-a.id).forEach(h=>{
       const l=libelle(h), k=l.lecon?`${l.matiere} · ${l.lecon}`:l.matiere;
       (groupes[k]=groupes[k]||[]).push(h);
     });
@@ -42,7 +42,7 @@ const Suivi=(function(){
 
     // Primaire : questions ratées récentes (30 jours, sans doublon)
     const vus=new Set(), rates=[];
-    h30.filter(h=>h.mode!=='lecon').sort((a,b)=>b.id-a.id).forEach(h=>{
+    h30.filter(h=>h.mode!=='lecon'&&h.mode!=='brevet').sort((a,b)=>b.id-a.id).forEach(h=>{
       (h.rates||[]).forEach(q=>{
         if(rates.length>=RATES_MAX||vus.has(q)) return;
         vus.add(q); rates.push({q,matiere:libelle(h).matiere});

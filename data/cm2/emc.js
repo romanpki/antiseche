@@ -115,7 +115,7 @@ COURS["emc"] = {
       <p>Un citoyen ne fait pas que respecter les lois. Il a aussi un <strong>rôle politique</strong> : il participe aux décisions. Il peut voter, mais aussi se présenter à une élection. C'est une forme d'<strong>engagement</strong>.</p>
       <h4>Des citoyens qui se portent candidats</h4>
       <p>1. Des habitants forment une <strong>liste</strong> et écrivent un <strong>programme</strong> : ce qu'ils veulent faire pour la commune.<br>2. Ils font <strong>campagne</strong> : réunions, affiches, rencontres.<br>3. Les électeurs votent pour élire les <strong>conseillers municipaux</strong>.<br>4. Les conseillers élisent le <strong>maire</strong> et ses <strong>adjoints</strong> parmi eux.</p>
-      <p>Il faut avoir au moins 18 ans pour être candidat. Les citoyens d'un autre pays de l'Union européenne qui habitent la commune peuvent voter et devenir conseillers, mais pas maire.</p>
+      <p>Il faut avoir au moins 18 ans pour être candidat. Les citoyens d'un autre pays de l'Union européenne qui habitent la commune peuvent voter et devenir conseillers, mais ni maire ni adjoint au maire.</p>
       <h4>Exercer un mandat local</h4>
       <div class="regle">Un <strong>mandat</strong> est la mission que les électeurs confient à un élu pour une durée fixée. Pour le conseil municipal, c'est <strong>6 ans</strong>.</div>
       <table><tr><th>Élu</th><th>Ce qu'il fait</th></tr>

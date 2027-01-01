@@ -152,7 +152,7 @@ ILLUSTRATIONS['geo-cm1']=(function(){
     +tx(10,18,'En ville, en France',12.5,'#2B2B3A','start')+r(70,44,64,48,'#F7F2E4',S)+p('M62 44L102 24L142 44Z','#9A5A48',S)
     +lig('M78 66H92V72','#6D7688',5)+lig('M84 66V60','#6D7688',3)+gout(92,80,4,'#3F9BD0')+r(80,85,22,5,'#fff',S)+perso(119,92,'#4C6A92')+emoji(208,70,'⏱️',32)+tx(270,58,'quelques')+tx(270,72,'secondes')
     +tx(10,128,'Dans un village sans eau courante',12.5,'#2B2B3A','start')+maison(20,178,36,22,'#D9A066','#A98A4A')+puits(290,200)+lig('M66 208H282','#A97C48',3,'stroke-dasharray="7 6"')+perso(128,202,'#A8761E','','#A97B55','#2B2019')+seau(148,202)+perso(90,202,'#8C4F6B','','#A97B55','#2B2019')+seau(70,202)
-    +fleche(186,178,232,178)+horloge(264,150,15,30)+tx(192,146,'parfois plus de')+tx(192,160,'30 min par trajet',10.5),'En ville, l’eau est au robinet ; dans un village sans eau courante, il faut marcher jusqu’au puits');
+    +fleche(186,178,232,178)+horloge(264,150,15,30)+tx(192,146,'parfois plus de')+tx(192,160,'30 min par jour',10.5),'En ville, l’eau est au robinet ; dans un village sans eau courante, il faut marcher jusqu’au puits');
 
   // ── 7. Santé, école ──
   const bx=a=>16+a*3.4;

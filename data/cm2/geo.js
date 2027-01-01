@@ -105,7 +105,7 @@ COURS["geo"] = {
       <p>La France compte environ 69 millions d'habitants en 2026. La majorité vit en ville ou près d'une ville.</p>
       <h4>Le monde</h4>
       <p>La Terre a cinq océans : Pacifique, Atlantique, Indien, Austral (autour de l'Antarctique) et Arctique. À l'école, on distingue souvent six continents : Afrique, Amérique, Antarctique, Asie, Europe et Océanie. Parfois, on compte l'Amérique du Nord et l'Amérique du Sud séparément : il y en a alors sept.</p>
-      <p>La population mondiale dépasse <strong>8 milliards</strong> d'habitants. Plus de la moitié vivent en ville. L'Asie est le continent le plus peuplé. L'Inde et la Chine sont les deux pays les plus peuplés.</p>
+      <p>La population mondiale dépasse <strong>8 milliards</strong> d'habitants. Selon l'ONU, en 2025, 45 habitants sur 100 vivent dans une grande ville. Beaucoup d'autres vivent dans une petite ville. L'Asie est le continent le plus peuplé. L'Inde et la Chine sont les deux pays les plus peuplés.</p>
       <ul>
         <li><strong>Très grandes villes d'Asie</strong> : Tokyo, Delhi, Shanghai, Jakarta.</li>
         <li><strong>D'Afrique</strong> : Le Caire, Lagos, Kinshasa.</li>
@@ -201,7 +201,7 @@ COURS["geo"] = {
       <ul>
         <li>Le <strong>tunnel sous la Manche</strong>, ouvert en 1994, relie la France et l'Angleterre. Il mesure environ 50 km.</li>
         <li>Des trains rapides relient par exemple Paris à Londres, Bruxelles, Amsterdam ou Barcelone.</li>
-        <li>Dans l'<strong>espace Schengen</strong>, on passe normalement les frontières sans contrôle systématique. Il faut tout de même avoir une pièce d'identité.</li>
+        <li>Dans l'<strong>espace Schengen</strong>, on passe normalement les frontières sans contrôle systématique. Mais plusieurs pays ont remis des contrôles pour un temps. Il faut tout de même avoir une pièce d'identité.</li>
       </ul>
       <h4>Dans le monde</h4>
       <p>L'avion permet de changer de continent en quelques heures. Les très grands aéroports sont des <strong>hubs</strong> : les voyageurs y changent d'avion. Exemples : Paris-Charles-de-Gaulle, Londres, Dubaï, Atlanta. Les marchandises voyagent surtout par la mer, sur de grands navires à conteneurs. En France, Le Havre et Marseille-Fos sont de grands ports.</p>

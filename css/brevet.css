@@ -1,0 +1,50 @@
+.bv-body{padding:14px 14px 50px;max-width:820px;margin:0 auto}
+.bv-body small{font-weight:600;color:var(--text-light)}
+.bv-body h2{font-size:1.15rem;margin:18px 0 8px}.bv-body h3{font-size:1rem;margin:16px 0 8px}
+.brevet-entree{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#fff;border:3px solid var(--maths-color);border-radius:var(--radius);padding:14px 16px;margin-bottom:16px;box-shadow:var(--shadow);font:inherit;color:var(--text);cursor:pointer}
+.brevet-entree>span:nth-child(2){flex:1}.brevet-entree strong{display:block;font-size:1.05rem}.brevet-entree small{color:var(--text-light);font-weight:700}
+.brevet-entree-icone{font-size:2rem}
+.bv-compte{text-align:center;font-weight:800;color:var(--maths-dark);background:var(--maths-light);border-radius:12px;padding:10px;margin-bottom:14px}
+.bv-carte,.bv-reprise,.bv-infos,.bv-exo{background:#fff;border-radius:14px;box-shadow:var(--shadow);padding:14px 16px;margin-bottom:14px}
+.bv-reprise{border:2px solid var(--maths-color);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+.bv-epreuve{background:#fff;border-radius:14px;box-shadow:var(--shadow);border-left:6px solid #ddd;margin-bottom:12px}
+.bv-epreuve>summary{display:flex;align-items:center;gap:10px;padding:14px 16px;cursor:pointer;list-style:none}
+.bv-epreuve>summary::-webkit-details-marker{display:none}
+.bv-epreuve>summary>span:nth-child(2){flex:1}.bv-epreuve>summary small{display:block}
+.bv-epreuve>summary::after{content:"▾"}.bv-epreuve[open]>summary::after{content:"▴"}
+.bv-ep-icone{font-size:1.5rem}.bv-note{font-weight:800;background:var(--maths-light);color:var(--maths-dark);border-radius:999px;padding:4px 10px}
+.bv-ep-corps{padding:0 16px 16px;border-top:1px solid #eee}
+.bv-format{margin:12px 0 0;padding-left:20px;font-size:.88rem;line-height:1.6}
+.bv-boutons{display:flex;flex-wrap:wrap;gap:8px}
+.bv-plein,.bv-vide{font:inherit;font-weight:800;font-size:.84rem;border-radius:999px;padding:9px 15px;cursor:pointer;min-height:40px}
+.bv-plein{background:var(--maths-color);color:#fff;border:2px solid transparent}.bv-vide{background:#fff;color:var(--text);border:2px solid #cfd3e3}
+.bv-vide:disabled{opacity:.45}.bv-grand{width:100%;font-size:1rem;padding:14px;margin-top:12px}
+.bv-ligne{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:9px 0;border-top:1px solid #f0f0f5;font-weight:700;font-size:.9rem}
+.bv-ligne>span:first-child{flex:1;min-width:180px}
+.bv-fiche{margin:8px 0;border:1px solid #e4e6f0;border-radius:12px;padding:10px 12px}.bv-fiche>summary,.bv-infos>summary{cursor:pointer;font-weight:800}
+.bv-fiche .cours-content{box-shadow:none;padding:8px 0}
+.bv-tiers,.bv-scibox label{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:.86rem;margin:10px 14px 0 0}
+.bv-scibox p{margin:0;font-weight:700}.bv-scibox button{display:block;margin-top:12px}.bv-scibox select{font:inherit;padding:4px 8px}
+.bv-champs{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin:10px 0}
+.bv-champs label{font-size:.82rem;font-weight:700}.bv-champs input{display:block;width:100%;font:inherit;font-size:16px;padding:8px;border:2px solid #dde1f2;border-radius:10px}
+.bv-resultat{font-size:1.05rem;font-weight:700}.bv-resultat strong{font-size:1.5rem}
+.bv-infos p{line-height:1.6;font-size:.9rem;margin:8px 0}.bv-source{font-size:.78rem!important;color:var(--text-light)}
+.bv-etape{font-size:.82rem;font-weight:800;color:var(--text-light)}.bv-petit{font-size:.84rem;color:var(--text-light);line-height:1.5}
+.bv-barre{position:-webkit-sticky;position:sticky;top:60px;z-index:150;display:flex;justify-content:space-between;align-items:center;background:#fff;border:2px solid #dde1f2;border-radius:999px;padding:4px 6px 4px 16px;margin-bottom:12px;box-shadow:var(--shadow);min-height:48px}
+.bv-temps{font-weight:800;font-variant-numeric:tabular-nums}.bv-rouge{color:#B00020}
+.bv-alerte{background:#FFF4E0;border:2px solid #F0B94A;border-radius:12px;padding:9px 12px;font-weight:700;font-size:.88rem;margin:8px 0}
+.bv-exo h3{margin-top:0}.bv-intro,.bv-enonce,.bv-corrige{line-height:1.6;font-size:.94rem}
+.bv-doc{margin:12px 0;border:1px solid #d9dce8;border-radius:12px;padding:12px;background:#FBFBFD;line-height:1.65;font-size:.94rem;overflow-x:auto}
+.bv-doc figcaption{font-weight:800;margin-bottom:6px}.bv-doc svg,.bv-intro svg,.bv-enonce svg,.bv-corrige svg{max-width:100%;height:auto;display:block;margin:8px auto}
+.bv-body table{border-collapse:collapse;margin:8px 0;font-size:.88rem}.bv-body td,.bv-body th{border:1px solid #c9cddd;padding:6px 9px}
+.bv-q{margin:16px 0;padding-top:12px;border-top:1px solid #eee}.bv-pts{white-space:nowrap;font-size:.78rem;font-weight:800;color:var(--text-light)}
+.bv-q textarea{width:100%;margin-top:8px;padding:10px;border:2px solid #dde1f2;border-radius:12px;font:inherit;font-size:16px;line-height:1.5;resize:vertical}
+.bv-compteur{font-size:.78rem;color:var(--text-light);margin-top:4px}
+.bv-sujets label{display:flex;gap:10px;border:2px solid #dde1f2;border-radius:12px;padding:10px 12px;margin-top:8px;line-height:1.55;font-size:.94rem}
+.bv-photos{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}.bv-photo{position:relative}.bv-photo img{width:80px;height:100px;object-fit:cover;border-radius:10px;border:1px solid #ccc}
+.bv-photo button{position:absolute;top:-8px;right:-8px;width:28px;height:28px;border-radius:50%;border:none;background:#333;color:#fff}.bv-ajout{display:inline-flex;align-items:center}
+.bv-rep{white-space:pre-wrap;background:#F5F7FA;border-radius:10px;padding:8px 12px;margin-top:8px;font-size:.92rem}
+.bv-points{display:inline-flex;align-items:center;gap:6px;font-weight:800;margin-top:8px}.bv-points input{width:78px;font:inherit;font-size:16px;padding:6px 8px;border:2px solid var(--maths-color);border-radius:10px}
+.bv-com{line-height:1.55;font-size:.92rem;margin:8px 0}.bv-corrige{margin-top:8px}.bv-corrige summary{cursor:pointer;font-weight:800;font-size:.86rem}
+.bv-doc ul,.bv-doc ol,.bv-intro ul,.bv-intro ol,.bv-corrige ul,.bv-corrige ol,.bv-enonce ul,.bv-enonce ol,.bv-fiche ul,.bv-fiche ol{padding-left:20px}
+.bv-carte p{margin:8px 0;line-height:1.55}

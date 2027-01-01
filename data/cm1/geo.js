@@ -239,7 +239,7 @@ COURS["geo-cm1"] = {
       <h4>Deux journées différentes</h4>
       <table><tr><th></th><th>Enfant d'une ville de France</th><th>Enfant d'un village sans eau courante</th></tr>
         <tr><td>Où est l'eau ?</td><td>Au robinet</td><td>À un puits, parfois loin de la maison</td></tr>
-        <tr><td>Temps nécessaire</td><td>Quelques secondes</td><td>Parfois plus de 30 minutes par trajet</td></tr>
+        <tr><td>Temps nécessaire</td><td>Quelques secondes</td><td>Parfois plus de 30 minutes par jour</td></tr>
         <tr><td>Qualité</td><td>Contrôlée</td><td>Pas toujours potable</td></tr>
         <tr><td>Conséquence</td><td>Plus de temps pour l'école et le jeu</td><td>Fatigue, moins de temps pour l'école</td></tr>
       </table>
