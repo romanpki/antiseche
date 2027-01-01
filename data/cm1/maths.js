@@ -129,6 +129,7 @@ COURS["maths-cm1"] = {
         <li><strong>Soustraire 9, 19, 29, 39</strong> : j'enlève la dizaine suivante, puis je rajoute 1. 83 − 19 = 83 − 20 + 1 = 64.</li>
         <li><strong>Soustraire 8, 18, 28, 38</strong> : j'enlève la dizaine suivante, puis je rajoute 2. 91 − 28 = 91 − 30 + 2 = 63.</li>
         <li><strong>Ajouter ou soustraire au bon rang</strong>, quand il n'y a pas de retenue : un seul chiffre change. 1 462 + 300 = 1 762 ; 6,2 + 3 = 9,2 ; 4,45 + 0,3 (3 dixièmes) = 4,75 ; 4,45 + 0,03 (3 centièmes) = 4,48 ; 52,7 − 20 = 32,7 ; 8,69 − 0,5 = 8,19 ; 8,69 − 0,05 = 8,64.</li>
+<li><strong>Avec une fraction décimale</strong> : je pense au rang. 0,62 + 5/100 (5 centièmes) = 0,67 ; 3,8 − 2/10 (2 dixièmes) = 3,6.</li>
       </ul>
       <h4>Multiplier astucieusement</h4>
       <ul>
@@ -316,6 +317,7 @@ COURS["maths-cm1"] = {
       <h4>Des fractions égales</h4>
       <p>Une même quantité peut s'écrire de plusieurs façons. Si je multiplie le numérateur et le dénominateur par le même nombre, la fraction reste égale.</p>
       <div class="exemple">1/2 = 2/4 = 4/8 ; 3/4 = 6/8 ; 3/2 = 6/4 ; 1/10 = 10/100</div>
+<div class="exemple">Trouver le nombre manquant : ?/6 = 5/3.<br>6, c'est 2 fois 3. Je multiplie aussi le numérateur par 2 : 2 × 5 = 10. Donc <strong>10/6 = 5/3</strong>.<br>?/12 = 3/4 : 12, c'est 3 fois 4, et 3 × 3 = 9. Donc <strong>9/12 = 3/4</strong>.</div>
       <p>Imagine une tarte : une moitié, c'est autant que deux quarts.</p>
       <h4>Pièges fréquents</h4>
       <ul>
@@ -356,6 +358,7 @@ COURS["maths-cm1"] = {
       <p>En CM1, on prend une seule part : 1/2, 1/3, 1/4, 1/5, 1/10… En CM2, tu apprendras à en prendre plusieurs, comme 2/3 ou 3/4 d'une quantité.</p>
       <h4>Un problème résolu</h4>
       <div class="exemple">Une bouteille contient 1 litre de jus. On verse 1/4 de litre, puis 3/8 de litre. Quelle fraction reste-t-il ?<br>Versé : 1/4 + 3/8 = 2/8 + 3/8 = 5/8.<br>Reste : 8/8 − 5/8 = 3/8. Il reste <strong>3/8 de litre</strong>.</div>
+<div class="exemple">Un ruban rouge mesure 52/10 cm. Un ruban bleu mesure 4 + 9/10 cm. Lequel est le plus long, et de combien ?<br>4 = 40/10, donc 4 + 9/10 = 49/10.<br>52/10 &gt; 49/10 : le ruban <strong>rouge</strong> est le plus long.<br>Écart : 52/10 − 49/10 = <strong>3/10 de cm</strong>.</div>
       <h4>Pièges fréquents</h4>
       <ul>
         <li>Ne jamais additionner les dénominateurs : 1/4 + 1/4 = 2/4, et non 2/8.</li>
@@ -447,6 +450,7 @@ COURS["maths-cm1"] = {
       <h4>Compter toutes les possibilités</h4>
       <p>Je fais une liste organisée, un tableau ou un arbre, pour n'oublier personne.</p>
       <div class="exemple">6 tee-shirts et 3 pantalons : combien de tenues ? Chaque tee-shirt va avec 3 pantalons. 6 × 3 = <strong>18 tenues</strong>.</div>
+<p>Avec deux dés à 4 faces, quels totaux peut-on obtenir ? Je fais un tableau d'addition.</p><table><tr><th>+</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><td><strong>1</strong></td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td><strong>2</strong></td><td>3</td><td>4</td><td>5</td><td>6</td></tr><tr><td><strong>3</strong></td><td>4</td><td>5</td><td>6</td><td>7</td></tr><tr><td><strong>4</strong></td><td>5</td><td>6</td><td>7</td><td>8</td></tr></table><p>Les totaux possibles vont de 2 à 8 : il y en a <strong>7</strong>.</p><div class="exemple">Je choisis 2 boules de glace parmi vanille, fraise et citron. Je peux prendre deux fois le même parfum. « Vanille et fraise » ou « fraise et vanille », c'est pareil.<br>Avec vanille : vanille-vanille, vanille-fraise, vanille-citron.<br>Sans vanille : fraise-fraise, fraise-citron. Il reste citron-citron.<br>3 + 2 + 1 = <strong>6 choix</strong>.</div>
       <h4>Chercher la meilleure solution</h4>
       <p>Je cherche le plus grand ou le plus petit nombre possible en respectant toutes les conditions.</p>
       <div class="exemple">Un bracelet demande 1 fil, 5 perles blanches et 3 perles rouges. J'ai 10 fils, 48 perles blanches et 25 rouges. Combien de bracelets au plus ?<br>Fils : 10. Blanches : 48 ÷ 5, donc 9. Rouges : 25 ÷ 3, donc 8.<br>Ce qui manque en premier décide : <strong>8 bracelets</strong>.</div>
@@ -532,6 +536,7 @@ COURS["maths-cm1"] = {
       <h4>Changer d'unité en raisonnant</h4>
       <p>Je pars toujours d'une relation que je connais.</p>
       <div class="exemple">3,5 m en cm : 1 m = 100 cm. 3 m = 300 cm et 0,5 m = 50 cm. Donc 3,5 m = <strong>350 cm</strong>.<br>1 600 m en km : 1 000 m = 1 km et 600 m = 0,6 km. Donc <strong>1,6 km</strong>.<br>6,2 t en kg : 6 000 kg + 200 kg = <strong>6 200 kg</strong>.<br>23 dL en L : 20 dL = 2 L et 3 dL = 0,3 L. Donc <strong>2,3 L</strong>.<br>6,4 L en cL : 600 cL + 40 cL = <strong>640 cL</strong>.</div>
+<p>Certaines unités sont plus rares : 1 dam = 10 m ; 1 dag = 10 g ; 1 g = 100 cg. La méthode ne change pas.</p><div class="exemple">5,3 m + 0,62 dam : 0,62 dam = 6,2 m. 5,3 + 6,2 = <strong>11,5 m</strong>.<br>8 g + 7 cg : 800 cg + 7 cg = 807 cg = <strong>8,07 g</strong>.<br>Ranger 45 m ; 62,5 cm ; 0,3 km ; 3,1 dam. En mètres : 45 ; 0,625 ; 300 ; 31.<br>Donc <strong>62,5 cm &lt; 3,1 dam &lt; 45 m &lt; 0,3 km</strong>.</div>
       <p>Avec des fractions : 1/2 km = 500 m ; 3/4 m = 75 cm ; 1/4 kg = 250 g ; 1/2 t = 500 kg ; 1/2 L = 50 cL.</p>
       <h4>Choisir la bonne unité</h4>
       <table><tr><th>Je mesure</th><th>Unité</th></tr>
@@ -848,6 +853,7 @@ COURS["maths-cm1"] = {
       <h4>En deux étapes</h4>
       <p>Parfois, le lien n'est pas direct. Je passe par une quantité facile.</p>
       <div class="exemple">400 g de cerises coûtent 7 €. Combien coûte 1 kg ?<br>200 g, c'est 2 fois moins que 400 g : 7 ÷ 2 = 3,50 €.<br>1 kg = 1 000 g, c'est 5 fois plus que 200 g : 5 × 3,50 = <strong>17,50 €</strong>.</div>
+<div class="exemple">10 trombones mis bout à bout mesurent 30 cm. Combien en faut-il pour 300 m ?<br>Je mets dans la même unité : 300 m = 30 000 cm.<br>30 000 cm, c'est 1 000 fois 30 cm. Il faut donc 1 000 fois plus de trombones : 1 000 × 10 = <strong>10 000 trombones</strong>.</div>
       <h4>Comment rédiger</h4>
       <p>En CM1, j'explique avec des phrases, sans tableau :</p>
       <ul>
@@ -895,9 +901,11 @@ COURS["maths-cm1"] = {
       <p>Une <strong>courbe</strong> montre comment une mesure change, souvent avec le temps. Pour placer un point, je pars de la valeur sur l'axe horizontal, je monte tout droit, et je m'arrête en face de la valeur sur l'axe vertical.</p>
       <div class="exemple">Hauteur d'une plante : jour 0, 2 cm ; jour 5, 4 cm ; jour 10, 9 cm.<br>La courbe monte : la plante grandit. Entre le jour 5 et le jour 10, elle a pris 9 − 4 = <strong>5 cm</strong>.</div>
       <p>Quand il y a deux courbes, la <strong>légende</strong> dit à quoi correspond chacune.</p>
+<div class="exemple">Pluie tombée dans deux villes (nombres inventés). Ville A : janvier 50 mm, février 40 mm, mars 45 mm. Ville B : janvier 70 mm, février 40 mm, mars 30 mm.<br>En janvier, la courbe de B est au-dessus : 70 − 50 = <strong>20 mm de plus</strong>.<br>En février, les courbes se touchent : il a plu autant. En mars, c'est la courbe de A qui est au-dessus.</div>
       <h4>Résoudre un problème avec des données</h4>
       <div class="exemple">Une association compte les nids d'hirondelles d'un village (nombres inventés) : 40 nids la première année, 36 la deuxième, 30 la troisième, 24 la quatrième.<br>Combien de nids ont disparu en tout ? 40 − 24 = <strong>16</strong>.<br>Entre quelles années la baisse est-elle la plus faible ? De 40 à 36 : 4. De 36 à 30 : 6. De 30 à 24 : 6. C'est entre la <strong>première et la deuxième</strong> année.</div>
       <div class="exemple">Avec le tableau des transports : combien d'élèves de CM1 et de CM2 viennent à pied ou à vélo ?<br>Étape 1, à pied : 12 + 9 = 21. Étape 2, à vélo : 5 + 6 = 11. Étape 3 : 21 + 11 = <strong>32 élèves</strong>.</div>
+<div class="exemple">« Plus de la moitié des CM2 viennent à pied ou à vélo. » Est-ce vrai ?<br>Je regarde seulement les CM2 : 9 + 6 = 15 élèves sur 25. La moitié de 25 est 12,5. 15 &gt; 12,5 : c'est <strong>vrai</strong>.<br>« Plus de la moitié des élèves viennent à pied. » Cette fois, je regarde tous les élèves : 21 sur 50. La moitié de 50 est 25. 21 &lt; 25 : c'est <strong>faux</strong>.</div>
       <p>Je note toujours d'où viennent les nombres : quelle ligne, quelle barre, quel point.</p>
       <h4>Pièges fréquents</h4>
       <ul>
@@ -939,6 +947,7 @@ COURS["maths-cm1"] = {
         <tr><td><strong>Certain</strong> : cela arrivera toujours</td><td>obtenir un nombre plus petit que 7</td></tr>
       </table>
       <p>Un évènement <strong>possible</strong> peut se réaliser. Tout ce qui n'est pas impossible est possible.</p>
+<p>On peut placer les évènements sur un <strong>segment</strong>. À gauche : impossible. Au milieu : une chance sur deux. À droite : certain.</p><div class="exemple">Avec un dé, de gauche à droite : « obtenir 7 » (tout à gauche) ; « obtenir 1 » (entre la gauche et le milieu) ; « obtenir un nombre pair » (au milieu) ; « obtenir moins de 6 » (entre le milieu et la droite) ; « obtenir moins de 7 » (tout à droite).</div>
       <p><strong>Une chance sur deux</strong> veut dire : il y a autant de chances que cela arrive que de chances que cela n'arrive pas.</p>
       <h4>Comparer des évènements</h4>
       <p>Quand les issues ont toutes la même chance, je compte celles qui conviennent.</p>

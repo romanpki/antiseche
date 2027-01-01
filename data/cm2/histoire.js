@@ -564,7 +564,7 @@ COURS["histoire"] = {
         <li><strong>À partir de 1933</strong>, en Allemagne, les Juifs perdent peu à peu leurs droits et leur travail. En novembre 1938, leurs magasins et leurs synagogues sont attaqués.</li>
         <li><strong>Pendant la guerre</strong>, en Europe de l'Est, des Juifs sont enfermés dans des quartiers fermés, les <strong>ghettos</strong>. Beaucoup y meurent de faim et de maladie.</li>
         <li><strong>À partir de 1941</strong>, des groupes armés nazis fusillent des familles entières en Pologne et en URSS.</li>
-        <li><strong>À partir de la fin de 1941</strong>, les nazis font fonctionner des <strong>centres de mise à mort</strong>, comme Treblinka et <strong>Auschwitz-Birkenau</strong>, en Pologne occupée. Des Juifs de toute l'Europe y sont déportés en train. La plupart sont assassinés dès leur arrivée, dans des chambres à gaz.</li>
+        <li><strong>À partir de la fin de 1941</strong>, les nazis font fonctionner des <strong>centres de mise à mort</strong>. Parmi eux : Treblinka (à partir de 1942) et <strong>Auschwitz-Birkenau</strong>, en Pologne occupée. Des Juifs de toute l'Europe y sont déportés en train. La plupart sont assassinés dès leur arrivée, dans des chambres à gaz.</li>
       </ul>
       <p>Environ <strong>6 millions</strong> de Juifs, dont plus d'un million d'enfants, ont été assassinés.</p>
       <h4>En France</h4>

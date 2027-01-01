@@ -25,6 +25,7 @@ COURS["francais"] = {
 <li>Avec « est-ce que » (courant) : <em>Est-ce que tu viens demain ?</em></li>
 <li>En inversant le sujet (soutenu) : <em>Viens-tu demain ?</em></li></ul>
 <p>On ajoute un <strong>-t-</strong> entre deux voyelles : <em>Mange-t-elle ?</em> Une <strong>question fermée</strong> attend oui ou non. Une <strong>question ouverte</strong> commence par un mot interrogatif : qui, que, où, quand, comment, pourquoi, combien, quel.</p>
+<p>Quand le sujet est un <strong>groupe nominal</strong>, on le garde devant le verbe et on ajoute un pronom après : <em>La voisine reviendra-<strong>t-elle</strong> demain ?</em> À un temps composé, le pronom se place juste après l'<strong>auxiliaire</strong> : <em>Le train est-<strong>il</strong> parti ? Tes amis ont-<strong>ils</strong> mangé ?</em></p><p>Après certains mots interrogatifs, le groupe nominal peut passer après le verbe : <em>Où dort <strong>le chien</strong> ? Quand est arrivée <strong>la lettre</strong> ?</em> C'est un sujet inversé : le verbe s'accorde avec lui.</p>
 <h4>Les formes de phrases</h4>
 <p>La forme s'ajoute au type.</p>
 <ul><li>La <strong>forme négative</strong> s'oppose à la forme affirmative. La négation a deux mots : ne… pas, ne… plus, ne… jamais, ne… rien, ne… personne.</li>
@@ -493,7 +494,7 @@ COURS["francais"] = {
 <li>L'accent circonflexe rappelle souvent un ancien s : <em>forêt (forestier), hôpital (hospitalier), fête (festin)</em>.</li></ul>
 <h4>Trouver une lettre muette</h4>
 <p>Cherche un mot de la même famille ou mets le mot au féminin.</p>
-<div class="exemple">ran<strong>g</strong> : ranger. do<strong>s</strong> : dossier. éclai<strong>r</strong>, éclairer. lour<strong>d</strong> : lourde. cham<strong>p</strong> : champêtre. fusi<strong>l</strong> : fusiller. lai<strong>t</strong> : laitier.</div>
+<div class="exemple">ran<strong>g</strong> : ranger. do<strong>s</strong> : dossier. plom<strong>b</strong> : plombier. lour<strong>d</strong> : lourde. cham<strong>p</strong> : champêtre. fusi<strong>l</strong> : fusiller. lai<strong>t</strong> : laitier.</div>
 <p>Certains mots ont une lettre muette sans explication : <em>toujours, temps, corps, longtemps, printemps</em>. Apprends-les.</p>
 <h4>La fin des noms</h4>
 <table><tr><th>Son final</th><th>Règle</th><th>Exemples et exceptions</th></tr>
@@ -548,6 +549,7 @@ COURS["francais"] = {
 <tr><td>hydr</td><td>eau</td><td>hydraulique, hydrater</td></tr>
 <tr><td>-vore</td><td>qui mange</td><td>carnivore, herbivore</td></tr>
 <tr><td>poly</td><td>plusieurs</td><td>polygone</td></tr></table>
+<p>Pour trouver le sens d'un élément, je <strong>compare</strong> des mots qui se ressemblent.</p><div class="exemple"><em>herbivore</em> (qui mange de l'herbe) et <em>herbicide</em> (qui tue les mauvaises herbes) : herbi- veut dire « herbe ».<br><em>herbicide</em> et <em>insecticide</em> (qui tue les insectes) : <strong>-cide</strong> veut dire « qui tue ». Il s'écrit toujours avec un c.</div>
 <h4>Comprendre un mot inconnu</h4>
 <ul><li>1. Je relis la phrase et celles d'à côté : le contexte donne des indices.</li>
 <li>2. Je découpe le mot : préfixe, radical, suffixe.</li>
@@ -562,6 +564,7 @@ COURS["francais"] = {
 <p>Un mot <strong>polysémique</strong> a plusieurs sens. C'est le cas de la plupart des mots courants. Le <strong>contexte</strong> indique le bon sens.</p>
 <div class="exemple">« racine »<br>En sciences : la partie d'une plante qui est souvent dans la terre.<br>En français : la partie ancienne d'un mot, qui porte son sens.<br>Chez le dentiste : la partie de la dent cachée dans la gencive.</div>
 <p>Dans chaque matière, un mot peut avoir un sens spécial : <em>sommet</em> (d'une montagne, d'un triangle), <em>milieu</em> (d'un segment, milieu naturel), <em>produit</em> (résultat d'une multiplication, objet fabriqué), <em>accord</em> (en grammaire, en musique).</p>
+<h4>Un verbe, plusieurs constructions</h4><p>Le sens d'un verbe peut changer avec la <strong>préposition</strong> qui le suit.</p><div class="exemple"><em>tenir un sac</em> : l'avoir dans la main.<br><em>tenir à son vélo</em> : y être attaché.<br><em>tenir de sa mère</em> : lui ressembler.<br><em>tenir dans une boîte</em> : pouvoir y entrer.</div><p>Quand tu apprends un verbe, note-le avec sa préposition et une phrase.</p>
 <h4>Sens propre et sens figuré</h4>
 <ul><li>Le <strong>sens propre</strong> est le sens premier, concret : <em>dévorer une proie</em>.</li>
 <li>Le <strong>sens figuré</strong> est une image : <em>dévorer un livre</em> (le lire très vite).</li></ul>
@@ -599,8 +602,10 @@ COURS["francais"] = {
 <div class="exemple">« La fermière rentra, posa son parapluie trempé et se frotta les mains près du poêle. »<br>Explicite : elle a un parapluie.<br>Implicite : il pleut (parapluie trempé) et il fait froid (elle se réchauffe les mains).</div>
 <h4>Suivre les personnages et les liens</h4>
 <p>Cherche qui se cache derrière les pronoms et les autres mots : <em>le roi, il, ce vieil homme, le souverain</em> peuvent désigner la même personne. Repère aussi les mots de liaison : <em>d'abord, ensuite, enfin</em> (ordre), <em>car, parce que</em> (cause), <em>donc</em> (conséquence), <em>mais, pourtant</em> (opposition).</p>
+<h4>Suivre le temps du récit</h4><p>L'histoire n'est pas toujours racontée dans l'ordre. Je repère les indices : dates, mots de temps (<em>la veille, trois ans plus tard</em>) et temps des verbes.</p><ul><li><strong>Retour en arrière</strong> : le récit raconte ce qui s'est passé avant. Il explique souvent un secret ou un caractère.</li><li><strong>Saut en avant</strong> : le récit passe vite sur une période où il ne se passe rien d'important.</li></ul><div class="exemple">« Sami fixait la vieille boussole. Son grand-père la lui avait donnée l'été d'avant. Deux jours plus tard, il embarqua. »<br>Dans l'ordre : 1. le grand-père donne la boussole ; 2. Sami la regarde ; 3. il embarque.<br>« l'été d'avant » et « avait donnée » montrent un retour en arrière. « Deux jours plus tard » montre un saut en avant.</div>
 <h4>Restituer l'essentiel : exemple</h4>
 <div class="exemple">Texte : « Le vieux pêcheur remonta son filet, vide encore. Il soupira, compta ses pièces, puis décrocha du mur la montre de son père et partit vers la ville. »<br>L'essentiel : un pêcheur pauvre, qui ne prend plus de poisson, part sans doute vendre la montre de son père.<br>C'est écrit : le filet est vide, il compte ses pièces. C'est à deviner : il manque d'argent et il va vendre la montre, même si cela le rend triste (il soupire).</div>
+<p>Pour un texte long, je travaille paragraphe par paragraphe : je choisis deux ou trois <strong>mots-clés</strong>, puis j'invente un <strong>titre court</strong>.</p><div class="exemple">Paragraphe : « L'hiver, la marmotte dort dans son terrier. Son cœur bat très lentement. Elle vit sur ses réserves de graisse. »<br>Mots-clés : marmotte, hiver, dort, réserves. Titre : <strong>L'hibernation de la marmotte</strong>.<br>« Son cœur » ne convient pas comme titre : c'est un détail.</div>
 <h4>Les grands genres littéraires</h4>
 <table><tr><th>Genre</th><th>Comment le reconnaître</th></tr>
 <tr><td>Conte</td><td>récit dans un temps lointain (« Il était une fois »), héros, épreuves, souvent de la magie</td></tr>
@@ -639,6 +644,7 @@ COURS["francais"] = {
 <ul><li>Une idée principale par <strong>paragraphe</strong>. On va à la ligne pour une nouvelle idée.</li>
 <li>Des <strong>mots de liaison</strong> : d'abord, puis, ensuite, enfin ; car, parce que ; donc, c'est pourquoi ; mais, cependant ; par exemple.</li>
 <li>Des <strong>reprises</strong> pour éviter les répétitions : <em>le lion, il, le fauve, cet animal</em>.</li>
+<li>Les pronoms <strong>celui-ci, celle-ci, ceux-ci, celles-ci</strong> reprennent le dernier nom cité : <em>Le chat guette la souris. <strong>Celle-ci</strong> se cache.</em> Celle-ci = la souris.</li>
 <li>Les mêmes temps du début à la fin.</li></ul>
 <h4>La ponctuation</h4>
 <table><tr><th>Signe</th><th>Rôle</th></tr>
@@ -647,6 +653,7 @@ COURS["francais"] = {
 <tr><td>:</td><td>annonce une liste, une explication ou des paroles</td></tr>
 <tr><td>« »</td><td>encadrent des paroles</td></tr>
 <tr><td>…</td><td>phrase ou liste inachevée</td></tr></table>
+<p>La virgule a d'autres rôles utiles :</p><ul><li>elle détache la personne à qui l'on parle : <em><strong>Lina,</strong> viens voir !</em></li><li>elle détache l'<strong>incise</strong>, la petite partie qui dit qui parle. Le sujet y est après le verbe : <em>Il est tard<strong>,</strong> dit-elle.</em></li><li>elle relie deux phrases courtes sans mot de liaison : <em>La pluie tombe<strong>,</strong> le vent souffle.</em></li></ul>
 <h4>Raconter, décrire, faire parler</h4>
 <ul><li><strong>Raconter</strong> : situation de départ, problème, actions, solution, situation finale.</li>
 <li><strong>Décrire</strong> : je choisis un ordre (de haut en bas, du plus près au plus loin). J'utilise des adjectifs, des compléments du nom et les cinq sens.</li>
@@ -700,6 +707,7 @@ COURS["francais"] = {
 <p>Un personnage évolue au fil des rencontres, des conflits et des choix. Dans <em>La Belle et la Bête</em>, conte de Jeanne-Marie Leprince de Beaumont, Belle apprend à voir la bonté derrière une apparence effrayante.</p>
 <h4>Relier les œuvres</h4>
 <p>Compare avec un autre livre, un film, un tableau : même thème ? même type de héros ? même fin ?</p>
+<p>Un <strong>carnet de lecture</strong> aide à s'en souvenir. Pour chaque livre, je note le titre, l'auteur, une phrase que j'aime, ce que j'ai ressenti, mon avis sur un personnage et un lien avec une autre œuvre.</p>
 <div class="exemple">« Ulysse et Renart sont tous deux rusés. Mais Ulysse ruse pour sauver ses compagnons et rentrer chez lui, alors que Renart ruse souvent pour voler de la nourriture. »</div>
 <div class="regle">🔑 Pièges fréquents :<br>1. Ne juge pas un personnage sans citer une de ses actions.<br>2. Ne confonds pas le résumé (ce qui arrive) et l'interprétation (ce que cela veut dire).<br>3. Merveilleux ne veut pas dire ici « très beau », mais « où la magie est normale ».</div>
 <h4>Ce que tu dois savoir faire</h4>
@@ -802,6 +810,7 @@ COURS["francais"] = {
 <li>Je reconnais ce que fait celui qui parle : il <strong>raconte</strong>, <strong>décrit</strong>, <strong>explique</strong> ou <strong>argumente</strong> (cherche à convaincre).</li>
 <li>J'adapte mes mots à la personne : on ne parle pas pareil à un ami et à un public.</li>
 <li>Dans un débat, je demande la parole, je reprends l'idée de l'autre, puis je réponds : <em>Je suis d'accord avec … mais …</em></li></ul>
+<p>Pour <strong>préparer un exposé</strong>, j'écris seulement des phrases clés et des mots de liaison. Je parle en regardant le public, et j'ajoute une ou deux phrases qui ne sont pas sur ma feuille.</p><p>Pour <strong>progresser</strong>, je m'enregistre, puis je m'écoute avec trois questions : m'entend-on bien ? mon plan est-il clair ? mes phrases sont-elles complètes ? Je choisis un point à améliorer.</p><p>Je sais aussi expliquer ma méthode et mes erreurs : <em>J'ai d'abord cherché le sujet. Je me suis trompé parce que j'ai accordé avec le nom le plus proche.</em></p>
 <div class="regle">🔑 Pièges fréquents :<br>1. Comparer, ce n'est pas résumer un document puis l'autre : il faut les relier.<br>2. Un schéma ne contient pas de longues phrases.<br>3. Sépare ce que tu observes de ce que tu conclus.</div>
 <h4>Ce que tu dois savoir faire</h4>
 <ul><li>Comparer deux documents par écrit.</li><li>Défendre un point de vue avec plusieurs documents.</li><li>Résumer une leçon en phrases ou en schéma.</li><li>Raconter une expérience dans l'ordre.</li></ul>`},

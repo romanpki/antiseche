@@ -26,6 +26,7 @@ COURS["maths"] = {
 <li>1 dizaine de millions = 10 millions. 1 centaine de millions = 100 millions.</li></ul>
 <h4>Chiffre ou nombre ?</h4>
 <p>Dans 845 210, le <strong>chiffre</strong> des milliers est 5. Mais le <strong>nombre</strong> de milliers est 845, car 845 210 = 845 × 1 000 + 210.</p>
+<div class="exemple">On range 7 456 300 vis dans des boîtes de 100, puis les boîtes dans des cartons de 100. Combien de cartons sont pleins ?<br>Un carton contient 100 × 100 = 10 000 vis. Je cherche donc le nombre de dizaines de mille.<br>7 456 300 = (745 × 10 000) + 6 300.<br>Il y a <strong>745 cartons pleins</strong>. Il reste 6 300 vis, soit 63 boîtes.</div>
 <p>La valeur d'un chiffre dépend de son rang : dans 3 421, le 4 vaut 400. Dans 4 321 000, le 4 vaut 4 000 000.</p>
 <h4>Décomposer</h4>
 <div class="exemple">4 308 072 = (4 × 1 000 000) + (3 × 100 000) + (8 × 1 000) + (7 × 10) + 2<br>4 308 072 = 4 000 000 + 300 000 + 8 000 + 70 + 2</div>
@@ -108,6 +109,7 @@ COURS["maths"] = {
 <p>Deux fractions différentes peuvent désigner le même nombre. Si on coupe chaque part en 2, il y a deux fois plus de parts, mais elles sont deux fois plus petites.</p>
 <div class="exemple">1/2 = 2/4 = 4/8 = 5/10. 1/3 = 2/6. 3/4 = 6/8. 2/5 = 4/10.</div>
 <p>La règle : on ne change pas un nombre si on <strong>multiplie le numérateur et le dénominateur par le même nombre</strong> (différent de 0).</p>
+<p>On peut aussi <strong>diviser</strong> le numérateur et le dénominateur par le même nombre : 12/18 = 4/6, car on a divisé par 3.</p><div class="exemple">Trouver le nombre manquant : 24/? = 8/5.<br>De 8 à 24, on multiplie par 3. Je fais pareil en bas : 5 × 3 = 15. Donc <strong>24/15 = 8/5</strong>.<br><br>Lesquelles sont égales à 3/4 : 15/20, 12/9, 30/40 ?<br>15/20 : on a multiplié par 5, oui. 30/40 : on a multiplié par 10, oui. 12/9 est plus grand que 1, non.</div>
 <div class="regle">🔑 Pièges fréquents :<br>1. Les parts doivent être <strong>égales</strong>. Une figure coupée en 3 morceaux différents ne montre pas des tiers.<br>2. Plus le dénominateur est grand, plus la part est petite : 1/8 &lt; 1/4.<br>3. Sur la demi-droite, compte les <strong>intervalles</strong>, pas les traits.</div>
 <h4>Ce que tu dois savoir faire</h4>
 <ul><li>Lire, écrire et représenter une fraction.</li><li>Passer de 17/5 à 3 + 2/5, et de 4 + 3/7 à 31/7.</li><li>Encadrer une fraction entre deux entiers.</li><li>Placer et repérer une fraction sur une demi-droite graduée.</li></ul>`},
@@ -118,6 +120,7 @@ COURS["maths"] = {
 <li><strong>Un dénominateur est multiple de l'autre</strong> : je transforme une fraction pour avoir le même dénominateur.</li>
 <li><strong>Avec un repère</strong> : je compare à 1/2 ou à 1. 3/8 est plus petit que 1/2 (4/8), et 4/6 est plus grand que 1/2 (3/6). Donc 3/8 &lt; 4/6.</li></ul>
 <div class="exemple">Comparer 5/6 et 2/3.<br>6 est un multiple de 3 : 2/3 = 4/6. Or 5/6 &gt; 4/6. Donc <strong>5/6 &gt; 2/3</strong>.<br><br>Comparer 7/4 et 5/6 : 7/4 &gt; 1 et 5/6 &lt; 1. Donc <strong>7/4 &gt; 5/6</strong>.</div>
+<p>Parfois, aucun dénominateur n'est multiple de l'autre. Je cherche alors un <strong>multiple commun</strong> aux deux dénominateurs.</p><div class="exemple">Comparer 5/4 et 13/10.<br>20 est un multiple de 4 et de 10. 5/4 = 25/20 et 13/10 = 26/20.<br>25/20 &lt; 26/20, donc <strong>5/4 &lt; 13/10</strong>.<br><br>Comparer 9/2 et 14/3.<br>6 est un multiple de 2 et de 3. 9/2 = 27/6 et 14/3 = 28/6. Donc <strong>9/2 &lt; 14/3</strong>.</div>
 <h4>Additionner et soustraire : même dénominateur</h4>
 <p>On additionne ou on soustrait les <strong>numérateurs</strong>. Le dénominateur ne change pas, car c'est la taille des parts.</p>
 <div class="exemple">2/7 + 3/7 = 5/7 (2 septièmes + 3 septièmes = 5 septièmes)<br>9/5 − 2/5 = 7/5<br>17/60 + 20/60 = 37/60</div>
@@ -167,6 +170,7 @@ COURS["maths"] = {
 <table><tr><th>Fraction</th><th>Décimal</th></tr>
 <tr><td>1/2 = 5/10</td><td>0,5</td></tr><tr><td>1/4 = 25/100</td><td>0,25</td></tr><tr><td>3/4 = 75/100</td><td>0,75</td></tr>
 <tr><td>1/5 = 2/10</td><td>0,2</td></tr><tr><td>1/10</td><td>0,1</td></tr><tr><td>1/100</td><td>0,01</td></tr><tr><td>1/1 000</td><td>0,001</td></tr></table>
+<p>Pour une fraction plus grande que 1, je sors d'abord les unités : 3/2 = 1 + 1/2 = <strong>1,5</strong> ; 5/2 = 2 + 1/2 = <strong>2,5</strong> ; 7/4 = 1 + 3/4 = <strong>1,75</strong>.</p>
 <div class="regle">🔑 Pièges fréquents :<br>1. Dixième n'est pas dizaine, centième n'est pas centaine.<br>2. 1/4 ne s'écrit pas 1,4 : la barre de fraction n'est pas une virgule.<br>3. 3 + 7/100 s'écrit 3,07 et non 3,7.<br>4. La virgule sépare seulement les unités et les dixièmes. Le chiffre des unités est juste à sa gauche.</div>
 <h4>Ce que tu dois savoir faire</h4>
 <ul><li>Dire combien de millièmes il y a dans un centième, un dixième, une unité.</li><li>Passer d'une fraction décimale à une écriture à virgule, et inversement.</li><li>Décomposer un nombre décimal.</li><li>Donner la valeur d'un chiffre.</li></ul>`},
@@ -215,6 +219,7 @@ COURS["maths"] = {
 <h4>Ajouter et soustraire avec des décimaux</h4>
 <ul><li>Un entier et un décimal : la partie après la virgule ne change pas. 3,4 + 2 = 5,4. 3,7 + 8 = 11,7. 12,6 − 5 = 7,6.</li>
 <li>Deux décimaux : unités avec unités, dixièmes avec dixièmes. 3,6 + 2,7 = 5 unités + 13 dixièmes = 5 + 1,3 = 6,3.</li></ul>
+<p>Quand on ajoute des dixièmes, des millièmes ou des milliers, je repère d'abord le <strong>rang</strong> qui change.</p><div class="exemple">0,568 − 4/1 000 = <strong>0,564</strong> (8 millièmes − 4 millièmes)<br>0,286 + 6/1 000 : 6 + 6 = 12 millièmes, soit 1 centième et 2 millièmes. Résultat : <strong>0,292</strong>.<br>3,65 + 0,7 : 6 + 7 = 13 dixièmes, soit 1 unité et 3 dixièmes. Résultat : <strong>4,35</strong>.<br>38 640 + 5 000 : 38 milliers + 5 milliers = 43 milliers. Résultat : <strong>43 640</strong>.</div>
 <h4>Multiplier et diviser par 10, 100, 1 000</h4>
 <p>Quand on multiplie par 10, chaque chiffre prend une valeur 10 fois plus grande : il avance d'un rang vers la gauche. Par 100 : deux rangs. Par 1 000 : trois rangs. Pour diviser, c'est l'inverse.</p>
 <table><tr><th>Nombre</th><th>× 10</th><th>× 100</th><th>÷ 10</th><th>÷ 100</th></tr>
@@ -241,6 +246,7 @@ COURS["maths"] = {
 <h4>Estimer avant de calculer</h4>
 <p>Un <strong>ordre de grandeur</strong> est un résultat approché, trouvé avec des nombres simples. Il permet de repérer une erreur.</p>
 <div class="exemple">48 372 + 15 649 : environ 48 000 + 16 000 = 64 000. Le résultat exact est <strong>64 021</strong>.<br>19,8 × 4 : environ 20 × 4 = 80. Le résultat exact est <strong>79,2</strong>.</div>
+<div class="exemple">2 308 − 795 : environ 2 300 − 800 = <strong>1 500</strong>.<br>47 × 2 106,5 : environ 50 × 2 000 = <strong>100 000</strong>. Le résultat est donc proche de 100 000, pas de 10 000 ni de 1 000 000.<br>41 385 ÷ 7 : je cherche un nombre proche qui est dans la table de 7. 42 000 ÷ 7 = <strong>6 000</strong>.</div>
 <h4>Additionner et soustraire</h4>
 <p>On aligne les unités sous les unités, donc les <strong>virgules</strong> l'une sous l'autre. On complète avec des zéros si besoin.</p>
 <table><tr><th>Addition</th><th>Soustraction</th></tr>
@@ -251,6 +257,7 @@ COURS["maths"] = {
 <div class="exemple">347 × 25 :<br>347 × 5 = 1 735<br>347 × 20 = 6 940<br>1 735 + 6 940 = <strong>8 675</strong></div>
 <p>Pour multiplier un <strong>décimal par un entier</strong> : je calcule sans la virgule, puis je replace la virgule.</p>
 <div class="exemple">4,37 × 6 : c'est 437 centièmes × 6 = 2 622 centièmes = <strong>26,22</strong>.<br>Contrôle : 4 × 6 = 24, le résultat est possible.<br><br>3,25 × 14 : 325 × 4 = 1 300 et 325 × 10 = 3 250. En tout, 4 550 centièmes = <strong>45,50</strong>, soit 45,5.<br>Contrôle : 3 × 14 = 42, le résultat est possible.</div>
+<div class="exemple">45,6 × 307 : je calcule 456 × 307.<br>456 × 7 = 3 192 et 456 × 300 = 136 800. Il n'y a pas de dizaines dans 307 : je saute cette ligne.<br>3 192 + 136 800 = 139 992 dixièmes = <strong>13 999,2</strong>.<br>Contrôle : 45 × 300 = 13 500, le résultat est possible.</div>
 <h4>Diviser avec un reste</h4>
 <p>527 ÷ 4 : le <strong>dividende</strong> est 527, le <strong>diviseur</strong> est 4, le <strong>quotient</strong> est 131 et le <strong>reste</strong> est 3.</p>
 <p>527 = (4 × 131) + 3. Le reste est toujours <strong>plus petit que le diviseur</strong>.</p>
@@ -291,6 +298,7 @@ COURS["maths"] = {
 <div class="exemple">Une corde rouge mesure 4,5 m. Une corde bleue est 3 fois plus longue.<br>Corde bleue : 3 × 4,5 = <strong>13,5 m</strong>.<br><br>Un chêne mesure 24 m. Il est 4 fois plus haut qu'un pommier.<br>Le pommier est 4 fois moins haut : 24 ÷ 4 = <strong>6 m</strong>.<br>Dessin : une barre pour le pommier, quatre barres égales pour le chêne.</div>
 <h4>Connaître le total et la comparaison</h4>
 <div class="exemple">Deux sacs contiennent 60 billes. Le grand en contient 4 fois plus que le petit. Combien dans chacun ?<br>Petit sac : 1 part. Grand sac : 4 parts. En tout : 5 parts.<br>Une part : 60 ÷ 5 = 12. Petit sac : <strong>12 billes</strong>. Grand sac : 4 × 12 = <strong>48 billes</strong>.</div>
+<p>Avec « <strong>de plus</strong> », la méthode change : j'enlève d'abord l'écart pour obtenir deux barres égales.</p><div class="exemple">Deux classes ont récolté 52,60 € en tout. Le CM2 a récolté 6,40 € de plus que le CM1. Combien a récolté chaque classe ?<br>Sans l'écart : 52,60 − 6,40 = 46,20 €. Une barre : 46,20 ÷ 2 = 23,10 €.<br>CM1 : <strong>23,10 €</strong>. CM2 : 23,10 + 6,40 = <strong>29,50 €</strong>. Vérification : 23,10 + 29,50 = 52,60.</div><h4>Remonter une histoire</h4><div class="exemple">Inès reçoit 30 €, puis dépense 12,50 €. Il lui reste 41,20 €. Combien avait-elle au début ?<br>Je pars de la fin et je fais les opérations inverses.<br>Avant la dépense : 41,20 + 12,50 = 53,70 €. Avant le cadeau : 53,70 − 30 = <strong>23,70 €</strong>.</div>
 <h4>Problèmes à plusieurs étapes</h4>
 <div class="exemple">Un club achète 4 ballons à 17,50 € et 3 filets identiques. Il paie 115 €. Quel est le prix d'un filet ?<br>Étape 1, les ballons : 4 × 17,50 = 70 €.<br>Étape 2, les filets : 115 − 70 = 45 €.<br>Étape 3, un filet : 45 ÷ 3 = <strong>15 €</strong>.</div>
 <p>Si tu es bloqué, pose-toi la question cachée : « De quoi ai-je besoin avant de répondre ? »</p>
@@ -317,7 +325,9 @@ COURS["maths"] = {
 <h4>Optimiser, c'est chercher la meilleure solution</h4>
 <p>Dans un <strong>problème d'optimisation</strong>, on cherche le plus grand, le plus petit, le moins cher ou le plus court. On essaie plusieurs solutions, avec ordre, puis on compare.</p>
 <div class="exemple">On achète exactement 20 stylos. Un paquet de 8 coûte 10 €, un paquet de 4 coûte 6 €.<br>0 paquet de 8 et 5 paquets de 4 : 5 × 6 = 30 €.<br>1 paquet de 8 et 3 paquets de 4 : 10 + 18 = 28 €.<br>2 paquets de 8 et 1 paquet de 4 : 20 + 6 = <strong>26 €</strong>.<br>La solution la moins chère est 2 paquets de 8 et 1 paquet de 4.</div>
+<p>Parfois, on demande <strong>toutes</strong> les solutions. J'essaie tous les cas dans l'ordre et je m'arrête quand le nombre devient trop grand.</p><div class="exemple">On range 50 œufs dans des boîtes de 8 et des boîtes de 6, toutes pleines. Quelles sont les solutions ?<br>0 boîte de 8 : il reste 50, pas un multiple de 6. 1 boîte : il reste 42 = 7 × 6, oui.<br>2 boîtes : il reste 34, non. 3 boîtes : il reste 26, non.<br>4 boîtes : il reste 18 = 3 × 6, oui. 5 boîtes : il reste 10, non. 6 boîtes : il reste 2, non. 7 boîtes : 56, c'est trop.<br>Il y a <strong>2 solutions</strong> : 1 boîte de 8 et 7 de 6, ou 4 boîtes de 8 et 3 de 6.</div>
 <div class="exemple">Avec 20 m de grillage, on fait un enclos rectangulaire dont les côtés mesurent un nombre entier de mètres. Lequel a la plus grande aire ?<br>Longueur + largeur = 10 m.<br>9 et 1 : 9 m². 8 et 2 : 16 m². 7 et 3 : 21 m². 6 et 4 : 24 m². 5 et 5 : <strong>25 m²</strong>.<br>Le meilleur enclos est un carré de 5 m de côté.</div>
+<p>Quand il faut <strong>plusieurs matériaux</strong>, je calcule ce que permet chacun. Celui qui manque en premier décide.</p><div class="exemple">Pour un nichoir, il faut un morceau de planche de 80 cm, 8 vis et 2 charnières. On a 5 planches de 2 m, 70 vis et 18 charnières. Combien de nichoirs au plus ?<br>Planches : dans 200 cm, on coupe 2 morceaux de 80 cm (il reste 40 cm inutiles). 5 × 2 = 10 nichoirs.<br>Vis : 70 = (8 × 8) + 6, donc 8 nichoirs.<br>Charnières : 18 ÷ 2 = 9 nichoirs.<br>On peut fabriquer <strong>8 nichoirs</strong> : ce sont les vis qui manquent en premier.</div>
 <h4>Essayer, organiser, vérifier</h4>
 <ul><li>1. Je commence par un exemple, pour bien comprendre.</li>
 <li>2. Je choisis un outil : liste, tableau ou arbre.</li>
@@ -363,9 +373,11 @@ COURS["maths"] = {
 <ul><li>? + 27 = 90 : ? = 90 − 27 = 63.</li>
 <li>? × 7 = 91 : ? = 91 ÷ 7 = 13.</li>
 <li>? ÷ 4 = 15 : ? = 15 × 4 = 60.</li></ul>
+<p>Avec <strong>deux opérations</strong>, je cherche d'abord la valeur de la parenthèse, puis le nombre.</p><div class="exemple">(3 × ?) + 4 = 31 : la parenthèse vaut 31 − 4 = 27. Donc ? = 27 ÷ 3 = <strong>9</strong>.<br>20 = 12 + (? ÷ 6) : la parenthèse vaut 20 − 12 = 8. Donc ? = 8 × 6 = <strong>48</strong>.<br>(2 × ?) + 6 = 13 : la parenthèse vaut 7. Donc ? = 7 ÷ 2 = <strong>3,5</strong>. Le nombre cherché peut être décimal.</div>
 <h4>Problèmes avec des nombres inconnus</h4>
 <p>On peut dessiner chaque objet dont on ne connaît pas le prix avec un <strong>symbole</strong> ou une barre.</p>
 <div class="exemple">2 paires de ciseaux et 3 stylos coûtent 20 €. 2 paires de ciseaux et 5 stylos coûtent 24 €.<br>Je compare : il y a 2 stylos de plus et 4 € de plus. Un stylo coûte 4 ÷ 2 = <strong>2 €</strong>.<br>3 stylos coûtent 6 €. Les 2 paires de ciseaux coûtent 20 − 6 = 14 €. Une paire coûte <strong>7 €</strong>.</div>
+<div class="exemple">Une boîte contient 140 jetons. Il y a 3 fois plus de rouges que de jaunes, et 15 bleus de plus que de jaunes.<br>Jaunes : 1 barre. Rouges : 3 barres. Bleus : 1 barre et 15 jetons. En tout : 5 barres et 15 jetons.<br>5 barres : 140 − 15 = 125. Une barre : 125 ÷ 5 = 25.<br><strong>25 jaunes, 75 rouges, 40 bleus</strong>. Vérification : 25 + 75 + 40 = 140.</div>
 <h4>Une règle qui marche toujours</h4>
 <p>Un site vend des tee-shirts à 12 € l'un, avec 5 € de livraison. Le prix total est : (<strong>nombre de tee-shirts</strong> × 12) + 5. Pour 4 tee-shirts : (4 × 12) + 5 = 53 €. On peut écrire N à la place du nombre de tee-shirts.</p>
 <h4>Les suites de nombres</h4>
@@ -373,6 +385,7 @@ COURS["maths"] = {
 <ul><li>5 ; 12 ; 19 ; 26… Règle : + 7. Le suivant est 33.</li>
 <li>3 ; 6 ; 12 ; 24… Règle : × 2. Le suivant est 48.</li>
 <li>7 ; 15 ; 31 ; 63… Règle : × 2 puis + 1. Le suivant est 127.</li></ul>
+<div class="exemple">4 ; 9 ; 14 ; 19… Quel est le 50e nombre ?<br>Du 1er au 2e, on ajoute 5 une fois. Du 1er au 3e, deux fois. Du 1er au 50e, 49 fois.<br>4 + (49 × 5) = 4 + 245 = <strong>249</strong>.</div>
 <h4>Les suites de motifs</h4>
 <div class="exemple">On construit une rangée de carrés avec des allumettes. Deux carrés voisins ont un côté en commun.<br>1 carré : 4 allumettes. 2 carrés : 7. 3 carrés : 10.<br>Chaque nouveau carré ajoute 3 allumettes. La première allumette est toute seule.<br>Nombre d'allumettes = 1 + (3 × nombre de carrés).<br>Pour 20 carrés : 1 + (3 × 20) = <strong>61 allumettes</strong>.</div>
 <p>Cette règle évite de dessiner les 20 carrés !</p>
@@ -398,6 +411,7 @@ COURS["maths"] = {
 <ul><li>Par <strong>superposition</strong> : je pose une figure sur l'autre.</li>
 <li>Par <strong>découpage et recollement</strong> : si je découpe une figure et que je recolle tous les morceaux sans trou ni superposition, l'aire ne change pas.</li>
 <li>En <strong>comptant</strong> combien de fois une même surface recouvre la figure.</li></ul>
+<p>Si le bord est courbe, j'<strong>encadre</strong> l'aire. Je compte les carreaux entièrement dans la figure, puis tous ceux qu'elle touche.</p><div class="exemple">14 carreaux sont entièrement dans la tache. Elle touche 26 carreaux en tout.<br>Son aire est comprise entre <strong>14 et 26 carreaux</strong>. Deux demi-carreaux comptent pour un carreau.</div>
 <h4>Les unités d'aire</h4>
 <p>1 <strong>cm²</strong> est l'aire d'un carré de 1 cm de côté. 1 <strong>dm²</strong> est l'aire d'un carré de 1 dm de côté. 1 <strong>m²</strong> est l'aire d'un carré de 1 m de côté.</p>
 <p>Dans un carré de 1 dm de côté, on range 10 lignes de 10 petits carrés de 1 cm² : il y en a 100.</p>
@@ -415,6 +429,7 @@ COURS["maths"] = {
 <div class="exemple">Un terrain rectangulaire de 12 m sur 9 m contient un bassin carré de 3 m de côté.<br>Terrain : 12 × 9 = 108 m². Bassin : 3 × 3 = 9 m².<br>Aire du terrain sans le bassin : 108 − 9 = <strong>99 m²</strong>.<br><br>Un triangle rectangle est la moitié d'un rectangle. Si le rectangle mesure 6 cm sur 4 cm, l'aire du triangle est 24 ÷ 2 = <strong>12 cm²</strong>.</div>
 <h4>Même périmètre, aires différentes</h4>
 <p>Rectangle de 7 cm sur 1 cm : périmètre 16 cm, aire 7 cm². Carré de 4 cm de côté : périmètre 16 cm, aire 16 cm². Le périmètre est le même, mais pas l'aire !</p>
+<div class="exemple">Une plus grande aire ne veut pas dire un plus grand périmètre.<br>Carré de 5 cm de côté : aire 25 cm², périmètre 20 cm.<br>Rectangle de 10 cm sur 2 cm : aire 20 cm², périmètre 24 cm.<br>Le carré a la plus grande aire, mais le <strong>plus petit périmètre</strong>.</div>
 <div class="regle">🔑 Pièges fréquents :<br>1. 1 m² ne vaut <strong>pas</strong> 100 cm², mais 10 000 cm².<br>2. Avant de multiplier, mets les deux longueurs dans la même unité : 2 m sur 50 cm, c'est 200 cm sur 50 cm, soit 10 000 cm².<br>3. Si on double les côtés d'un carré, le périmètre double, mais l'aire est multipliée par 4.</div>
 <h4>Ce que tu dois savoir faire</h4>
 <ul><li>Distinguer aire et périmètre.</li><li>Comparer des aires par découpage ou avec une unité.</li><li>Convertir des cm², dm² et m².</li><li>Calculer l'aire d'un carré, d'un rectangle et d'une figure composée.</li></ul>`},
@@ -449,6 +464,7 @@ COURS["maths"] = {
 <div class="exemple">Un film commence à 14 h 50 et dure 1 h 35 min.<br>14 h 50 + 1 h 35 min = 15 h 85 min. Or 85 min = 1 h 25 min.<br>Il finit à <strong>16 h 25</strong>.</div>
 <h4>Trouver l'heure de départ</h4>
 <div class="exemple">Un trajet de 45 min se termine à 10 h 20. Je recule de 20 min : 10 h. Puis de 25 min : <strong>9 h 35</strong>.</div>
+<h4>Avec des heures, des minutes et des secondes</h4><div class="exemple">Durée de 9 h 47 min 35 s à 12 h 21 min 10 s :<br>jusqu'à 9 h 48 min : 25 s. Jusqu'à 10 h : 12 min. Jusqu'à 12 h : 2 h. Puis 21 min 10 s.<br>Total : 2 h, 12 + 21 = 33 min, 25 + 10 = 35 s, soit <strong>2 h 33 min 35 s</strong>.<br><br>Une course de 1 h 12 min 45 s finit à 11 h 05 min 20 s. Quand a-t-elle commencé ?<br>Je recule de 1 h : 10 h 05 min 20 s. De 12 min : 9 h 53 min 20 s. De 45 s : <strong>9 h 52 min 35 s</strong>.<br><br>1 h 25 min en secondes : 60 + 25 = 85 min, puis 85 × 60 = <strong>5 100 s</strong>.</div>
 <div class="regle">🔑 Pièges fréquents :<br>1. Les durées ne vont pas de 100 en 100 mais de <strong>60 en 60</strong>.<br>2. 1,5 h n'est pas 1 h 50 min ni 1 h 5 min : c'est une heure et demie, soit 1 h 30 min.<br>3. Additionne toujours des mesures qui ont la même unité : 2 m + 35 cm = 2,35 m.</div>
 <h4>Ce que tu dois savoir faire</h4>
 <ul><li>Choisir la bonne unité et convertir.</li><li>Lire et placer les aiguilles, avec les secondes.</li><li>Comparer des durées, calculer une durée, une heure de début ou de fin.</li><li>Résoudre un problème de durées en plusieurs étapes.</li></ul>`},
@@ -494,6 +510,7 @@ COURS["maths"] = {
 <h4>Perpendiculaires et parallèles</h4>
 <ul><li>Deux droites <strong>perpendiculaires</strong> se coupent en formant un angle droit. On vérifie avec l'équerre.</li>
 <li>Deux droites <strong>parallèles</strong> ne se coupent jamais, même si on les prolonge. Leur écart reste le même partout.</li></ul>
+<p>Ces signes remplacent des mots :</p><table><tr><th>J'écris</th><th>Je lis</th></tr><tr><td>(AB) ⊥ (CD)</td><td>la droite (AB) est perpendiculaire à la droite (CD)</td></tr><tr><td>(AB) // (EF)</td><td>la droite (AB) est parallèle à la droite (EF)</td></tr><tr><td>M ∈ [AB]</td><td>le point M appartient au segment [AB]</td></tr><tr><td>N ∉ [AB]</td><td>le point N n'appartient pas au segment [AB]</td></tr></table>
 <h4>Les polygones</h4>
 <p>Un <strong>polygone</strong> est une figure fermée tracée avec des segments. On le nomme en suivant ses sommets dans l'ordre. Triangle : 3 côtés. Quadrilatère : 4. Pentagone : 5. Hexagone : 6. Une <strong>diagonale</strong> relie deux sommets qui ne se suivent pas.</p>
 <h4>Les triangles</h4>
@@ -535,6 +552,7 @@ COURS["maths"] = {
 <h4>Construire un triangle avec le compas</h4>
 <div class="exemple">Triangle de côtés AB = 6 cm, AC = 5 cm et BC = 4 cm :<br>1. Je trace [AB] de 6 cm.<br>2. J'ouvre le compas de 5 cm et je trace un arc de centre A.<br>3. J'ouvre le compas de 4 cm et je trace un arc de centre B.<br>4. Les deux arcs se coupent en C. Je trace [AC] et [BC].</div>
 <p>Pour un triangle équilatéral de 5 cm, le compas garde la même ouverture : 5 cm. Pour un triangle rectangle, je commence par l'angle droit, avec l'équerre.</p>
+<div class="exemple">Triangle EFG rectangle en E, avec EF = 6 cm et FG = 9 cm :<br>1. Je trace [EF] de 6 cm.<br>2. En E, je trace la perpendiculaire à [EF].<br>3. J'ouvre le compas de 9 cm et je trace un arc de centre F. Il coupe la perpendiculaire en G.<br>4. Je trace [FG].<br><br>Losange ABCD de 7 cm de côté, avec la diagonale AC = 6 cm :<br>1. Je trace [AC] de 6 cm.<br>2. Avec le compas ouvert de 7 cm, je trace un arc de centre A et un arc de centre C, des deux côtés de [AC].<br>3. Les arcs se coupent en B et en D. Je relie A, B, C et D.</div>
 <h4>Écrire un programme de construction</h4>
 <p>Un <strong>programme de construction</strong> donne les étapes dans l'ordre, avec des mots précis. Un camarade doit pouvoir faire la figure sans la voir.</p>
 <div class="exemple">1. Tracer un carré ABCD de 4 cm de côté.<br>2. Tracer les diagonales [AC] et [BD]. Appeler O leur point d'intersection.<br>3. Tracer le cercle de centre O passant par A.<br>Résultat : le cercle passe aussi par B, C et D.</div>
@@ -575,6 +593,7 @@ COURS["maths"] = {
 <h4>Les assemblages de cubes</h4>
 <p>Pour compter les cubes d'un empilement, je compte étage par étage. Je n'oublie pas les cubes <strong>cachés</strong> sous les autres.</p>
 <div class="exemple">Un assemblage a 6 cubes en bas, 3 au milieu et 1 en haut : 6 + 3 + 1 = <strong>10 cubes</strong>.<br>Pour former un grand cube de 3 cubes de côté, il en faut 3 × 3 × 3 = 27. Il manque donc 27 − 10 = <strong>17 cubes</strong>.</div>
+<h4>Les vues d'un assemblage</h4><p>Une <strong>vue</strong> est ce que l'on voit en regardant d'un seul côté, sans relief. Chaque cube visible devient un carré.</p><div class="exemple">Je pose 3 cubes en ligne, de gauche à droite. J'ajoute 1 cube sur celui de gauche, et 1 cube devant celui de droite. Il y a 5 cubes.<br><strong>Vue de face</strong> : 3 carrés en ligne, et 1 carré au-dessus de celui de gauche.<br><strong>Vue de dessus</strong> : 3 carrés en ligne, et 1 carré devant celui de droite.<br><strong>Vue de droite</strong> : 2 carrés côte à côte, et 1 carré au-dessus de celui de droite.<br><strong>Vue de gauche</strong> : 2 carrés côte à côte, et 1 carré au-dessus de celui de gauche.</div><p>La vue de gauche et la vue de droite sont retournées l'une par rapport à l'autre, comme dans un miroir.</p>
 <h4>Se déplacer et coder un déplacement</h4>
 <p>Sur un plan de quartier, on se repère avec les noms de rues, les bâtiments ou les cases d'un quadrillage. On décrit un trajet avec des mots précis : avancer, tourner à gauche, tourner à droite, traverser, longer, faire demi-tour.</p>
 <div class="exemple">Un robot est tourné vers le nord (le haut du quadrillage).<br>Programme : avancer de 3 cases ; pivoter d'un quart de tour à droite ; avancer de 2 cases ; pivoter d'un quart de tour à droite ; avancer de 1 case.<br>À la fin, il est 2 cases à droite et 2 cases au-dessus du départ (3 − 1 = 2). Il regarde vers le sud.</div>
@@ -666,6 +685,7 @@ COURS["maths"] = {
 <h4>Passer par une étape intermédiaire</h4>
 <div class="exemple">6 cubes identiques pèsent 16 kg. Combien pèsent 15 cubes ?<br>3 cubes, c'est 2 fois moins que 6 : 16 ÷ 2 = 8 kg.<br>15 cubes, c'est 5 fois plus que 3 cubes : 5 × 8 = <strong>40 kg</strong>.</div>
 <div class="exemple">4 stylos coûtent 6 €. Combien coûtent 14 stylos ?<br>2 stylos, c'est 2 fois moins que 4 : 6 ÷ 2 = 3 €.<br>14 stylos, c'est 7 fois plus que 2 : 7 × 3 = <strong>21 €</strong>.</div>
+<h4>Passer par l'unité</h4><p>Si je ne vois pas de lien simple entre les deux quantités, je cherche la valeur d'<strong>un seul</strong> objet.</p><div class="exemple">3 boîtes identiques empilées ont une hauteur de 36 cm. Quelle est la hauteur de 7 boîtes ?<br>1 boîte, c'est 3 fois moins : 36 ÷ 3 = 12 cm.<br>7 boîtes, c'est 7 fois plus qu'une boîte : 7 × 12 = <strong>84 cm</strong>.</div>
 <p>Tu n'as pas besoin de tableau : des phrases et des calculs suffisent.</p>
 <h4>Bien rédiger</h4>
 <p>Écris ton raisonnement avec des phrases courtes : « 15 pots, c'est… », « donc le prix est… ». Précise toujours de quoi tu parles : des pots, des euros, des litres.</p>
