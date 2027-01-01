@@ -194,8 +194,8 @@ ILLUSTRATIONS['histoire-cm1']=(function(){
 
   // ── Échanges ──
   const echanges=face({titre:'D’Amérique vers l’Europe ➡️',c:'#FFF1C9',items:['🍅 tomate','🥔 pomme de terre','🌽 maïs','🍫 cacao','🌶️ piment','🍍 ananas','🦃 dinde','🪙 or et argent']},{titre:'⬅️ D’Europe vers l’Amérique',c:'#DDEBF8',items:['🌾 blé','🍇 vigne','🌱 canne à sucre','🐎 chevaux','🐄 vaches','🐑 moutons','🐖 cochons','🧵 tissus, objets en métal']});
-  const origines=(()=>{const a=(q1,q2,c)=>fleche(...q1,...q2,c,-9,2.6);const P=ILLU.xy;return monde({},a(P(-72,-10),P(0,47),'#B3261E')+a(P(80,24),P(-52,-8),'#3F7A4A').replace(/$/,'')+a(P(38,8),P(-60,15),'#6B4A2B')
-    +emoji(...P(-82,-16),'🍅',16)+emoji(...P(92,30),'🌱',16)+emoji(...P(44,2),'☕',16),'Carte : la tomate part d’Amérique, la canne à sucre d’Asie et le café d’Afrique');})();
+  const origines=(()=>{const a=(q1,q2,c)=>fleche(...q1,...q2,c,-9,2.6);const P=ILLU.xy;return monde({},a(P(-72,-10),P(0,47),'#B3261E')+a(P(136,-4),P(80,24),'#3F7A4A')+a(P(74,24),P(-52,-8),'#3F7A4A').replace(/$/,'')+a(P(38,8),P(-60,15),'#6B4A2B')
+    +emoji(...P(-82,-16),'🍅',16)+emoji(...P(142,-6),'🌱',16)+emoji(...P(44,2),'☕',16),'Carte : la tomate part d’Amérique, la canne à sucre de Nouvelle-Guinée, en passant par l’Asie, et le café d’Afrique');})();
 
   // ── 1789 ──
   const causes=svg(236,r(0,0,340,236,'#FBFAFF')+[[6,'#F8E1CF','⚖️','Inégalités',['le tiers état','paie presque','tous les impôts']],[118,'#FFF1C9','🍞','Crise',['pain très cher,','caisses de','l’État vides']],[230,'#DDEBF8','📖','Lumières',['idées nouvelles :','liberté,','égalité']]].map(([x,c,e,a,l])=>r(x,6,104,112,c,'rx="9"')+emoji(x+52,34,e,22)+t(x+52,54,a,'style="font-size:13px"')+l.map((s,i)=>t(x+52,74+i*15,s,'style="font-size:11.5px;font-weight:600"')).join('')).join('')
@@ -251,7 +251,7 @@ ILLUSTRATIONS['histoire-cm1']=(function(){
       {id:'plantation',titre:'Le plan d’une plantation',avant:'La vie dans une plantation',svg:plantation,legende:['Les champs de canne à sucre','La maison du maître','Les cases des esclaves','Le moulin, qui écrase la canne','La sucrerie, où l’on cuit le jus','Le navire qui emporte le sucre'],note:'Plan simplifié. Le travail y est forcé, épuisant et sans salaire.'}],
     'echanges-colonies':[
       {id:'echanges',titre:'Ce qui traverse l’océan',avant:'Le tableau des échanges',svg:echanges},
-      {id:'origines',titre:'D’où viennent ces plantes ?',avant:'Des produits cultivés dans les colonies',svg:origines+legendeC([['#B3261E','tomate : d’Amérique vers l’Europe'],['#3F7A4A','canne à sucre : d’Asie vers l’Amérique'],['#6B4A2B','café : d’Afrique vers l’Amérique']]),note:'Flèches simplifiées : la canne à sucre et le café sont passés par d’autres régions avant d’arriver en Amérique.'}],
+      {id:'origines',titre:'D’où viennent ces plantes ?',avant:'Des produits cultivés dans les colonies',svg:origines+legendeC([['#B3261E','tomate : d’Amérique vers l’Europe'],['#3F7A4A','canne à sucre : née en Nouvelle-Guinée, passée par l’Asie, puis l’Amérique'],['#6B4A2B','café : d’Afrique vers l’Amérique']]),note:'Flèches simplifiées : la canne à sucre et le café sont passés par d’autres régions avant d’arriver en Amérique.'}],
     'france-avant-1789':[
       {id:'causes-1789',titre:'Pourquoi la colère monte',svg:causes},
       {id:'lumieres',titre:'Quatre philosophes, quatre idées',avant:'Un contexte intellectuel',svg:cases([['⚖️','Montesquieu','séparer les pouvoirs','#DDEBF8'],['💬','Voltaire','liberté d’expression et tolérance','#FFF1C9'],['🤝','Rousseau','égalité, pouvoir du peuple','#E4F3DC'],['📚','Diderot','le savoir pour tous, l’Encyclopédie','#F8E1CF']],2)}],

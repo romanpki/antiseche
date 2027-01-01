@@ -554,7 +554,7 @@ COURS["histoire-cm1"] = {
       <h4>Des produits cultivés dans les colonies</h4>
       <p>D'autres denrées ne sont pas nées en Amérique. Les Européens y ont apporté la plante pour la cultiver en grande quantité.</p>
       <ul>
-        <li>La <strong>canne à sucre</strong> vient d'Asie. Elle est cultivée par des esclaves au Brésil et dans les îles des Antilles. Le sucre est vendu en Europe.</li>
+        <li>La <strong>canne à sucre</strong> vient de Nouvelle-Guinée, une grande île d'Océanie. Elle passe par l'Asie avant d'arriver en Amérique. Elle est cultivée par des esclaves au Brésil et dans les îles des Antilles. Le sucre est vendu en Europe.</li>
         <li>Le <strong>café</strong> vient d'Afrique. Il est planté dans les Antilles et au Brésil, surtout à partir du XVIII<sup>e</sup> siècle.</li>
       </ul>
       <h4>Le tableau des échanges</h4>

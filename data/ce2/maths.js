@@ -538,7 +538,7 @@ COURS["maths-ce2"] = {
       <div class="regle">1 euro = 100 centimes</div>
       <ul>
         <li>Les pièces : 1, 2, 5, 10, 20 et 50 centimes, puis 1 € et 2 €.</li>
-        <li>Les billets : 5 €, 10 €, 20 €, 50 €, 100 € et 200 €.</li>
+        <li>Les billets : 5 €, 10 €, 20 €, 50 €, 100 € et 200 €. Il reste aussi quelques billets de 500 €, mais on n'en fabrique plus.</li>
       </ul>
       <p>On échange par dix : 10 pièces de 1 centime = 10 centimes ; 10 pièces de 10 centimes = 1 € ; 10 pièces de 1 € = 10 € ; 10 billets de 10 € = 100 € ; 10 billets de 100 € = 1 000 €.</p>
       <h4>Écrire un prix avec une virgule</h4>

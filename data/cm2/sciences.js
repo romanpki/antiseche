@@ -395,7 +395,7 @@ COURS["sciences"] = {
         <li>réduire l'énergie utilisée ;</li>
         <li>prévoir le tri des matériaux.</li>
       </ul>
-      <div class="exemple">Une gourde en métal demande plus d'énergie à fabriquer qu'une bouteille en plastique. Elle devient intéressante si on l'utilise très longtemps.</div>
+      <div class="exemple">Une gourde en métal demande plus d'énergie à fabriquer qu'une bouteille en plastique jetable. Elle devient intéressante si on l'utilise très longtemps.</div>
       <div class="regle">Un test doit répondre aux contraintes du départ. Un bel objet qui ne répond pas au problème n'est pas une bonne solution. Un essai raté est utile si on comprend pourquoi.</div>
       <h4>Ce que tu dois savoir faire</h4>
       <ul><li>Faire la liste des contraintes.</li><li>Dessiner un croquis légendé.</li><li>Comparer deux solutions avec des critères.</li><li>Nommer les étapes du cycle de vie d'un objet.</li></ul>`},
