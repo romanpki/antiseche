@@ -9,7 +9,7 @@ const Profils=(function(){
   const AVATARS=['🦊','🐼','🐯','🦁','🐸','🐵','🐨','🐙','🦄','🐢','🐬','🦉'];
   const NIVEAUX=['CE2','CM1','CM2','6e','5e','4e','3e'];
   const K_LISTE='ant_profils', K_MIGR='ant_migration_v1', K_PLUSTARD='ant_profils_plustard';
-  const DONNEES=/^(cm2_history$|cm2_qarchive_|ant_err_)/;
+  const DONNEES=/^(cm2_history$|cm2_qarchive_|ant_err_|ant_brevet_)/;
   const NOM_MAX=20;
 
   let actif=null;        // profil en cours

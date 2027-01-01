@@ -157,7 +157,7 @@ ILLUSTRATIONS['emc-cm1']=(function(){
   // ═══ 6. Écologie ═══
   const bout=(x,y)=>p(`M${x} ${y}v-16l4 -6v-5h6v5l4 6v16Z`,'#9CCBEA',S)+r(x+3.5,y-30,7,4,'#2F5D8C');
   const robinet=svg(226,r(0,0,340,226,'#F3F8FC')+p('M14 26H52Q66 26 66 42V50H54V44Q54 38 48 38H14Z','#A9B4C0',S)+r(30,14,12,12,'#A9B4C0',S)+r(22,8,28,7,'#C5352B',S)+`<path d="M60 52V82" stroke="#5FA8D6" stroke-width="8"/>`+p('M34 82H88Q86 98 61 98Q36 98 34 82Z','#fff',S)
-    +tx(214,24,'Le robinet coule pendant le brossage.',11)+tx(214,46,'6 litres par minute',12,B)+tx(214,66,'6 × 2 minutes = 12 litres',12,B)+tx(214,86,'1 bouteille dessinée = 1 litre',10.5,'#5A5A66')
+    +tx(214,24,'Le robinet coule pendant le brossage.',11)+tx(214,46,'Robinet économe : 6 litres par minute',12,B)+tx(214,66,'6 × 2 minutes = 12 litres',12,B)+tx(214,86,'1 bouteille dessinée = 1 litre',10.5,'#5A5A66')
     +['Matin','Soir'].map((s,j)=>{let o=tx(28,136+j*44,s,11.5)+'';for(let i=0;i<12;i++)o+=bout(54+i*20,144+j*44);return o+tx(314,136+j*44,'12 L',12,R);}).join('')
     +tx(170,215,'12 + 12 = 24 litres gaspillés par jour',13,R),'Un robinet ouvert et deux rangées de douze bouteilles d’un litre');
 

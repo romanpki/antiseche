@@ -157,7 +157,7 @@ COURS["emc-ce2"] = {
         <tr><td>15</td><td>SAMU, urgence médicale</td></tr>
         <tr><td>17</td><td>police ou gendarmerie</td></tr>
         <tr><td>18</td><td>pompiers</td></tr>
-        <tr><td>112</td><td>toutes les urgences, partout en Europe</td></tr>
+        <tr><td>112</td><td>toutes les urgences, dans toute l'Union européenne</td></tr>
         <tr><td>114</td><td>urgences par SMS, pour les personnes sourdes ou qui ne peuvent pas parler</td></tr></table>
       <h4>Donner l'alerte</h4>
       <div class="exemple">« Bonjour, je m'appelle (mon nom) et j'ai 8 ans. Je suis au 12 rue des Lilas, à Dijon. Ma grand-mère est tombée. Elle me répond, mais elle ne peut pas se lever. »</div>

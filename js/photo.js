@@ -342,5 +342,5 @@ Réponds avec le JSON seul, sans texte autour : {"titre":"…","questions":[…]
     if(inp) inp.addEventListener('change',()=>charger());
   });
 
-  return {st,charger,valider:validerQuestions};
+  return {st,reduire,charger,valider:validerQuestions};
 })();

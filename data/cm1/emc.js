@@ -235,7 +235,7 @@ COURS["emc-cm1"] = {
         <tr><td>Déplacements</td><td>Aller à pied ou à vélo quand c'est possible</td><td>Air plus propre</td></tr>
         <tr><td>Nature</td><td>Ne pas cueillir de fleurs protégées, rester sur les sentiers</td><td>Animaux et plantes protégés</td></tr>
       </table>
-      <div class="exemple"><strong>Calcul.</strong> Un robinet ouvert laisse couler environ 6 litres par minute. Si je le laisse couler 2 minutes pendant le brossage, je gaspille 6 × 2 = 12 litres. Deux fois par jour, cela fait 24 litres.</div>
+      <div class="exemple"><strong>Calcul.</strong> Un robinet économe laisse couler environ 6 litres par minute, et un robinet ordinaire au moins deux fois plus. Si je laisse couler le robinet économe 2 minutes pendant le brossage, je gaspille 6 × 2 = 12 litres. Deux fois par jour, cela fait 24 litres.</div>
       <h4>Réduire, réutiliser, recycler</h4>
       <ul>
         <li><strong>Réduire</strong> : éviter d'acheter ce qui n'est pas utile. Le meilleur déchet est celui que l'on ne produit pas.</li>

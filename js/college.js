@@ -78,7 +78,7 @@ function blocAutres(classe){
   return ls.length?`<div class="subject-card cahier-autres"><details class="cahier-lecons" data-cle="autres"${cartesOuvertes.has('autres')?' open':''}><summary>📒 Autres leçons du cahier (${ls.length})</summary>${ls.map(l=>itemLecon(l,metaMatiere(l.matiere).color)).join('')}</details></div>`:'';
 }
 const ecoleDe=niv=>estPrimaire(niv)?'école primaire':'collège';
-function retourLecon(){if(estPrimaire(lecon.niveau)) goClasse(lecon.niveau); else showCollege();}
+function retourLecon(){if(lecon.brevet){Brevet.ouvrir();return;}if(estPrimaire(lecon.niveau)) goClasse(lecon.niveau); else showCollege();}
 
 function buildCollege(){
   const box=document.getElementById('college-cards');
@@ -86,7 +86,7 @@ function buildCollege(){
   const classe=classeVue&&!estPrimaire(classeVue)?classeVue:null;
   document.getElementById('college-titre').textContent=(classe||'Collège')+' 🏫';
   const html=NIVEAUX_COLLEGE.filter(niv=>!classe||niv===classe).map(niv=>{
-    const lecons=LECONS.filter(l=>l.niveau===niv);
+    const lecons=LECONS.filter(l=>l.niveau===niv&&!l.brevet);
     const programme=programmeDe(niv);
     if(!lecons.length&&!programme.length) return '';
     const mats=new Set([...lecons.map(l=>l.matiere),...programme.map(([id])=>matiereDuCours(id))]);
@@ -112,7 +112,7 @@ function buildCollege(){
         ${progHtml}${items}
       </details>`;
     }).join('');
-    return `${classe?'':`<div class="group-title">${niv}</div>`}<div class="subject-cards">${cards}</div>`;
+    return `${classe?'':`<div class="group-title">${niv}</div>`}${niv==='3e'?Brevet.carte():''}<div class="subject-cards">${cards}</div>`;
   }).join('');
   box.innerHTML=html||'<p class="college-empty">Aucune leçon pour l\'instant.</p>';
   box.querySelectorAll('details.college-card').forEach(d=>d.addEventListener('toggle',()=>{
@@ -426,7 +426,7 @@ function showLeconResults(){
     ${nErr?`<button class="btn-primary" style="background:${sc}" onclick="startLecon('${lecon.id}',true)">↻ Refaire mes erreurs (${nErr})</button>`:''}
     <button class="btn-${nErr?'secondary':'primary'}" ${nErr?'':`style="background:${sc}"`} onclick="startLecon('${lecon.id}')">🔄 Recommencer (questions mélangées)</button>
     <button class="btn-secondary" style="margin-top:8px" onclick="startLecon('${lecon.id}',false,true)">🎯 Mode défi : sans les choix des QCM</button>
-    <button class="btn-secondary" style="margin-top:8px" onclick="retourLecon()">${estPrimaire(lecon.niveau)?`🎒 Retour au ${lecon.niveau}`:'🏫 Retour au collège'}</button>`;
+    <button class="btn-secondary" style="margin-top:8px" onclick="retourLecon()">${lecon.brevet?'🎓 Retour au brevet':estPrimaire(lecon.niveau)?`🎒 Retour au ${lecon.niveau}`:'🏫 Retour au collège'}</button>`;
   document.querySelector('#quiz .difficulty-row').style.display='';
   showScreen('results');
 }

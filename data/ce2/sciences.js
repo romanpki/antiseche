@@ -147,7 +147,7 @@ COURS["sciences-ce2"] = {
       <p>Le papier est fait avec du bois. J'écris des deux côtés. Je garde les feuilles à moitié utilisées comme brouillon. J'imprime seulement si c'est utile.</p>
       <h4>Économiser l'eau</h4>
       <p>L'eau propre est précieuse. Je ferme le robinet quand je me brosse les dents. Je prends une douche courte à la place d'un bain. Je signale un robinet qui goutte.</p>
-      <div class="exemple">Un robinet ouvert laisse couler environ 10 litres d'eau par minute. Je le laisse ouvert 2 minutes pendant le brossage : 10 × 2 = 20. J'ai gaspillé 20 litres d'eau.</div>
+      <div class="exemple">Un robinet ouvert laisse couler environ 12 litres d'eau par minute. Je le laisse ouvert 2 minutes pendant le brossage : 12 × 2 = 24. J'ai gaspillé 24 litres d'eau.</div>
       <h4>Économiser l'énergie</h4>
       <ul><li><strong>Éclairage</strong> : j'éteins la lumière en sortant de la pièce. Le jour, j'ouvre les volets.</li><li><strong>Chauffage</strong> : je ferme les portes et les fenêtres quand le radiateur chauffe. Pour aérer, j'ouvre en grand quelques minutes. Si j'ai un peu froid, je mets un pull.</li><li><strong>Appareils</strong> : j'éteins vraiment l'écran au lieu de le laisser en veille.</li><li><strong>Déplacements</strong> : je vais à pied ou à vélo quand le trajet est court.</li></ul>
       <h4>Agir dans la classe</h4>

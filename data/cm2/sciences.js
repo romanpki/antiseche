@@ -339,7 +339,7 @@ COURS["sciences"] = {
         <tr><td>XIX<sup>e</sup> siècle</td><td>Locomotive à vapeur, qui brûle du charbon</td><td>D'abord transporter du charbon, puis des voyageurs et des marchandises</td></tr>
         <tr><td>XX<sup>e</sup> siècle</td><td>Locomotives électriques et diesels</td><td>Aller au travail, partir en vacances</td></tr>
         <tr><td>Depuis 1981 en France</td><td>TGV, à forme allongée, sur des lignes spéciales</td><td>Relier vite les grandes villes</td></tr>
-        <tr><td>Aujourd'hui</td><td>Trains plus économes ; essais de trains à batterie ou à hydrogène</td><td>Voyager en polluant moins</td></tr>
+        <tr><td>Aujourd'hui</td><td>Trains plus économes ; premiers trains à batterie ; essais de trains à hydrogène</td><td>Voyager en polluant moins</td></tr>
       </table>
       <p>D'autres objets ont suivi le même chemin. Pour <strong>s'éclairer</strong> : torche, bougie, lampe à huile, lampe à gaz, ampoule à filament, lampe LED. La LED consomme beaucoup moins d'électricité que l'ampoule à filament. Pour <strong>communiquer</strong> : lettre, télégraphe, téléphone fixe, téléphone mobile.</p>
       <h4>Un même besoin en ville et à la campagne</h4>

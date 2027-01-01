@@ -385,7 +385,7 @@ COURS["histoire"] = {
     {id: "ville-industrielle", title: "La ville industrielle", content: `
       <h4>Des villes qui grandissent vite</h4>
       <p>Au XIX<sup>e</sup> siècle, des usines s'installent près des mines, des rivières, des gares et des villes. Elles ont besoin de bras. Des paysans quittent leur village pour y travailler. Ce départ des campagnes vers les villes s'appelle l'<strong>exode rural</strong>. Des travailleurs arrivent aussi de l'étranger, par exemple de Belgique et d'Italie.</p>
-      <p>Lille, Roubaix, Saint-Étienne, Mulhouse, Lyon ou Paris grandissent beaucoup. En <strong>1931</strong>, pour la première fois, plus de la moitié des Français vivent en ville.</p>
+      <p>Lille, Roubaix, Saint-Étienne, Mulhouse, Lyon ou Paris grandissent beaucoup. Vers <strong>1931</strong>, pour la première fois, environ la moitié des Français vivent en ville. Ensuite, les citadins deviennent les plus nombreux.</p>
       <h4>Des quartiers très différents</h4>
       <table><tr><th>Quartiers ouvriers</th><th>Quartiers bourgeois</th></tr>
         <tr><td>Près des usines, souvent en périphérie ou en banlieue</td><td>Dans les beaux quartiers, loin des fumées</td></tr>
@@ -443,7 +443,7 @@ COURS["histoire"] = {
       <h4>Un changement lent et inégal</h4>
       <p>Toutes les campagnes ne changent pas au même rythme. Les grandes fermes des plaines du Nord et du Bassin parisien s'équipent plus tôt. Dans beaucoup de montagnes et de petites fermes, on travaille encore à la main au début du XX<sup>e</sup> siècle.</p>
       <div class="exemple">Chaîne de causes : machine à battre → moins d'ouvriers agricoles nécessaires → départ vers la ville → usines qui embauchent → villes qui grandissent.</div>
-      <div class="regle">Attention : au XIX<sup>e</sup> siècle, la France industrielle reste encore un pays très rural. Les villes ne deviennent majoritaires qu'en 1931.</div>
+      <div class="regle">Attention : au XIX<sup>e</sup> siècle, la France industrielle reste encore un pays très rural. Les villes ne deviennent majoritaires que vers 1931.</div>
       <h4>Ce que tu dois savoir faire</h4>
       <ul><li>Décrire la vie dans un village du XIX<sup>e</sup> siècle.</li><li>Citer trois machines ou techniques nouvelles.</li><li>Expliquer le lien entre machines, train et exode rural.</li></ul>`},
     {id: "premiere-guerre", title: "La Première Guerre mondiale (1914-1918)", content: `
@@ -571,7 +571,7 @@ COURS["histoire"] = {
       <p>Le régime de Vichy exclut les Juifs de nombreux métiers dès octobre 1940. En juin 1942, les Juifs de la zone occupée doivent porter une étoile jaune. Les <strong>16 et 17 juillet 1942</strong>, la police française arrête environ 13 000 Juifs à Paris et dans sa banlieue, dont plus de 4 000 enfants. C'est la <strong>rafle du Vélodrome d'Hiver</strong>, ou Vél' d'Hiv.</p>
       <p>Au total, environ <strong>76 000</strong> Juifs sont déportés de France, dont plus de 11 000 enfants. Très peu reviennent.</p>
       <h4>D'autres victimes</h4>
-      <p>Les nazis ont aussi commis un génocide contre les <strong>Tsiganes</strong> (Roms et Sinti) : au moins 200 000 personnes ont été tuées. Ils ont assassiné des personnes handicapées. Ils ont persécuté des opposants politiques, des résistants, des homosexuels, des Témoins de Jéhovah, des Polonais et des prisonniers de guerre soviétiques.</p>
+      <p>Les nazis ont aussi commis un génocide contre les <strong>Tsiganes</strong> (Roms et Sinti) : environ 200 000 personnes ont été tuées, mais le nombre exact n'est pas connu. Ils ont assassiné des personnes handicapées. Ils ont persécuté des opposants politiques, des résistants, des homosexuels, des Témoins de Jéhovah, des Polonais et des prisonniers de guerre soviétiques.</p>
       <p>Les <strong>camps de concentration</strong>, comme Buchenwald ou Ravensbrück, servaient à enfermer et à faire travailler les prisonniers jusqu'à l'épuisement.</p>
       <h4>Des personnes qui ont aidé</h4>
       <p>Des familles, des religieux, des enseignants et des villages entiers, comme <strong>Le Chambon-sur-Lignon</strong>, ont caché des Juifs. Ceux qui ont sauvé des Juifs au risque de leur vie peuvent recevoir le titre de <strong>Juste parmi les nations</strong>. En France, environ trois Juifs sur quatre ont survécu.</p>
@@ -646,7 +646,7 @@ COURS["histoire"] = {
       <ul>
         <li>Le <strong>Parlement européen</strong> siège à <strong>Strasbourg</strong> et travaille aussi à <strong>Bruxelles</strong>.</li>
         <li>La <strong>Commission européenne</strong>, à Bruxelles, propose les lois européennes.</li>
-        <li>Le drapeau bleu porte 12 étoiles dorées. Ce nombre représente l'unité, pas le nombre de pays.</li>
+        <li>Le drapeau bleu porte 12 étoiles dorées. Le nombre 12 représente quelque chose de complet. Ce n'est pas le nombre de pays. Le cercle représente l'entente entre les peuples.</li>
         <li>L'hymne vient de l'<em>Ode à la joie</em>, de Beethoven.</li>
         <li>La Journée de l'Europe est le <strong>9 mai</strong>.</li>
       </ul>

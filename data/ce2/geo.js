@@ -123,12 +123,12 @@ COURS["geo-ce2"] = {
         <tr><td>le Rhône</td><td>la mer Méditerranée</td></tr>
         <tr><td>le Rhin (frontière avec l'Allemagne)</td><td>la mer du Nord, aux Pays-Bas</td></tr></table>
       <h4>Les grandes villes</h4>
-      <table><tr><th>Commune</th><th>Habitants (environ, en 2022)</th></tr>
-        <tr><td>Paris</td><td>2 100 000</td></tr>
-        <tr><td>Marseille</td><td>880 000</td></tr>
-        <tr><td>Lyon</td><td>520 000</td></tr>
-        <tr><td>Toulouse</td><td>510 000</td></tr>
-        <tr><td>Nice</td><td>350 000</td></tr></table>
+      <table><tr><th>Commune</th><th>Habitants (environ, en 2025)</th></tr>
+        <tr><td>Paris</td><td>2 090 000</td></tr>
+        <tr><td>Marseille</td><td>891 000</td></tr>
+        <tr><td>Toulouse</td><td>524 000</td></tr>
+        <tr><td>Lyon</td><td>519 000</td></tr>
+        <tr><td>Nice</td><td>361 000</td></tr></table>
       <p>Une <strong>carte thématique</strong> parle d'un seul sujet, par exemple les villes. Chaque ville est un rond. Plus le rond est gros, plus la ville est peuplée. La légende donne la taille des ronds.</p>
       <div class="exemple">Sur cette carte, le rond de Paris est bien plus gros que celui de Nice. Marseille est au sud-est, au bord de la mer Méditerranée.</div>
       <h4>Le piège</h4>
