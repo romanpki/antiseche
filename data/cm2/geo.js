@@ -308,7 +308,7 @@ COURS["geo"] = {
       <ul>
         <li><strong>Protéger ses informations</strong> : on ne donne pas à un inconnu son nom, son adresse, son école, ses photos ou ses mots de passe.</li>
         <li><strong>Laisser peu de traces</strong> : les sites enregistrent des informations sur nos visites. Une image publiée peut être copiée et rester longtemps en ligne.</li>
-        <li><strong>Respecter les autres</strong> : on demande l'accord d'une personne avant de publier sa photo. Les insultes et le harcèlement sont interdits par la loi, aussi sur Internet.</li>
+        <li><strong>Respecter les autres</strong> : on demande l'accord d'une personne avant de publier sa photo. Pour un enfant, il faut aussi l'accord écrit de ses parents. Les insultes et le harcèlement sont interdits par la loi, aussi sur Internet.</li>
         <li><strong>Vérifier</strong> : une information peut être fausse ou ancienne.</li>
         <li><strong>Demander de l'aide</strong> : en cas de message inquiétant, on garde une preuve, on ne répond pas et on parle à un adulte.</li>
       </ul>
