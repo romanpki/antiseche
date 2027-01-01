@@ -263,7 +263,7 @@ COURS["allemand-3e"] = {
       <ul>
         <li>Après le verbe (attribut) : <strong>am + adjectif + -sten</strong> : <em>Im Winter ist es hier am kältesten.</em> : C'est en hiver qu'il fait le plus froid ici. <em>Lisa läuft am schnellsten.</em> : C'est Lisa qui court le plus vite.</li>
         <li>Devant un nom (épithète) : <strong>der / die / das + adjectif + -ste</strong> : <em>Die Zugspitze ist der höchste Berg Deutschlands.</em> : La Zugspitze est la plus haute montagne d'Allemagne.</li>
-        <li>Après -t, -d, -s, -ß, -z, -sch on ajoute <strong>-e-</strong> : <em>alt → am ältesten, heiß → am heißesten</em>.</li>
+        <li>Après -t, -d, -s, -ß, -z, -sch on ajoute <strong>-e-</strong> : <em>alt → am ältesten, heiß → am heißesten</em>. Exception : <em>groß → am größten</em>.</li>
       </ul>
 
       <h4>4. L'Umlaut des adjectifs courts</h4>

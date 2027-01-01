@@ -222,8 +222,8 @@ COURS["svt-3e"] = {
       </ul>
       <h4>Maîtriser sa procréation</h4>
       <ul>
-        <li><strong>Contraception</strong> : la <strong>pilule</strong> (hormones qui bloquent l'ovulation), le <strong>préservatif</strong> masculin ou féminin (empêche la rencontre des gamètes), le <strong>stérilet</strong> ou DIU (empêche la nidation et/ou agit sur les spermatozoïdes), l'implant. La <strong>contraception d'urgence</strong> (« pilule du lendemain ») se prend le plus tôt possible après un rapport à risque ; elle est gratuite et anonyme en pharmacie pour les mineures.</li>
-        <li><strong>PMA</strong> (procréation médicalement assistée) pour les couples qui ont des difficultés : insémination artificielle, <strong>fécondation in vitro</strong> (FIV, fécondation en laboratoire puis transfert de l'embryon dans l'utérus).</li>
+        <li><strong>Contraception</strong> : la <strong>pilule</strong> (hormones qui bloquent l'ovulation), le <strong>préservatif</strong> masculin ou féminin (empêche la rencontre des gamètes), le <strong>stérilet</strong> ou DIU (empêche la nidation et/ou agit sur les spermatozoïdes), l'implant. La <strong>contraception d'urgence</strong> (« pilule du lendemain ») se prend le plus tôt possible après un rapport à risque ; depuis 2023, elle est gratuite en pharmacie, sans ordonnance, pour toutes.</li>
+        <li><strong>PMA</strong> (procréation médicalement assistée), pour les couples qui ont des difficultés à avoir un enfant et, depuis 2021, pour les couples de femmes et les femmes seules : insémination artificielle, <strong>fécondation in vitro</strong> (FIV, fécondation en laboratoire puis transfert de l'embryon dans l'utérus).</li>
       </ul>
       <h4>Les IST</h4>
       <p>Les <strong>infections sexuellement transmissibles</strong> (VIH, chlamydia, papillomavirus HPV, herpès, syphilis...) se transmettent lors des rapports sexuels. Le <strong>préservatif est le seul moyen de contraception qui protège aussi des IST</strong>. Il existe un vaccin contre les papillomavirus, proposé au collège. Le dépistage permet de se faire soigner tôt.</p>
@@ -282,7 +282,7 @@ COURS["svt-3e"] = {
       <ul>
         <li>Depuis la révolution industrielle (vers 1850), les activités humaines rejettent beaucoup de gaz à effet de serre : combustion des énergies <strong>fossiles</strong> (charbon, pétrole, gaz) pour les transports, l'industrie, le chauffage ; <strong>déforestation</strong> ; élevage et rizières (méthane).</li>
         <li>La concentration de CO<sub>2</sub> est passée d'environ <strong>280 ppm</strong> avant l'ère industrielle à plus de <strong>420 ppm</strong> aujourd'hui.</li>
-        <li>Cet <strong>effet de serre additionnel</strong> provoque un réchauffement : la température moyenne mondiale a augmenté d'environ <strong>1,2 °C</strong> depuis la fin du XIX<sup>e</sup> siècle.</li>
+        <li>Cet <strong>effet de serre additionnel</strong> provoque un réchauffement : la température moyenne mondiale a augmenté de plus de <strong>1,2 °C</strong> depuis la fin du XIX<sup>e</sup> siècle.</li>
         <li>Conséquences : fonte des glaciers et de la banquise, <strong>élévation du niveau de la mer</strong> (dilatation de l'eau et fonte des glaces continentales), canicules et sécheresses plus fréquentes, pluies intenses, <strong>acidification des océans</strong> (blanchissement des coraux), déplacement d'espèces, risques pour l'agriculture et la santé.</li>
       </ul>
       <p>Le <strong>GIEC</strong> (Groupe d'experts intergouvernemental sur l'évolution du climat, créé en 1988) rassemble les travaux des scientifiques. L'<strong>Accord de Paris</strong> (COP21, 2015) vise à limiter le réchauffement « nettement en dessous de 2 °C », si possible à 1,5 °C.</p>

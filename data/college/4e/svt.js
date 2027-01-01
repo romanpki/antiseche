@@ -85,7 +85,7 @@ COURS["svt-4e"] = {
         <li>La <strong>contraception</strong> permet d'éviter une grossesse : <strong>préservatif</strong> (masculin ou féminin, qui empêche la rencontre des gamètes), <strong>pilule</strong> (hormones qui bloquent l'ovulation), <strong>stérilet</strong> (dispositif intra-utérin), implant.</li>
         <li>La <strong>contraception d'urgence</strong> (« pilule du lendemain ») s'utilise après un rapport non protégé, le plus tôt possible ; elle est gratuite et disponible en pharmacie ou à l'infirmerie scolaire.</li>
         <li>L'<strong>IVG</strong> (interruption volontaire de grossesse) est encadrée par la loi en France.</li>
-        <li>La <strong>PMA</strong> (procréation médicalement assistée) aide les couples qui ont des difficultés à avoir un enfant (exemple : fécondation in vitro).</li>
+        <li>La <strong>PMA</strong> (procréation médicalement assistée) aide à avoir un enfant quand la procréation naturelle n'est pas possible (exemple : fécondation in vitro).</li>
       </ul>
       <h4>Les IST</h4>
       <p>Les <strong>infections sexuellement transmissibles</strong> (VIH responsable du sida, chlamydia, papillomavirus...) se transmettent lors des rapports sexuels. Le <strong>préservatif</strong> est le seul moyen de contraception qui protège aussi des IST. Il existe un vaccin contre le papillomavirus.</p>

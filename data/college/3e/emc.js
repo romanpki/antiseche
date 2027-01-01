@@ -81,7 +81,7 @@ COURS["emc-3e"] = {
         <li><strong>2003</strong> : la République a une « organisation <strong>décentralisée</strong> » (plus de pouvoirs aux collectivités territoriales).</li>
         <li><strong>2005</strong> : intégration de la <strong>Charte de l'environnement</strong> (adoptée en 2004).</li>
         <li><strong>2008</strong> : grande réforme : limitation à <strong>deux mandats présidentiels consécutifs</strong>, création de la <strong>QPC</strong> et du <strong>Défenseur des droits</strong>, renforcement du Parlement, encadrement de l'article 49.3.</li>
-        <li><strong>2024</strong> : le <strong>8 mars 2024</strong>, la Constitution garantit la « liberté de la femme » de recourir à l'<strong>IVG</strong> (article 34). C'est le prolongement de la <strong>loi Veil de 1975</strong>.</li>
+        <li><strong>2024</strong> : le <strong>8 mars 2024</strong>, la Constitution inscrit « la liberté garantie à la femme » de recourir à l'<strong>IVG</strong> (article 34). C'est le prolongement de la <strong>loi Veil de 1975</strong>.</li>
       </ul>
       <h4>La laïcité de l'État</h4>
       <p>La <strong>laïcité</strong> est un principe de la République (article 1er de la Constitution). Elle repose sur la <strong>loi du 9 décembre 1905</strong> de séparation des Églises et de l'État :</p>
@@ -218,7 +218,7 @@ COURS["emc-3e"] = {
       <ul>
         <li>Article 11 (projet de loi) et article 89 (révision de la Constitution).</li>
         <li>Exemples : 1958 (Constitution), 1962 (élection du président au suffrage universel), 1969 (rejeté, de Gaulle démissionne), 1992 (Maastricht, « oui »), 2000 (quinquennat), 2005 (traité constitutionnel européen, « non » à environ 55 %).</li>
-        <li>Depuis 2008, le <strong>référendum d'initiative partagée</strong> (RIP) peut être lancé par 1/5 des parlementaires soutenus par 1/10 des électeurs inscrits.</li>
+        <li>Depuis 2008, le <strong>référendum d'initiative partagée</strong> (RIP) peut être lancé par 1/5 des parlementaires soutenus par 1/10 des électeurs inscrits. Le référendum n'a lieu que si le Parlement n'examine pas la proposition dans le délai prévu.</li>
         <li>Il existe aussi des référendums locaux.</li>
       </ul>
       <p><strong>Piège fréquent :</strong> en France, on n'élit pas directement le Premier ministre ni les sénateurs ni le maire.</p>
@@ -235,7 +235,7 @@ COURS["emc-3e"] = {
         <li><strong>Démocratie scolaire</strong> : élire et être <strong>délégué de classe</strong>, siéger au <strong>CVC</strong> (conseil de la vie collégienne), au conseil d'administration ; projets solidaires ou écologiques (éco-délégués).</li>
       </ul>
       <h4>S'engager dans les institutions</h4>
-      <p>Servir l'intérêt général dans l'<strong>armée</strong>, la <strong>police</strong>, la gendarmerie, la <strong>justice</strong>, l'<strong>éducation</strong>, chez les sapeurs-pompiers (souvent volontaires), la <strong>réserve</strong> militaire ou citoyenne. Pour les jeunes : le recensement à 16 ans et la <strong>Journée défense et citoyenneté</strong> (obligatoires), le <strong>service civique</strong> (volontaire, de 16 à 25 ans), les cadets de la défense, le service national universel (SNU, dispositif volontaire créé en 2019 pour les 15-17 ans).</p>
+      <p>Servir l'intérêt général dans l'<strong>armée</strong>, la <strong>police</strong>, la gendarmerie, la <strong>justice</strong>, l'<strong>éducation</strong>, chez les sapeurs-pompiers (souvent volontaires), la <strong>réserve</strong> militaire ou citoyenne. Pour les jeunes : le recensement à 16 ans et la <strong>Journée défense et citoyenneté</strong> (obligatoires), le <strong>service civique</strong> (volontaire, de 16 à 25 ans), les cadets de la défense.</p>
       <h4>La liberté de manifester</h4>
       <p>La <strong>manifestation</strong> permet d'exprimer collectivement une opinion et de faire <strong>pression</strong> sur les gouvernants. C'est une liberté protégée, découlant de la liberté d'expression. Elle doit être <strong>déclarée à l'avance</strong> (en mairie ou en préfecture) et peut être interdite en cas de risque grave de trouble à l'ordre public. La violence et les dégradations sont punies.</p>
       <h4>Des engagements pour de nouvelles causes</h4>

@@ -334,6 +334,6 @@ LECONS.push(
  {type:'trous',question:'Un fichier de 50 Mo est téléchargé à 100 Mbit/s. Rappel : 1 octet = 8 bits. Le téléchargement dure ____ s.',reponses:['4|4 s|4,0|quatre'],explication:'50 Mo = 400 Mbit et 400 / 100 = 4 s.'},
  {type:'vf',question:'L’adresse 192.168.1.300 est une adresse IPv4 valide.',vrai:false,attendu:'Chacun des quatre nombres est compris entre 0 et 255 : 300 est trop grand.'},
  {type:'vf',question:'Internet et le web désignent la même chose.',vrai:false,attendu:'Internet est le réseau mondial. Le web est l’un de ses services, comme le courriel.'},
- {type:'trous',question:'Le service qui traduit un nom de domaine en adresse IP s’appelle le ____.',reponses:['DNS|serveur DNS|service DNS'],explication:'Il joue le rôle d’un annuaire.'}
+ {type:'trous',question:'Pour savoir vers où envoyer un paquet, un routeur consulte sa table de ____.',reponses:['routage'],explication:'Elle indique la prochaine étape pour chaque réseau de destination.'}
 ]}
 );

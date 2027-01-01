@@ -23,7 +23,7 @@ COURS["physique-3e"] = {
       <h4>Éléments chimiques et classification périodique</h4>
       <p>Un <strong>élément chimique</strong> est défini par son numéro atomique Z. Chaque élément a un <strong>symbole</strong> : une majuscule, parfois suivie d'une minuscule. Exemples : H (hydrogène, Z = 1), C (carbone, Z = 6), N (azote, Z = 7), O (oxygène, Z = 8), Na (sodium, Z = 11), Cl (chlore, Z = 17), Fe (fer, Z = 26), Cu (cuivre, Z = 29), Zn (zinc, Z = 30).</p>
       <p>Les éléments sont rangés par Z croissant dans la <strong>classification périodique</strong> (tableau de Mendeleïev). Les éléments d'une même colonne ont des propriétés chimiques voisines.</p>
-      <p>Les éléments chimiques se <strong>conservent</strong> : les atomes présents sur Terre et dans notre corps ont été fabriqués dans les étoiles (on dit que nous sommes des « poussières d'étoiles »). L'Univers est surtout composé d'hydrogène et d'hélium.</p>
+      <p>Les éléments chimiques se <strong>conservent</strong> : la plupart des atomes présents sur Terre et dans notre corps ont été fabriqués dans les étoiles ; l'hydrogène, lui, date du début de l'Univers (on dit que nous sommes des « poussières d'étoiles »). L'Univers est surtout composé d'hydrogène et d'hélium.</p>
       <h4>Les molécules</h4>
       <p>Une <strong>molécule</strong> est un assemblage d'atomes liés entre eux. Elle est électriquement neutre. Sa <strong>formule chimique</strong> indique la nature et le nombre d'atomes (le chiffre en indice suit le symbole) :</p>
       <ul>
@@ -51,7 +51,7 @@ COURS["physique-3e"] = {
         <li>Un atome qui <strong>gagne</strong> des électrons devient un <strong>ion négatif (anion)</strong>. Exemple : l'atome de chlore Cl gagne 1 électron et devient Cl<sup>-</sup>.</li>
       </ul>
       <p>La charge s'écrit en exposant : 2+ signifie « 2 électrons en moins », - signifie « 1 électron en plus ». Exemple de calcul : l'ion Fe<sup>3+</sup> (Z = 26) possède 26 protons et 26 - 3 = <strong>23 électrons</strong>. L'ion Cl<sup>-</sup> (Z = 17) possède 17 protons et 18 électrons.</p>
-      <p>Ions polyatomiques à connaître : ion hydrogène H<sup>+</sup>, ion hydroxyde HO<sup>-</sup>, ion sulfate SO<sub>4</sub><sup>2-</sup>.</p>
+      <p>Ions à connaître : ion hydrogène H<sup>+</sup>, et deux ions formés de plusieurs atomes (polyatomiques), ion hydroxyde HO<sup>-</sup>, ion sulfate SO<sub>4</sub><sup>2-</sup>.</p>
       <h4>Solutions ioniques</h4>
       <p>Une <strong>solution ionique</strong> contient des ions dissous. Elle est toujours électriquement neutre : il y a autant de charges + que de charges -. Exemple : l'eau salée contient des ions Na<sup>+</sup> et Cl<sup>-</sup> (chlorure de sodium). Une solution ionique <strong>conduit le courant électrique</strong> car les ions se déplacent ; l'eau pure le conduit très mal.</p>
       <h4>Tests d'identification des ions</h4>

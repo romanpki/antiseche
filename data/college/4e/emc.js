@@ -180,7 +180,7 @@ COURS["emc-4e"] = {
         <li>l'<strong>armée de l'Air et de l'Espace</strong> ;</li>
         <li>des services communs (santé, renseignement, commissariat).</li>
       </ul>
-      <p>La France possède la <strong>dissuasion nucléaire</strong> : elle doit dissuader tout État de l'attaquer, car la riposte serait insupportable. Le service militaire obligatoire a été suspendu en <strong>1997</strong>, mais chaque jeune doit faire son <strong>recensement</strong> à 16 ans et participer à la <strong>Journée défense et citoyenneté</strong> (JDC). Le <strong>Service national universel</strong> (SNU) a été proposé aux jeunes volontaires. On peut aussi s'engager dans la <strong>réserve</strong>.</p>
+      <p>La France possède la <strong>dissuasion nucléaire</strong> : elle doit dissuader tout État de l'attaquer, car la riposte serait insupportable. Le service militaire obligatoire a été suspendu en <strong>1997</strong>, mais chaque jeune doit faire son <strong>recensement</strong> à 16 ans et participer à la <strong>Journée défense et citoyenneté</strong> (JDC). On peut aussi s'engager dans la <strong>réserve</strong>.</p>
       <h4>Les missions des armées</h4>
       <ul>
         <li><strong>Protéger</strong> le territoire national (y compris l'outre-mer), son espace aérien et maritime ; renforcer la sécurité intérieure (opération <strong>Sentinelle</strong> depuis 2015), aider la population lors de catastrophes.</li>
