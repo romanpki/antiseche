@@ -515,7 +515,7 @@ COURS["histoire-cm1"] = {
       </table>
       <p>En France, des ports comme <strong>Nantes</strong>, Bordeaux, La Rochelle et Le Havre s'enrichissent grâce à ce commerce, surtout au XVIII<sup>e</sup> siècle.</p>
       <h4>La traversée</h4>
-      <p>Les captifs sont enchaînés et entassés dans la cale du navire. Le voyage dure souvent de un à trois mois. Ils manquent d'air, d'eau et de place. Beaucoup meurent de maladie ou de mauvais traitements. Certains se révoltent.</p>
+      <p>Les captifs sont enchaînés et entassés dans la cale du navire. Le voyage dure plusieurs semaines, parfois plusieurs mois. Ils manquent d'air, d'eau et de place. Beaucoup meurent de maladie ou de mauvais traitements. Certains se révoltent.</p>
       <h4>La vie dans une plantation</h4>
       <p>Une <strong>plantation</strong> est une grande exploitation agricole où travaillent des esclaves. On y cultive un produit destiné à être vendu en Europe.</p>
       <ul>

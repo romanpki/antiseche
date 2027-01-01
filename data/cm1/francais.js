@@ -813,6 +813,7 @@ COURS["francais-cm1"] = {
         <li><strong>Raconter</strong> : qui, où, quand, puis un problème, des actions et une fin.</li>
         <li><strong>Imaginer la suite</strong> : je garde les mêmes personnages, les mêmes temps et le même narrateur.</li>
         <li><strong>Expliquer</strong> : je donne les étapes ou les causes, avec des mots précis.</li>
+<li><strong>Écrire une notice</strong> : je donne le matériel, puis une action par phrase, dans l'ordre. <em>D'abord, plie la feuille en deux. Ensuite, ouvre-la. Enfin, rabats les deux coins du haut sur le pli.</em></li><li><strong>Raconter une sortie</strong> : je suis l'ordre de la journée, avec des mots de temps. <em>Le matin, nous avons visité le moulin. Après le repas, nous avons fait du pain.</em></li>
         <li><strong>Donner son avis</strong> : je dis ce que je pense, puis pourquoi. <em>Je pense que … parce que …</em></li>
         <li><strong>Résumer une leçon</strong> : je garde l'essentiel, avec mes mots.</li>
       </ul>
@@ -835,6 +836,7 @@ COURS["francais-cm1"] = {
         <tr><td>« »</td><td>encadrent des paroles ou une citation</td></tr>
       </table>
       <p>Dans une liste, on met « et » avant le dernier élément : <em>J'emporte une lampe, une carte et une gourde.</em></p>
+<p>La virgule permet aussi de répéter un mot pour <strong>insister</strong> : <em>Il marche, marche, marche sans s'arrêter.</em> Le lecteur sent que c'est long.</p>
       <div class="exemple">Le gardien demanda : « Avez-vous un billet ? »</div>
       <p>Dans un dialogue, on va à la ligne et on met un tiret quand une autre personne parle.</p>
       <h4>Relire : cinq passages</h4>
@@ -849,6 +851,7 @@ COURS["francais-cm1"] = {
       <p>Je lis un groupe de mots, je le garde en tête, je l'écris sans regarder, puis je compare. Je copie des groupes de mots, pas des lettres une à une.</p>
       <h4>Parler devant les autres</h4>
       <p>Je prépare quelques mots-clés, je regarde mon public, je parle assez fort et sans me presser. Dans un débat, je demande la parole, j'écoute, et je réponds à l'idée, pas à la personne.</p>
+<p>Quand j'<strong>écoute</strong>, je retiens qui parle et les idées importantes, puis je les redis avec mes mots : <em>Elle dit que …</em></p><p>Pour <strong>expliquer un document</strong>, je commence par : <em>Ce tableau montre que …</em> Pour <strong>expliquer une erreur</strong> : <em>Je me suis trompé parce que …</em></p><p>Pour <strong>m'améliorer</strong>, je m'enregistre et je m'écoute : est-ce que je parle assez fort ? est-ce que j'articule ? est-ce que je vais trop vite ? Je choisis un seul point à travailler.</p>
       <h4>Pièges fréquents</h4>
       <ul>
         <li>Écrire « et puis » partout : varie les mots de liaison.</li>
