@@ -46,7 +46,9 @@ function buildHomeCards(){
       const card=document.createElement('div');
       card.className='subject-card '+data.cardClass;
       // Theme chips HTML
-      const chips=data.themes.map(t=>`<span class="theme-chip">${t.title}</span>`).join('');
+      const MAX_CHIPS=5;
+      const chips=data.themes.slice(0,MAX_CHIPS).map(t=>`<span class="theme-chip">${t.title}</span>`).join('')
+        +(data.themes.length>MAX_CHIPS?`<span class="theme-chip">+ ${data.themes.length-MAX_CHIPS} chapitres</span>`:'');
       card.innerHTML=`
         <div class="subject-card-header">
           <div class="subject-icon-wrap">
