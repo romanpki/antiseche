@@ -146,7 +146,7 @@ COURS["histoire-5e"] = {
       <ul>
         <li><strong>Christophe Colomb</strong>, pour les rois d'Espagne, atteint l'Amérique (les Antilles) le <strong>12 octobre 1492</strong> en croyant arriver aux Indes.</li>
         <li><strong>Vasco de Gama</strong> (portugais) contourne l'Afrique et atteint l'Inde en <strong>1498</strong>.</li>
-        <li>L'expédition de <strong>Magellan</strong> réalise le premier <strong>tour du monde</strong> (<strong>1519-1522</strong>) ; Magellan meurt en route, mais l'expédition prouve que la Terre est ronde et immense.</li>
+        <li>L'expédition de <strong>Magellan</strong> réalise le premier <strong>tour du monde</strong> (<strong>1519-1522</strong>) ; Magellan meurt en route, mais l'expédition confirme par l'expérience que la Terre est ronde (les savants le savaient depuis l'Antiquité) et montre son immensité.</li>
         <li>Le <strong>traité de Tordesillas</strong> (<strong>1494</strong>) partage le monde à découvrir entre l'Espagne et le Portugal.</li>
       </ul>
       <h4>La conquête de l'Amérique et ses conséquences</h4>

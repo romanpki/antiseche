@@ -12,7 +12,7 @@ const Brevet=(()=>{
     francais:{label:'Français',icon:'✍️',color:'francais',duree:'3 h',date:'jeudi 24 juin, 8 h à 11 h 15',matieres:['francais-3e'],methode:['francais-3e','methode-brevet'],
       parties:['Questions sur un texte, grammaire et réécriture : 50 points, 1 h 10','Dictée : 10 points, 20 min','Rédaction, un sujet au choix : 40 points, 1 h 30']},
     maths:{label:'Mathématiques',icon:'🔢',color:'maths',duree:'2 h',date:'lundi 28 juin, 10 h à 12 h',matieres:['maths-3e'],
-      parties:['Automatismes, sans calculatrice : 6 points, 20 min','Problèmes, avec calculatrice : 14 points, 1 h 40','Pas de QCM : chaque réponse doit être justifiée']},
+      parties:['Automatismes, sans calculatrice : 6 points, 20 min','Problèmes, avec calculatrice : 14 points, 1 h 40','QCM possibles dans les automatismes ; dans les problèmes, chaque réponse est justifiée']},
     hgemc:{label:'Histoire-Géographie · EMC',icon:'🏛️',color:'histoire',duree:'2 h',date:'vendredi 25 juin, 8 h à 10 h',matieres:['histoire-3e','geo-3e','emc-3e'],methode:['histoire-3e','reperes'],
       parties:['Analyse de documents : 15 points','Développement construit de 30 lignes au moins : 18 points','Croquis, schéma ou frise : 7 points','EMC, à partir d’une situation : sur 20, compte pour un quart']},
     sciences:{label:'Sciences',icon:'🔬',color:'sciences',duree:'1 h',date:'lundi 28 juin, 8 h à 9 h',matieres:['svt-3e','physique-3e','techno-3e'],methode:['svt-3e','methode-brevet'],

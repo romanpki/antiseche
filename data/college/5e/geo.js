@@ -45,7 +45,7 @@ COURS["geo-5e"] = {
       <h4>Mesurer la richesse et le développement</h4>
       <ul>
         <li>Le <strong>PIB</strong> (produit intérieur brut) mesure la richesse produite par un pays en un an. Le <strong>PIB par habitant</strong> permet de comparer le niveau de richesse moyen.</li>
-        <li>L'<strong>IDH</strong> (indice de développement humain), créé par l'ONU (PNUD) en 1990, va de <strong>0 à 1</strong>. Il combine trois critères : la <strong>santé</strong> (espérance de vie), l'<strong>éducation</strong> (durée de scolarisation) et le <strong>niveau de vie</strong> (revenu par habitant). La Suisse, la Norvège ou l'Islande dépassent 0,95 ; la France est autour de 0,92 ; certains pays d'Afrique subsaharienne (Soudan du Sud, Somalie, Niger, Tchad) sont sous 0,4.</li>
+        <li>L'<strong>IDH</strong> (indice de développement humain), créé par l'ONU (PNUD) en 1990, va de <strong>0 à 1</strong>. Il combine trois critères : la <strong>santé</strong> (espérance de vie), l'<strong>éducation</strong> (durée de scolarisation) et le <strong>niveau de vie</strong> (revenu par habitant). La Suisse, la Norvège ou l'Islande dépassent 0,95 ; la France est autour de 0,92 ; certains pays d'Afrique subsaharienne (Soudan du Sud, Somalie, Niger, Tchad) sont autour de 0,4.</li>
         <li>Le <strong>développement</strong> est l'amélioration des conditions de vie d'une population (santé, éducation, revenus, accès aux services). Le <strong>développement durable</strong> cherche à répondre aux besoins d'aujourd'hui sans compromettre ceux des générations futures (définition du rapport Brundtland, 1987) ; il repose sur trois piliers : économique, social, environnemental.</li>
       </ul>
       <h4>Un monde très inégal</h4>
@@ -70,7 +70,7 @@ COURS["geo-5e"] = {
     `},
     {id: "energie-eau", title: "L'énergie et l'eau : des ressources à ménager et à mieux utiliser", content: `
       <h4>Qu'est-ce qu'une ressource ?</h4>
-      <p>Une <strong>ressource</strong> est un élément que les sociétés utilisent pour répondre à leurs besoins. Une ressource <strong>non renouvelable</strong> existe en quantité limitée et met des millions d'années à se reformer (pétrole, charbon, gaz, uranium). Une ressource <strong>renouvelable</strong> se reconstitue rapidement (soleil, vent, eau des rivières, biomasse) si on ne la surexploite pas.</p>
+      <p>Une <strong>ressource</strong> est un élément que les sociétés utilisent pour répondre à leurs besoins. Une ressource <strong>non renouvelable</strong> existe en quantité limitée et ne se renouvelle pas à l'échelle humaine : le pétrole, le charbon et le gaz ont mis des millions d'années à se former, et l'uranium ne se reforme pas. Une ressource <strong>renouvelable</strong> se reconstitue rapidement (soleil, vent, eau des rivières, biomasse) si on ne la surexploite pas.</p>
       <h4>L'énergie : des besoins croissants</h4>
       <ul>
         <li>Les <strong>énergies fossiles</strong> (<strong>pétrole</strong>, <strong>charbon</strong>, <strong>gaz naturel</strong>) fournissent encore environ <strong>80 %</strong> de l'énergie consommée dans le monde. Leur combustion rejette du <strong>CO<sub>2</sub></strong>, principal gaz à effet de serre responsable du réchauffement climatique.</li>
