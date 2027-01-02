@@ -10,6 +10,9 @@
 //   EXTRA_CODES        (secret, facultatif) autres codes nommés, séparés par des virgules :
 //                                nom:code,nom2:code2 (ex. 3e:monCodeSecret). Chaque code a
 //                                ses propres plafonds du jour et son compteur de consommation.
+//   MEME_FAMILLE       (texte, facultatif) noms de EXTRA_CODES qui partagent les leçons du
+//                                code famille, séparés par des virgules (ex. 3e). Les autres
+//                                codes ont chacun leur propre bibliothèque de leçons.
 //   ALLOWED_ORIGIN     (texte)   ex. https://romanpki.github.io
 // Liaison facultative (Bindings) :
 //   LESSONS            (KV)      leçons créées depuis une photo + compteurs de quotas.
@@ -18,9 +21,9 @@
 //
 // Routes :
 //   POST /                 relais vers l'API Anthropic (code famille)
-//   GET  /lessons          liste des leçons de la famille (code famille)
-//   POST /lessons          enregistre une leçon (code famille)
-//   DELETE /lessons/<id>   supprime une leçon (code famille)
+//   GET  /lessons          liste des leçons de la bibliothèque du code
+//   POST /lessons          enregistre une leçon dans cette bibliothèque
+//   DELETE /lessons/<id>   supprime une leçon de cette bibliothèque
 //   GET  /usage            consommation du mois par code (code famille : tous les codes ;
 //                          autre code : le sien seulement)
 //   GET  /version          version du Worker (sans code)
@@ -33,7 +36,7 @@
 // éviter une dérive du budget ; le plafond de dépense de la Console Anthropic reste
 // la vraie limite. Les journées sont comptées en heure UTC.
 
-const VERSION = '2026-12-17';
+const VERSION = '2027-01-02';
 const ALLOWED_MODELS = ['claude-sonnet-5-5', 'claude-haiku-5-5'];
 const MAX_TOKENS = 8000;
 const ALLOWED_EFFORTS = ['low', 'medium', 'high'];
@@ -228,12 +231,19 @@ async function relay(request, env, nom, ctx) {
   });
 }
 
-async function listLessons(env) {
+// Début des clés KV de la bibliothèque d'un code : « lecon: » pour le code famille et les
+// noms de MEME_FAMILLE, « lecon-<nom>: » pour les autres (un nom ne contient pas « : »).
+function bibliotheque(env, nom) {
+  const memes = String(env.MEME_FAMILLE || '').split(',').map(n => n.trim().toLowerCase());
+  return nom === 'famille' || memes.includes(nom.toLowerCase()) ? 'lecon:' : `lecon-${nom}:`;
+}
+
+async function listLessons(env, prefix) {
   const kv = env.LESSONS;
   const lecons = [];
   let cursor;
   do {
-    const page = await kv.list({ prefix: 'lecon:', cursor });
+    const page = await kv.list({ prefix, cursor });
     for (const k of page.keys) {
       const v = await kv.get(k.name, 'json');
       if (v) lecons.push(v);
@@ -243,20 +253,20 @@ async function listLessons(env) {
   return reply(env, 200, { lecons });
 }
 
-async function saveLesson(request, env) {
+async function saveLesson(request, env, prefix) {
   const { body, error } = await readBody(request, env, MAX_LESSON_BYTES);
   if (error) return error;
   if (!body || typeof body !== 'object' || Array.isArray(body)) return reply(env, 400, { error: 'Leçon invalide' });
   if (typeof body.id !== 'string' || !LESSON_ID.test(body.id)) return reply(env, 400, { error: 'Identifiant invalide' });
   if (typeof body.titre !== 'string' || !body.titre.trim()) return reply(env, 400, { error: 'Titre manquant' });
   if (!Array.isArray(body.questions) || !body.questions.length) return reply(env, 400, { error: 'Questions manquantes' });
-  await env.LESSONS.put(`lecon:${body.id}`, JSON.stringify(body));
+  await env.LESSONS.put(prefix + body.id, JSON.stringify(body));
   return reply(env, 200, { ok: true, id: body.id });
 }
 
-async function deleteLesson(id, env) {
+async function deleteLesson(id, env, prefix) {
   if (!LESSON_ID.test(id)) return reply(env, 400, { error: 'Identifiant invalide' });
-  await env.LESSONS.delete(`lecon:${id}`);
+  await env.LESSONS.delete(prefix + id);
   return reply(env, 200, { ok: true });
 }
 
@@ -292,11 +302,12 @@ export default {
       const id = lessonMatch[1] ? decodeURIComponent(lessonMatch[1]) : null;
       const allowed = id ? m === 'DELETE' : (m === 'GET' || m === 'POST');
       if (!allowed) return reply(env, 405, { error: 'Méthode non autorisée' });
-      const { refus } = await checkCode(request, env);
+      const { nom, refus } = await checkCode(request, env);
       if (refus) return refus;
       if (!env.LESSONS) return reply(env, 501, { error: 'Stockage non configuré' });
-      if (id) return deleteLesson(id, env);
-      return m === 'GET' ? listLessons(env) : saveLesson(request, env);
+      const prefix = bibliotheque(env, nom);
+      if (id) return deleteLesson(id, env, prefix);
+      return m === 'GET' ? listLessons(env, prefix) : saveLesson(request, env, prefix);
     }
 
     return reply(env, 404, { error: 'Adresse inconnue' });

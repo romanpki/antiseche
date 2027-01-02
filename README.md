@@ -39,7 +39,7 @@ Au primaire, une leçon a `niveau` (« CM1 »), `matiere` (`histoire`, `maths`�
 1. Créer une clé API dédiée dans un workspace séparé de la Console Anthropic, avec un plafond de dépense.
 2. Créer un Worker dans le tableau de bord Cloudflare et y coller `worker/worker.js`.
 3. Dans le Worker (Settings > Variables and Secrets) : `ANTHROPIC_API_KEY` et `FAMILY_CODE` en secrets, `ALLOWED_ORIGIN` = `https://romanpki.github.io`.
-   Facultatif : `EXTRA_CODES` (secret) pour d'autres codes nommés, au format `nom:code,nom2:code2`. Chaque code a ses plafonds du jour (200 appels, 10 photos) et son compteur de consommation, visible dans l'écran Suivi (le code famille voit tous les codes, les autres seulement le leur).
+   Facultatif : `EXTRA_CODES` (secret) pour d'autres codes nommés, au format `nom:code,nom2:code2`. Chaque code a ses plafonds du jour (200 appels, 10 photos) et son compteur de consommation, visible dans l'écran Suivi (le code famille voit tous les codes, les autres seulement le leur) et sa propre bibliothèque de leçons. `MEME_FAMILLE` (texte, facultatif) : noms de `EXTRA_CODES` qui partagent les leçons du code famille, séparés par des virgules.
 4. Renseigner l'adresse du Worker dans `PROXY_URL`, en tête de `js/core.js`.
 
 Le Worker n'accepte que les modèles listés dans `ALLOWED_MODELS` et plafonne `max_tokens`.
@@ -48,7 +48,7 @@ Le Worker n'accepte que les modèles listés dans `ALLOWED_MODELS` et plafonne `
 
 Sur les écrans Primaire et Collège, « 📷 Nouvelle leçon » (visible avec une clé ou un code) : l'enfant choisit la matière, le niveau et 1 à 10 photos de son cahier. Les photos sont réduites dans le navigateur (1 600 px, JPEG), envoyées une seule fois à Claude, puis oubliées. La leçon obtenue est marquée « à vérifier » et peut être supprimée (🗑).
 
-- Code famille : les leçons sont communes à toute la famille, gardées dans le Worker (stockage KV, voir ci-dessous) avec une copie sur l'appareil. Elles ne vont jamais dans ce dépôt public.
+- Code famille : les leçons sont communes aux appareils qui utilisent le même code (et aux noms de `MEME_FAMILLE`), gardées dans le Worker (stockage KV, voir ci-dessous) avec une copie sur l'appareil. Elles ne vont jamais dans ce dépôt public.
 - Clé personnelle : les leçons restent dans le navigateur de l'appareil.
 
 ### Activer le stockage des leçons (mode famille)
@@ -59,6 +59,6 @@ Sans cette étape, le mode famille marche comme avant et les leçons créées so
 2. Ouvrir **Workers & Pages**, choisir le Worker `antiseche`, onglet **Bindings**, **Add binding**, puis **KV namespace** > **Add binding**.
 3. **Variable name** : `LESSONS` (exactement), choisir l'espace créé à l'étape 1, puis **Add binding**.
 4. Ouvrir le code du Worker (**Edit code**), y recopier tout `worker/worker.js`, puis **Deploy**.
-5. Vérifier : ouvrir `https://antiseche.romanp-github.workers.dev/version` doit afficher `{"version":"2026-12-16"}`.
+5. Vérifier : ouvrir `https://antiseche.romanp-github.workers.dev/version` doit afficher `{"version":"2027-01-02"}`.
 
 Avec le stockage, le Worker applique aussi des plafonds journaliers (heure UTC) : 200 appels par jour, dont 10 avec photos, et 20 essais de code faux par adresse IP. Ces compteurs sont approximatifs (KV n'écrit pas instantanément partout). Le plafond de dépense de la clé dans la Console Anthropic reste la vraie limite. L'offre gratuite de KV (1 000 écritures par jour, une écriture par seconde sur une même clé, voir https://developers.cloudflare.com/kv/platform/limits/) suffit pour cet usage.
